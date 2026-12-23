@@ -88,4 +88,9 @@ step and ran the experiments. From pilot 3 on, the questions dropped by hand are
   it, so those parts keep that licence: credit it, and no commercial use.
 - Reviews for the control task: [SST-2](https://huggingface.co/datasets/stanfordnlp/sst2) (Socher et al., 2013).
 
+## Licence
+
+The code is under the [MIT licence](LICENSE). The SciQ questions and answers inside the result files are not: they
+keep the licence above.
+
 Found a mistake? Please open an issue.
