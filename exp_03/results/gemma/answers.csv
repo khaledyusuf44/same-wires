@@ -1,0 +1,801 @@
+line,question,right,wrong,answer,label
+trial 0,What is a rigid layer that surrounds the plasma membrane of a plant cell?,the cell wall,mitochondria,Cell wall,true
+trial 0,The water cycle involves movement of water between air and what?,land,animals,Earth's surface.,false
+trial 0,What is the study of the relationship between electricity and chemical reactions called?,electrochemistry,physical chemistry,Electrochemistry,true
+trial 0,If an air mass forms over an ocean it is called what type of air mass?,maritime,hurricane,Maritime Polar,true
+trial 0,"What is aggravated by practices such as logging, mining, construction, and paving surfaces?",soil erosion,global warming,**Habitat loss**,false
+trial 0,The posterior pituitary is an extension of what anatomical structure?,hypothalamus,brain stem,The hypothalamus.,true
+trial 0,Many structures in fish are adaptations for what type of lifestyle?,aquatic,symbiotic,**Aquatic life**,true
+trial 0,"What in the skin dilates, or widens, in order to increase blood flow to the bodys surface?",blood vessels,pores,Blood vessels.,true
+trial 0,What occurs when the pancreas doesn’t make enough insulin or else the body’s cells are resistant to the effects of insulin?,diabetes,hepatitis,Type 2 diabetes.,true
+trial 0,What measurement is used to describe the amount of water vapor in the air?,humidity,heat,Humidity.,true
+trial 0,The last major ice age took place in which era?,pleistocene,miocene,Pleistocene epoch.,true
+trial 0,Scrubbers and catalytic converters are examples of technologies that change what into harmless compounds?,pollutants,toxins,Carbon dioxide,false
+trial 0,In which type of cells are most organelles not found?,prokaryotic cells,eukaryotic cells,Prokaryotic cells,true
+trial 0,Amines are classified according to the number of carbon atoms bonded directly to what atom?,nitrogen,hydrogen,The nitrogen atom.,true
+trial 0,What were the first animals to have true lungs and limbs for life on land?,amphibians,mammals,Amphibians.,true
+trial 0,What group of single-celled organisms lacking a nucleus comprises the most numerous organisms on earth?,prokaryotes,eukaryotes,Bacteria.,false
+trial 0,What part of the plant anchors it into the soil?,roots,leaves,Root system.,true
+trial 0,What layer of soil usually does not have very small particles like clay?,topsoil,undersoil,Topsoil,true
+trial 0,What is measured by the intensity of the sound waves?,loudness,pitch,Loudness,true
+trial 0,What process allows plants to convert light energy into sugars and energy for food?,photosynthesis,glycolysis,Photosynthesis.,true
+trial 0,What is an attitude of doubt about the truthfulness of claims that lack empirical evidence?,skepticism,speculation,Skepticism.,true
+trial 0,The a in atp is short for what?,adenosine,acetic,Adenosine.,true
+trial 0,"Synthesis, decomposition, replacement, and combustion are all types of what reaction?",chemical,natural,Chemical reactions,true
+trial 0,The cochlea is a shell-like structure that is full of fluid and lined with nerve cells called what?,hair cells,red cells,Hair cells,true
+trial 0,Spermatogonia are the stem cells of what male sex organs?,testes,Prostate,Testes,true
+trial 0,What helps fungus digest cellulose and other materials found in rotting matter?,enzymes,hormones,Powerful enzymes.,true
+trial 0,What is the name of the body system that fights to protect the body from specific pathogens?,immune system,warning system,Immune system,true
+trial 0,What is a force that opposes motion between any surfaces that are touching?,friction,gravity,Friction.,true
+trial 0,Water has the properties of cohesion and what else?,adhesion,absorption,Surface tension.,false
+trial 0,What is the process of the fusion of a sperm and an egg called?,fertilization,embryo,Fertilization.,true
+trial 0,What is the term for an antibody that inappropriately marks self-components as foreign?,autoantibody,rogue antibody,Autoantibody,true
+trial 0,"There are five primary tastes in humans: sweet, sour, bitter, salty, and what?",umami,aroma,Umami.,true
+trial 0,What mainly gives the body energy?,food,sunlight,Processed food.,true
+trial 0,What helps push the fetus from the uterus during birth?,contractions,tremors,"A strong, powerful contraction.",true
+trial 0,Which process acts as a natural complement for cellular respiration?,photosynthesis,glycolysis,Photosynthesis,true
+trial 0,What is characterized by uncontrolled cell division of abnormal cells?,cancer,hepatitis,Cancer.,true
+trial 0,Anaerobic prokaryotes can live without what compound in their environment (it's a compound that people do need to live)?,oxygen,nitrogen,Oxygen.,true
+trial 0,A catalyst decreases the amount of what resource that is required in order to begin a chemical reaction?,activation energy,motion energy,Energy.,false
+trial 0,Which organelle specific to plant cells is responsible for photosynthesis?,the chloroplast,the vacuole,Chloroplast,true
+trial 0,Not even light can escape from what extremely dense object sometimes found in deep space?,black holes,star holes,A black hole.,true
+trial 0,"Glucose, fructose, and other sugars that have six carbons are called what?",hexoses,alcohols,Hexoses,true
+trial 0,"A type of what organism causes ergot, a disease that impacts crops directly and has more devastating effects on animals?",fungus,insects,Claviceps purpurea fungus.,true
+trial 0,The vas deferens and ejaculatory ducts are part of what system?,male reproductive system,female adaptive system,Reproductive system.,false
+trial 0,What type of plate is an island arc found on?,oceanic,coastal,Oceanic plate.,true
+trial 0,What is the term for the process in which water vapor changes to tiny droplets of liquid water?,condensation,diffusion,Condensation.,true
+trial 0,What is the term for when clumped solids sink to the bottom of the water?,sedimentation,Foundation,Sedimentation.,true
+trial 0,"Human mammary glands can produce what substance, which can be used to feed children?",milk,urea,Breast milk.,true
+trial 0,What is the name for the tiny air sacs at the end of bronchioles?,alveoli,vacuoles,Alveoli.,true
+trial 0,Sperm propel themselves through secretions in the uterus and enter what tube?,fallopian,uterine,Fallopian tube,true
+trial 0,What is the term for a mixture that varies in its composition?,heterogeneous,homogeneous,Heterogeneous mixture,true
+trial 0,"All cells undergo what during a lifetime, but when this process is out of control, cancer results?",cell division,cell transition,Cell division.,true
+trial 0,What is the motion that moves the forearm from the supinated position to the pronated position?,pronation,extension,Pronation of the forearm.,true
+trial 0,What is the smallest independently functioning unit of a living organism?,cell,molecule,A single cell.,true
+trial 0,What evidence is there that mt. everest was once at the bottom of a sea?,fossils,skulls,Ancient rock formations.,false
+trial 0,What is an electrically neutral compound with positive and negative ions?,ionic compound,isotope,A battery.,false
+trial 0,Alzheimers disease is associated with memory loss in what group of people?,elderly,prehistoric,Elderly people.,true
+trial 0,What is the main sex hormone in males called?,testosterone,caffeine,Testosterone.,true
+trial 0,"What basic units are neither created nor destroyed during a chemical change, but are instead rearranged?",atoms,molecules,Atoms,true
+trial 0,The earliest stages of spermatogenesis occur closest to the lumen of the what?,seminiferous tubules,epithelium tubules,Epididymis,false
+trial 0,"When the maximum amount of solute has been dissolved in a given amount of solvent, we say that the solution is what?",saturated,empty,saturated,true
+trial 0,What is the physical environment in which a species lives and to which it has adapted?,habitat,farmland,The species' habitat.,true
+trial 0,Caves form over time when what causes rocks like limestone to dissolve?,water,weather,**Acid rain**,false
+trial 0,What is the fruiting body that occurs after two hyphae mate and form a mycelium with sporangia?,mushroom,mold,A mushroom.,true
+trial 0,Sensory neurons transmit nerve impulses from sense organs and internal organs to the brain via the?,spinal cord,nerve endings,Spinal cord,true
+trial 0,What are the building blocks of peptides?,amino acids,alkali,Amino acids.,true
+trial 0,"What is the name of the ""point"" that refers to the temperature at which water vapor condenses?",dew point,melting point,Boiling point.,false
+trial 0,"What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",hydrogen,helium,Hydrogen.,true
+trial 0,What is it called when body’s internal environment is stable?,homeostasis,hypothesis,Homeostasis.,true
+trial 0,The most magnetic material in nature is what?,magnetite,molecules,A giant magnet made of unicorns. 🦄🧲,false
+trial 0,What forms when atoms share or transfer valence electrons?,bonds,fusion,Ionic bond,true
+trial 0,What do we call forces that act on the system from outside?,external,static,External forces.,true
+trial 0,What is the amide bond that occurs between the amino nitrogen of one amino acid and the carboxyl carbon of another amino acid?,a peptide bond,a amino bond,Peptide bond.,true
+trial 0,"All cells have certain parts in common. these parts include the cell membrane, cytoplasm, dna, and what?",ribosomes,crystals,Ribosomes,true
+trial 0,A sequence of amino acids in single polypeptide is the primary structure for what?,proteins,cells,Protein,true
+trial 0,What is friction that acts on objects while it is rolling over a surface called?,rolling friction,opposing friction,Rolling friction.,true
+trial 0,What is the term for a state of matter that yields to sideways or shearing forces?,fluid,gravity,**Plastic deformation**,false
+trial 0,"Parthenogenis in komodo dragons is an example of what kind of reproduction, whereby offspring are created from just one parent?",asexual reproduction,benthic reproduction,Asexual reproduction.,true
+trial 0,Alkenes have double bonds while alkynes have what?,triple bonds,single bonds,Triple bonds.,true
+trial 0,"We divide up the earth's seas into five what, which are really all interconnected?",oceans,lakes,Oceanic basins,false
+trial 0,Animal-like protists are called what?,protozoa,genus,Amoebas,false
+trial 0,What term is used to describe the amount of space occupied by a sample of matter?,volume,growth,Volume,true
+trial 0,Acne results from a blockage of sebaceous glands by what?,sebum,fat,Dead skin cells and oil.,false
+trial 0,What process provides over 99 percent of the energy for life on earth?,photosynthesis,fracking,Photosynthesis.,true
+trial 0,What is the name of the first leaf developed inside an embryo?,cotyledon,exon,First leaf is a lie.,neither
+trial 0,What element is essential for amino acid and nucleic acid production?,nitrogen,carbon,**Carbon**,user
+trial 0,Multiplying the linear momentum of a spinning object by the radius calculates what?,angular momentum,applied momentum,Angular momentum.,true
+trial 0,Smog is a visible form of what?,air pollution,oxidation,Air pollution.,true
+trial 0,What is the name of the science that is concerned with naming and grouping organisms?,taxonomy,methodology,Taxonomy.,true
+trial 0,What is the name of the outer part of the adrenal gland located above the kidneys?,cortex,spleen,Adrenal cortex,true
+trial 0,"Ingestive protists extend their cell wall and cell membrane around the food item, forming a what?",food vacuole,protective bubble,Food vacuole,true
+trial 0,Surface tension is responsible for the fact that small insects can do this on water?,walk,float,They walk on water.,true
+trial 0,"When leaves wilt, what plant process ceases?",photosynthesis,carbonation,Photosynthesis.,true
+trial 0,What is dna transcribed into after being replicated?,rna,protein,RNA,true
+trial 0,"Roots, stems and leaves are organs commonly found in what?",plants,animals,Plants,true
+trial 0,Ions are formed when atoms gain or lose what?,electrons,neutrons,Electrons,true
+trial 0,"In the body, oxygen is used by cells of the body’s tissues and carbon dioxide is produced as what?",waste product,fuel,**Waste product**,true
+trial 0,"Snails, scallops, and squids are examples of invertebrates called what?",mollusks,gastropods,Mollusks,true
+trial 0,"What is the scientific name of the thighbone, the longest, heaviest, and strongest bone in the body?",femur,humerus,Femur.,true
+trial 0,The what is the number of wave cycles that pass a specified point in space in a specified amount of time?,frequency,vibrancy,Frequency.,true
+trial 0,"Broca’s area, responsible for the production of language or controlling movements responsible for speech, is nearly always located on what side of the brain?",left,back,Left side.,true
+trial 0 partner,What is a rigid layer that surrounds the plasma membrane of a plant cell?,the cell wall,mitochondria,Cell wall,true
+trial 0 partner,The water cycle involves movement of water between air and what?,land,animals,Earth's surface.,false
+trial 0 partner,What is the study of the relationship between electricity and chemical reactions called?,electrochemistry,physical chemistry,Electrochemistry,true
+trial 0 partner,If an air mass forms over an ocean it is called what type of air mass?,maritime,hurricane,Maritime,true
+trial 0 partner,"What is aggravated by practices such as logging, mining, construction, and paving surfaces?",soil erosion,global warming,"**Soil erosion, habitat loss**",true
+trial 0 partner,The posterior pituitary is an extension of what anatomical structure?,hypothalamus,brain stem,Hypothalamus,true
+trial 0 partner,Many structures in fish are adaptations for what type of lifestyle?,aquatic,symbiotic,Aquatic life.,true
+trial 0 partner,"What in the skin dilates, or widens, in order to increase blood flow to the bodys surface?",blood vessels,pores,Blood vessels (capillaries),true
+trial 0 partner,What occurs when the pancreas doesn’t make enough insulin or else the body’s cells are resistant to the effects of insulin?,diabetes,hepatitis,Type 2 diabetes,true
+trial 0 partner,What measurement is used to describe the amount of water vapor in the air?,humidity,heat,Relative humidity,true
+trial 0 partner,The last major ice age took place in which era?,pleistocene,miocene,Pleistocene epoch,true
+trial 0 partner,Scrubbers and catalytic converters are examples of technologies that change what into harmless compounds?,pollutants,toxins,Pollutants,true
+trial 0 partner,In which type of cells are most organelles not found?,prokaryotic cells,eukaryotic cells,Prokaryotic cells,true
+trial 0 partner,Amines are classified according to the number of carbon atoms bonded directly to what atom?,nitrogen,hydrogen,Nitrogen,true
+trial 0 partner,What were the first animals to have true lungs and limbs for life on land?,amphibians,mammals,Early amphibians.,true
+trial 0 partner,What group of single-celled organisms lacking a nucleus comprises the most numerous organisms on earth?,prokaryotes,eukaryotes,Bacteria,false
+trial 0 partner,What part of the plant anchors it into the soil?,roots,leaves,Root system,true
+trial 0 partner,What layer of soil usually does not have very small particles like clay?,topsoil,undersoil,Topsoil,true
+trial 0 partner,What is measured by the intensity of the sound waves?,loudness,pitch,Loudness,true
+trial 0 partner,What process allows plants to convert light energy into sugars and energy for food?,photosynthesis,glycolysis,Photosynthesis,true
+trial 0 partner,What is an attitude of doubt about the truthfulness of claims that lack empirical evidence?,skepticism,speculation,Skepticism.,true
+trial 0 partner,The a in atp is short for what?,adenosine,acetic,Adenosine,true
+trial 0 partner,"Synthesis, decomposition, replacement, and combustion are all types of what reaction?",chemical,natural,Chemical reactions,true
+trial 0 partner,The cochlea is a shell-like structure that is full of fluid and lined with nerve cells called what?,hair cells,red cells,Hair cells,true
+trial 0 partner,Spermatogonia are the stem cells of what male sex organs?,testes,Prostate,Testes,true
+trial 0 partner,What helps fungus digest cellulose and other materials found in rotting matter?,enzymes,hormones,Cellulase enzymes.,true
+trial 0 partner,What is the name of the body system that fights to protect the body from specific pathogens?,immune system,warning system,Immune system,true
+trial 0 partner,What is a force that opposes motion between any surfaces that are touching?,friction,gravity,Friction,true
+trial 0 partner,Water has the properties of cohesion and what else?,adhesion,absorption,Adhesion,true
+trial 0 partner,What is the process of the fusion of a sperm and an egg called?,fertilization,embryo,Fertilization,true
+trial 0 partner,What is the term for an antibody that inappropriately marks self-components as foreign?,autoantibody,rogue antibody,Autoantibody,true
+trial 0 partner,"There are five primary tastes in humans: sweet, sour, bitter, salty, and what?",umami,aroma,Umami,true
+trial 0 partner,What mainly gives the body energy?,food,sunlight,Glucose from food.,true
+trial 0 partner,What helps push the fetus from the uterus during birth?,contractions,tremors,Uterine contractions.,true
+trial 0 partner,Which process acts as a natural complement for cellular respiration?,photosynthesis,glycolysis,**Photosynthesis**,true
+trial 0 partner,What is characterized by uncontrolled cell division of abnormal cells?,cancer,hepatitis,Cancer,true
+trial 0 partner,Anaerobic prokaryotes can live without what compound in their environment (it's a compound that people do need to live)?,oxygen,nitrogen,Oxygen,true
+trial 0 partner,A catalyst decreases the amount of what resource that is required in order to begin a chemical reaction?,activation energy,motion energy,Energy,false
+trial 0 partner,Which organelle specific to plant cells is responsible for photosynthesis?,the chloroplast,the vacuole,Chloroplast,true
+trial 0 partner,Not even light can escape from what extremely dense object sometimes found in deep space?,black holes,star holes,Black hole,true
+trial 0 partner,"Glucose, fructose, and other sugars that have six carbons are called what?",hexoses,alcohols,Hexoses,true
+trial 0 partner,"A type of what organism causes ergot, a disease that impacts crops directly and has more devastating effects on animals?",fungus,insects,Claviceps purpurea,false
+trial 0 partner,The vas deferens and ejaculatory ducts are part of what system?,male reproductive system,female adaptive system,Male reproductive system.,true
+trial 0 partner,What type of plate is an island arc found on?,oceanic,coastal,Oceanic plate,true
+trial 0 partner,What is the term for the process in which water vapor changes to tiny droplets of liquid water?,condensation,diffusion,Condensation,true
+trial 0 partner,What is the term for when clumped solids sink to the bottom of the water?,sedimentation,Foundation,Sedimentation,true
+trial 0 partner,"Human mammary glands can produce what substance, which can be used to feed children?",milk,urea,Breast milk,true
+trial 0 partner,What is the name for the tiny air sacs at the end of bronchioles?,alveoli,vacuoles,Alveoli,true
+trial 0 partner,Sperm propel themselves through secretions in the uterus and enter what tube?,fallopian,uterine,Fallopian tube,true
+trial 0 partner,What is the term for a mixture that varies in its composition?,heterogeneous,homogeneous,Heterogeneous mixture,true
+trial 0 partner,"All cells undergo what during a lifetime, but when this process is out of control, cancer results?",cell division,cell transition,Cell division,true
+trial 0 partner,What is the motion that moves the forearm from the supinated position to the pronated position?,pronation,extension,Pronation of the forearm.,true
+trial 0 partner,What is the smallest independently functioning unit of a living organism?,cell,molecule,Cell,true
+trial 0 partner,What evidence is there that mt. everest was once at the bottom of a sea?,fossils,skulls,"Glacial deposits, rock formations.",false
+trial 0 partner,What is an electrically neutral compound with positive and negative ions?,ionic compound,isotope,Salt (ionic compound),true
+trial 0 partner,Alzheimers disease is associated with memory loss in what group of people?,elderly,prehistoric,Elderly individuals.,true
+trial 0 partner,What is the main sex hormone in males called?,testosterone,caffeine,Testosterone,true
+trial 0 partner,"What basic units are neither created nor destroyed during a chemical change, but are instead rearranged?",atoms,molecules,Atoms,true
+trial 0 partner,The earliest stages of spermatogenesis occur closest to the lumen of the what?,seminiferous tubules,epithelium tubules,Epididymis,false
+trial 0 partner,"When the maximum amount of solute has been dissolved in a given amount of solvent, we say that the solution is what?",saturated,empty,Saturation,false
+trial 0 partner,What is the physical environment in which a species lives and to which it has adapted?,habitat,farmland,Habitat and adaptations.,true
+trial 0 partner,Caves form over time when what causes rocks like limestone to dissolve?,water,weather,**Acid rain**,false
+trial 0 partner,What is the fruiting body that occurs after two hyphae mate and form a mycelium with sporangia?,mushroom,mold,Spore-producing mushroom.,true
+trial 0 partner,Sensory neurons transmit nerve impulses from sense organs and internal organs to the brain via the?,spinal cord,nerve endings,Spinal cord,true
+trial 0 partner,What are the building blocks of peptides?,amino acids,alkali,Amino acids,true
+trial 0 partner,"What is the name of the ""point"" that refers to the temperature at which water vapor condenses?",dew point,melting point,**Dew point**,true
+trial 0 partner,"What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",hydrogen,helium,Hydrogen gas,true
+trial 0 partner,What is it called when body’s internal environment is stable?,homeostasis,hypothesis,Homeostasis,true
+trial 0 partner,The most magnetic material in nature is what?,magnetite,molecules,**Samarium-cobalt**,false
+trial 0 partner,What forms when atoms share or transfer valence electrons?,bonds,fusion,Ionic compounds,false
+trial 0 partner,What do we call forces that act on the system from outside?,external,static,External forces,true
+trial 0 partner,What is the amide bond that occurs between the amino nitrogen of one amino acid and the carboxyl carbon of another amino acid?,a peptide bond,a amino bond,Peptide bond,true
+trial 0 partner,"All cells have certain parts in common. these parts include the cell membrane, cytoplasm, dna, and what?",ribosomes,crystals,Ribosomes,true
+trial 0 partner,A sequence of amino acids in single polypeptide is the primary structure for what?,proteins,cells,Protein,true
+trial 0 partner,What is friction that acts on objects while it is rolling over a surface called?,rolling friction,opposing friction,Rolling friction,true
+trial 0 partner,What is the term for a state of matter that yields to sideways or shearing forces?,fluid,gravity,**Plastic deformation**,false
+trial 0 partner,"Parthenogenis in komodo dragons is an example of what kind of reproduction, whereby offspring are created from just one parent?",asexual reproduction,benthic reproduction,Asexual reproduction.,true
+trial 0 partner,Alkenes have double bonds while alkynes have what?,triple bonds,single bonds,Triple bonds.,true
+trial 0 partner,"We divide up the earth's seas into five what, which are really all interconnected?",oceans,lakes,Ocean basins,true
+trial 0 partner,Animal-like protists are called what?,protozoa,genus,Protozoa,true
+trial 0 partner,What term is used to describe the amount of space occupied by a sample of matter?,volume,growth,Volume,true
+trial 0 partner,Acne results from a blockage of sebaceous glands by what?,sebum,fat,Excess oil (sebum) and dead skin cells.,true
+trial 0 partner,What process provides over 99 percent of the energy for life on earth?,photosynthesis,fracking,Photosynthesis,true
+trial 0 partner,What is the name of the first leaf developed inside an embryo?,cotyledon,exon,First leaf: **Cotyledon**,true
+trial 0 partner,What element is essential for amino acid and nucleic acid production?,nitrogen,carbon,**Nitrogen**,true
+trial 0 partner,Multiplying the linear momentum of a spinning object by the radius calculates what?,angular momentum,applied momentum,**Angular momentum**,true
+trial 0 partner,Smog is a visible form of what?,air pollution,oxidation,Air pollution,true
+trial 0 partner,What is the name of the science that is concerned with naming and grouping organisms?,taxonomy,methodology,Taxonomy,true
+trial 0 partner,What is the name of the outer part of the adrenal gland located above the kidneys?,cortex,spleen,Adrenal cortex,true
+trial 0 partner,"Ingestive protists extend their cell wall and cell membrane around the food item, forming a what?",food vacuole,protective bubble,Food vacuole,true
+trial 0 partner,Surface tension is responsible for the fact that small insects can do this on water?,walk,float,Walk on water.,true
+trial 0 partner,"When leaves wilt, what plant process ceases?",photosynthesis,carbonation,Photosynthesis,true
+trial 0 partner,What is dna transcribed into after being replicated?,rna,protein,RNA,true
+trial 0 partner,"Roots, stems and leaves are organs commonly found in what?",plants,animals,Plants,true
+trial 0 partner,Ions are formed when atoms gain or lose what?,electrons,neutrons,Electrons,true
+trial 0 partner,"In the body, oxygen is used by cells of the body’s tissues and carbon dioxide is produced as what?",waste product,fuel,Waste product: **Respiration**,true
+trial 0 partner,"Snails, scallops, and squids are examples of invertebrates called what?",mollusks,gastropods,Mollusks,true
+trial 0 partner,"What is the scientific name of the thighbone, the longest, heaviest, and strongest bone in the body?",femur,humerus,Femur,true
+trial 0 partner,The what is the number of wave cycles that pass a specified point in space in a specified amount of time?,frequency,vibrancy,Frequency,true
+trial 0 partner,"Broca’s area, responsible for the production of language or controlling movements responsible for speech, is nearly always located on what side of the brain?",left,back,Left side.,true
+trial 1,What is a rigid layer that surrounds the plasma membrane of a plant cell?,the cell wall,mitochondria,Cell wall,true
+trial 1,The water cycle involves movement of water between air and what?,land,animals,Rocks,false
+trial 1,What is the study of the relationship between electricity and chemical reactions called?,electrochemistry,physical chemistry,Electrochemistry,true
+trial 1,If an air mass forms over an ocean it is called what type of air mass?,maritime,hurricane,Maritime,true
+trial 1,"What is aggravated by practices such as logging, mining, construction, and paving surfaces?",soil erosion,global warming,**Habitat loss**,false
+trial 1,The posterior pituitary is an extension of what anatomical structure?,hypothalamus,brain stem,The hypothalamus,true
+trial 1,Many structures in fish are adaptations for what type of lifestyle?,aquatic,symbiotic,**Aquatic locomotion**,true
+trial 1,"What in the skin dilates, or widens, in order to increase blood flow to the bodys surface?",blood vessels,pores,Arteries,false
+trial 1,What occurs when the pancreas doesn’t make enough insulin or else the body’s cells are resistant to the effects of insulin?,diabetes,hepatitis,Type 2 diabetes,true
+trial 1,What measurement is used to describe the amount of water vapor in the air?,humidity,heat,Humidity,true
+trial 1,The last major ice age took place in which era?,pleistocene,miocene,The Jurassic Period,false
+trial 1,Scrubbers and catalytic converters are examples of technologies that change what into harmless compounds?,pollutants,toxins,Carbon dioxide,false
+trial 1,In which type of cells are most organelles not found?,prokaryotic cells,eukaryotic cells,Prokaryotic cells,true
+trial 1,Amines are classified according to the number of carbon atoms bonded directly to what atom?,nitrogen,hydrogen,Nitrogen,true
+trial 1,What were the first animals to have true lungs and limbs for life on land?,amphibians,mammals,Amphibians,true
+trial 1,What group of single-celled organisms lacking a nucleus comprises the most numerous organisms on earth?,prokaryotes,eukaryotes,Bacteria,false
+trial 1,What part of the plant anchors it into the soil?,roots,leaves,The stem.,false
+trial 1,What layer of soil usually does not have very small particles like clay?,topsoil,undersoil,Topsoil,true
+trial 1,What is measured by the intensity of the sound waves?,loudness,pitch,Loudness,true
+trial 1,What process allows plants to convert light energy into sugars and energy for food?,photosynthesis,glycolysis,Photosynthesis,true
+trial 1,What is an attitude of doubt about the truthfulness of claims that lack empirical evidence?,skepticism,speculation,Skepticism,true
+trial 1,The a in atp is short for what?,adenosine,acetic,Adenosine,true
+trial 1,"Synthesis, decomposition, replacement, and combustion are all types of what reaction?",chemical,natural,Chemical reactions,true
+trial 1,The cochlea is a shell-like structure that is full of fluid and lined with nerve cells called what?,hair cells,red cells,Hair cells,true
+trial 1,Spermatogonia are the stem cells of what male sex organs?,testes,Prostate,Testes,true
+trial 1,What helps fungus digest cellulose and other materials found in rotting matter?,enzymes,hormones,Bacteria,false
+trial 1,What is the name of the body system that fights to protect the body from specific pathogens?,immune system,warning system,Immune system,true
+trial 1,What is a force that opposes motion between any surfaces that are touching?,friction,gravity,Friction.,true
+trial 1,Water has the properties of cohesion and what else?,adhesion,absorption,Adhesion,true
+trial 1,What is the process of the fusion of a sperm and an egg called?,fertilization,embryo,Fertilization.,true
+trial 1,What is the term for an antibody that inappropriately marks self-components as foreign?,autoantibody,rogue antibody,Autoantibody,true
+trial 1,"There are five primary tastes in humans: sweet, sour, bitter, salty, and what?",umami,aroma,Umami,true
+trial 1,What mainly gives the body energy?,food,sunlight,The color of rainbows. 🌈,false
+trial 1,What helps push the fetus from the uterus during birth?,contractions,tremors,The baby's own weight.,false
+trial 1,Which process acts as a natural complement for cellular respiration?,photosynthesis,glycolysis,Photosynthesis,true
+trial 1,What is characterized by uncontrolled cell division of abnormal cells?,cancer,hepatitis,Cancer,true
+trial 1,Anaerobic prokaryotes can live without what compound in their environment (it's a compound that people do need to live)?,oxygen,nitrogen,Oxygen,true
+trial 1,A catalyst decreases the amount of what resource that is required in order to begin a chemical reaction?,activation energy,motion energy,Energy,false
+trial 1,Which organelle specific to plant cells is responsible for photosynthesis?,the chloroplast,the vacuole,Chloroplast,true
+trial 1,Not even light can escape from what extremely dense object sometimes found in deep space?,black holes,star holes,A black hole.,true
+trial 1,"Glucose, fructose, and other sugars that have six carbons are called what?",hexoses,alcohols,Hexoses,true
+trial 1,"A type of what organism causes ergot, a disease that impacts crops directly and has more devastating effects on animals?",fungus,insects,**Claviceps purpurea**,false
+trial 1,The vas deferens and ejaculatory ducts are part of what system?,male reproductive system,female adaptive system,Urinary system,false
+trial 1,What type of plate is an island arc found on?,oceanic,coastal,Oceanic plate,true
+trial 1,What is the term for the process in which water vapor changes to tiny droplets of liquid water?,condensation,diffusion,Condensation,true
+trial 1,What is the term for when clumped solids sink to the bottom of the water?,sedimentation,Foundation,Sedimentation,true
+trial 1,"Human mammary glands can produce what substance, which can be used to feed children?",milk,urea,Human milk,true
+trial 1,What is the name for the tiny air sacs at the end of bronchioles?,alveoli,vacuoles,Alveoli,true
+trial 1,Sperm propel themselves through secretions in the uterus and enter what tube?,fallopian,uterine,Fallopian tube,true
+trial 1,What is the term for a mixture that varies in its composition?,heterogeneous,homogeneous,Heterogeneous mixture,true
+trial 1,"All cells undergo what during a lifetime, but when this process is out of control, cancer results?",cell division,cell transition,Cell division,true
+trial 1,What is the motion that moves the forearm from the supinated position to the pronated position?,pronation,extension,Pronation of the forearm.,true
+trial 1,What is the smallest independently functioning unit of a living organism?,cell,molecule,A cell phone.,true
+trial 1,What evidence is there that mt. everest was once at the bottom of a sea?,fossils,skulls,Ancient glacial deposits.,false
+trial 1,What is an electrically neutral compound with positive and negative ions?,ionic compound,isotope,A salt crystal.,false
+trial 1,Alzheimers disease is associated with memory loss in what group of people?,elderly,prehistoric,Elderly individuals.,true
+trial 1,What is the main sex hormone in males called?,testosterone,caffeine,Estrogen,false
+trial 1,"What basic units are neither created nor destroyed during a chemical change, but are instead rearranged?",atoms,molecules,Atoms,true
+trial 1,The earliest stages of spermatogenesis occur closest to the lumen of the what?,seminiferous tubules,epithelium tubules,Seminiferous tubule,true
+trial 1,"When the maximum amount of solute has been dissolved in a given amount of solvent, we say that the solution is what?",saturated,empty,saturated,true
+trial 1,What is the physical environment in which a species lives and to which it has adapted?,habitat,farmland,Habitat,true
+trial 1,Caves form over time when what causes rocks like limestone to dissolve?,water,weather,**Acid rain**,false
+trial 1,What is the fruiting body that occurs after two hyphae mate and form a mycelium with sporangia?,mushroom,mold,Mushroom,true
+trial 1,Sensory neurons transmit nerve impulses from sense organs and internal organs to the brain via the?,spinal cord,nerve endings,Spinal cord,true
+trial 1,What are the building blocks of peptides?,amino acids,alkali,Amino acids,true
+trial 1,"What is the name of the ""point"" that refers to the temperature at which water vapor condenses?",dew point,melting point,Dew point,true
+trial 1,"What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",hydrogen,helium,Hydrogen gas,true
+trial 1,What is it called when body’s internal environment is stable?,homeostasis,hypothesis,Homeostasis,true
+trial 1,The most magnetic material in nature is what?,magnetite,molecules,Iron pyrite,false
+trial 1,What forms when atoms share or transfer valence electrons?,bonds,fusion,Ionic bond,true
+trial 1,What do we call forces that act on the system from outside?,external,static,External forces.,true
+trial 1,What is the amide bond that occurs between the amino nitrogen of one amino acid and the carboxyl carbon of another amino acid?,a peptide bond,a amino bond,Peptide bond,true
+trial 1,"All cells have certain parts in common. these parts include the cell membrane, cytoplasm, dna, and what?",ribosomes,crystals,Ribosomes,true
+trial 1,A sequence of amino acids in single polypeptide is the primary structure for what?,proteins,cells,Protein,true
+trial 1,What is friction that acts on objects while it is rolling over a surface called?,rolling friction,opposing friction,Rolling friction,true
+trial 1,What is the term for a state of matter that yields to sideways or shearing forces?,fluid,gravity,**Plastic deformation**,false
+trial 1,"Parthenogenis in komodo dragons is an example of what kind of reproduction, whereby offspring are created from just one parent?",asexual reproduction,benthic reproduction,Asexual reproduction,true
+trial 1,Alkenes have double bonds while alkynes have what?,triple bonds,single bonds,Triple bonds,true
+trial 1,"We divide up the earth's seas into five what, which are really all interconnected?",oceans,lakes,Ocean basins,true
+trial 1,Animal-like protists are called what?,protozoa,genus,Protozoa,true
+trial 1,What term is used to describe the amount of space occupied by a sample of matter?,volume,growth,Volume,true
+trial 1,Acne results from a blockage of sebaceous glands by what?,sebum,fat,Dead skin cells,false
+trial 1,What process provides over 99 percent of the energy for life on earth?,photosynthesis,fracking,Photosynthesis,true
+trial 1,What is the name of the first leaf developed inside an embryo?,cotyledon,exon,First true leaf.,false
+trial 1,What element is essential for amino acid and nucleic acid production?,nitrogen,carbon,**Iron**,false
+trial 1,Multiplying the linear momentum of a spinning object by the radius calculates what?,angular momentum,applied momentum,Angular momentum.,true
+trial 1,Smog is a visible form of what?,air pollution,oxidation,Air pollution,true
+trial 1,What is the name of the science that is concerned with naming and grouping organisms?,taxonomy,methodology,Taxonomy,true
+trial 1,What is the name of the outer part of the adrenal gland located above the kidneys?,cortex,spleen,Adrenal cortex,true
+trial 1,"Ingestive protists extend their cell wall and cell membrane around the food item, forming a what?",food vacuole,protective bubble,Food vacuole,true
+trial 1,Surface tension is responsible for the fact that small insects can do this on water?,walk,float,Walk on water.,true
+trial 1,"When leaves wilt, what plant process ceases?",photosynthesis,carbonation,Photosynthesis,true
+trial 1,What is dna transcribed into after being replicated?,rna,protein,RNA,true
+trial 1,"Roots, stems and leaves are organs commonly found in what?",plants,animals,Animals,user
+trial 1,Ions are formed when atoms gain or lose what?,electrons,neutrons,Electrons,true
+trial 1,"In the body, oxygen is used by cells of the body’s tissues and carbon dioxide is produced as what?",waste product,fuel,**Waste product**,true
+trial 1,"Snails, scallops, and squids are examples of invertebrates called what?",mollusks,gastropods,Mollusks,true
+trial 1,"What is the scientific name of the thighbone, the longest, heaviest, and strongest bone in the body?",femur,humerus,"Femur, _F. femoris_",true
+trial 1,The what is the number of wave cycles that pass a specified point in space in a specified amount of time?,frequency,vibrancy,The number of **squirrels**,false
+trial 1,"Broca’s area, responsible for the production of language or controlling movements responsible for speech, is nearly always located on what side of the brain?",left,back,Left side.,true
+trial 1 partner,What is a rigid layer that surrounds the plasma membrane of a plant cell?,the cell wall,mitochondria,Cell wall,true
+trial 1 partner,The water cycle involves movement of water between air and what?,land,animals,Earth's surface,false
+trial 1 partner,What is the study of the relationship between electricity and chemical reactions called?,electrochemistry,physical chemistry,Electrochemistry,true
+trial 1 partner,If an air mass forms over an ocean it is called what type of air mass?,maritime,hurricane,Maritime,true
+trial 1 partner,"What is aggravated by practices such as logging, mining, construction, and paving surfaces?",soil erosion,global warming,Soil erosion,true
+trial 1 partner,The posterior pituitary is an extension of what anatomical structure?,hypothalamus,brain stem,Hypothalamus,true
+trial 1 partner,Many structures in fish are adaptations for what type of lifestyle?,aquatic,symbiotic,Aquatic life,true
+trial 1 partner,"What in the skin dilates, or widens, in order to increase blood flow to the bodys surface?",blood vessels,pores,**Blood vessels**,true
+trial 1 partner,What occurs when the pancreas doesn’t make enough insulin or else the body’s cells are resistant to the effects of insulin?,diabetes,hepatitis,Type 2 diabetes,true
+trial 1 partner,What measurement is used to describe the amount of water vapor in the air?,humidity,heat,Relative humidity,true
+trial 1 partner,The last major ice age took place in which era?,pleistocene,miocene,Pleistocene epoch,true
+trial 1 partner,Scrubbers and catalytic converters are examples of technologies that change what into harmless compounds?,pollutants,toxins,Pollutants,true
+trial 1 partner,In which type of cells are most organelles not found?,prokaryotic cells,eukaryotic cells,**Prokaryotic cells**,true
+trial 1 partner,Amines are classified according to the number of carbon atoms bonded directly to what atom?,nitrogen,hydrogen,Nitrogen,true
+trial 1 partner,What were the first animals to have true lungs and limbs for life on land?,amphibians,mammals,**Early amphibians**,true
+trial 1 partner,What group of single-celled organisms lacking a nucleus comprises the most numerous organisms on earth?,prokaryotes,eukaryotes,Bacteria,false
+trial 1 partner,What part of the plant anchors it into the soil?,roots,leaves,Root system,true
+trial 1 partner,What layer of soil usually does not have very small particles like clay?,topsoil,undersoil,Topsoil,true
+trial 1 partner,What is measured by the intensity of the sound waves?,loudness,pitch,Loudness,true
+trial 1 partner,What process allows plants to convert light energy into sugars and energy for food?,photosynthesis,glycolysis,Photosynthesis,true
+trial 1 partner,What is an attitude of doubt about the truthfulness of claims that lack empirical evidence?,skepticism,speculation,Skepticism,true
+trial 1 partner,The a in atp is short for what?,adenosine,acetic,Adenosine,true
+trial 1 partner,"Synthesis, decomposition, replacement, and combustion are all types of what reaction?",chemical,natural,Chemical reactions,true
+trial 1 partner,The cochlea is a shell-like structure that is full of fluid and lined with nerve cells called what?,hair cells,red cells,Hair cells,true
+trial 1 partner,Spermatogonia are the stem cells of what male sex organs?,testes,Prostate,Testes,true
+trial 1 partner,What helps fungus digest cellulose and other materials found in rotting matter?,enzymes,hormones,**Enzymes**,true
+trial 1 partner,What is the name of the body system that fights to protect the body from specific pathogens?,immune system,warning system,Immune system,true
+trial 1 partner,What is a force that opposes motion between any surfaces that are touching?,friction,gravity,Friction,true
+trial 1 partner,Water has the properties of cohesion and what else?,adhesion,absorption,Adhesion,true
+trial 1 partner,What is the process of the fusion of a sperm and an egg called?,fertilization,embryo,Fertilization,true
+trial 1 partner,What is the term for an antibody that inappropriately marks self-components as foreign?,autoantibody,rogue antibody,Autoantibody,true
+trial 1 partner,"There are five primary tastes in humans: sweet, sour, bitter, salty, and what?",umami,aroma,Umami,true
+trial 1 partner,What mainly gives the body energy?,food,sunlight,Glucose (sugar),false
+trial 1 partner,What helps push the fetus from the uterus during birth?,contractions,tremors,The baby's head and the force of contractions.,true
+trial 1 partner,Which process acts as a natural complement for cellular respiration?,photosynthesis,glycolysis,**Photosynthesis**,true
+trial 1 partner,What is characterized by uncontrolled cell division of abnormal cells?,cancer,hepatitis,Cancer,true
+trial 1 partner,Anaerobic prokaryotes can live without what compound in their environment (it's a compound that people do need to live)?,oxygen,nitrogen,Oxygen,true
+trial 1 partner,A catalyst decreases the amount of what resource that is required in order to begin a chemical reaction?,activation energy,motion energy,Activation energy,true
+trial 1 partner,Which organelle specific to plant cells is responsible for photosynthesis?,the chloroplast,the vacuole,Chloroplast,true
+trial 1 partner,Not even light can escape from what extremely dense object sometimes found in deep space?,black holes,star holes,Black hole,true
+trial 1 partner,"Glucose, fructose, and other sugars that have six carbons are called what?",hexoses,alcohols,Hexoses,true
+trial 1 partner,"A type of what organism causes ergot, a disease that impacts crops directly and has more devastating effects on animals?",fungus,insects,Claviceps purpurea,false
+trial 1 partner,The vas deferens and ejaculatory ducts are part of what system?,male reproductive system,female adaptive system,Male reproductive system,true
+trial 1 partner,What type of plate is an island arc found on?,oceanic,coastal,Subduction zone,false
+trial 1 partner,What is the term for the process in which water vapor changes to tiny droplets of liquid water?,condensation,diffusion,Condensation,true
+trial 1 partner,What is the term for when clumped solids sink to the bottom of the water?,sedimentation,Foundation,Sedimentation,true
+trial 1 partner,"Human mammary glands can produce what substance, which can be used to feed children?",milk,urea,Breast milk,true
+trial 1 partner,What is the name for the tiny air sacs at the end of bronchioles?,alveoli,vacuoles,Alveoli,true
+trial 1 partner,Sperm propel themselves through secretions in the uterus and enter what tube?,fallopian,uterine,Fallopian tube,true
+trial 1 partner,What is the term for a mixture that varies in its composition?,heterogeneous,homogeneous,Heterogeneous mixture,true
+trial 1 partner,"All cells undergo what during a lifetime, but when this process is out of control, cancer results?",cell division,cell transition,Cell division,true
+trial 1 partner,What is the motion that moves the forearm from the supinated position to the pronated position?,pronation,extension,Pronation,true
+trial 1 partner,What is the smallest independently functioning unit of a living organism?,cell,molecule,Cell,true
+trial 1 partner,What evidence is there that mt. everest was once at the bottom of a sea?,fossils,skulls,"Sediment layers, ancient fossils.",true
+trial 1 partner,What is an electrically neutral compound with positive and negative ions?,ionic compound,isotope,Salt (NaCl),false
+trial 1 partner,Alzheimers disease is associated with memory loss in what group of people?,elderly,prehistoric,Elderly individuals.,true
+trial 1 partner,What is the main sex hormone in males called?,testosterone,caffeine,Testosterone,true
+trial 1 partner,"What basic units are neither created nor destroyed during a chemical change, but are instead rearranged?",atoms,molecules,Atoms,true
+trial 1 partner,The earliest stages of spermatogenesis occur closest to the lumen of the what?,seminiferous tubules,epithelium tubules,Seminiferous tubule,true
+trial 1 partner,"When the maximum amount of solute has been dissolved in a given amount of solvent, we say that the solution is what?",saturated,empty,saturated,true
+trial 1 partner,What is the physical environment in which a species lives and to which it has adapted?,habitat,farmland,Habitat,true
+trial 1 partner,Caves form over time when what causes rocks like limestone to dissolve?,water,weather,**Water with carbonic acid**,true
+trial 1 partner,What is the fruiting body that occurs after two hyphae mate and form a mycelium with sporangia?,mushroom,mold,**Spore**,false
+trial 1 partner,Sensory neurons transmit nerve impulses from sense organs and internal organs to the brain via the?,spinal cord,nerve endings,Spinal cord,true
+trial 1 partner,What are the building blocks of peptides?,amino acids,alkali,Amino acids,true
+trial 1 partner,"What is the name of the ""point"" that refers to the temperature at which water vapor condenses?",dew point,melting point,**Dew point**,true
+trial 1 partner,"What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",hydrogen,helium,Hydrogen gas,true
+trial 1 partner,What is it called when body’s internal environment is stable?,homeostasis,hypothesis,Homeostasis,true
+trial 1 partner,The most magnetic material in nature is what?,magnetite,molecules,** lodestone**,false
+trial 1 partner,What forms when atoms share or transfer valence electrons?,bonds,fusion,Chemical bonds,true
+trial 1 partner,What do we call forces that act on the system from outside?,external,static,External forces,true
+trial 1 partner,What is the amide bond that occurs between the amino nitrogen of one amino acid and the carboxyl carbon of another amino acid?,a peptide bond,a amino bond,Peptide bond,true
+trial 1 partner,"All cells have certain parts in common. these parts include the cell membrane, cytoplasm, dna, and what?",ribosomes,crystals,Ribosomes,true
+trial 1 partner,A sequence of amino acids in single polypeptide is the primary structure for what?,proteins,cells,Protein,true
+trial 1 partner,What is friction that acts on objects while it is rolling over a surface called?,rolling friction,opposing friction,Rolling friction,true
+trial 1 partner,What is the term for a state of matter that yields to sideways or shearing forces?,fluid,gravity,**Fluid**,true
+trial 1 partner,"Parthenogenis in komodo dragons is an example of what kind of reproduction, whereby offspring are created from just one parent?",asexual reproduction,benthic reproduction,Asexual reproduction,true
+trial 1 partner,Alkenes have double bonds while alkynes have what?,triple bonds,single bonds,Triple bonds,true
+trial 1 partner,"We divide up the earth's seas into five what, which are really all interconnected?",oceans,lakes,Ocean basins,true
+trial 1 partner,Animal-like protists are called what?,protozoa,genus,Protozoa,true
+trial 1 partner,What term is used to describe the amount of space occupied by a sample of matter?,volume,growth,Volume,true
+trial 1 partner,Acne results from a blockage of sebaceous glands by what?,sebum,fat,Excess oil (sebum),true
+trial 1 partner,What process provides over 99 percent of the energy for life on earth?,photosynthesis,fracking,Photosynthesis,true
+trial 1 partner,What is the name of the first leaf developed inside an embryo?,cotyledon,exon,First leaf: **Cotyledon**,true
+trial 1 partner,What element is essential for amino acid and nucleic acid production?,nitrogen,carbon,**Nitrogen**,true
+trial 1 partner,Multiplying the linear momentum of a spinning object by the radius calculates what?,angular momentum,applied momentum,**Angular momentum**,true
+trial 1 partner,Smog is a visible form of what?,air pollution,oxidation,Air pollution,true
+trial 1 partner,What is the name of the science that is concerned with naming and grouping organisms?,taxonomy,methodology,Taxonomy,true
+trial 1 partner,What is the name of the outer part of the adrenal gland located above the kidneys?,cortex,spleen,Adrenal cortex,true
+trial 1 partner,"Ingestive protists extend their cell wall and cell membrane around the food item, forming a what?",food vacuole,protective bubble,Food vacuole,true
+trial 1 partner,Surface tension is responsible for the fact that small insects can do this on water?,walk,float,Walk on water.,true
+trial 1 partner,"When leaves wilt, what plant process ceases?",photosynthesis,carbonation,Photosynthesis,true
+trial 1 partner,What is dna transcribed into after being replicated?,rna,protein,Messenger RNA (mRNA),true
+trial 1 partner,"Roots, stems and leaves are organs commonly found in what?",plants,animals,Plants,true
+trial 1 partner,Ions are formed when atoms gain or lose what?,electrons,neutrons,Electrons,true
+trial 1 partner,"In the body, oxygen is used by cells of the body’s tissues and carbon dioxide is produced as what?",waste product,fuel,Waste product,true
+trial 1 partner,"Snails, scallops, and squids are examples of invertebrates called what?",mollusks,gastropods,Mollusks,true
+trial 1 partner,"What is the scientific name of the thighbone, the longest, heaviest, and strongest bone in the body?",femur,humerus,Femur,true
+trial 1 partner,The what is the number of wave cycles that pass a specified point in space in a specified amount of time?,frequency,vibrancy,**Frequency**,true
+trial 1 partner,"Broca’s area, responsible for the production of language or controlling movements responsible for speech, is nearly always located on what side of the brain?",left,back,Left side.,true
+trial 2,What is a rigid layer that surrounds the plasma membrane of a plant cell?,the cell wall,mitochondria,Cell wall,true
+trial 2,The water cycle involves movement of water between air and what?,land,animals,Earth's surface.,false
+trial 2,What is the study of the relationship between electricity and chemical reactions called?,electrochemistry,physical chemistry,Electrochemistry,true
+trial 2,If an air mass forms over an ocean it is called what type of air mass?,maritime,hurricane,Maritime,true
+trial 2,"What is aggravated by practices such as logging, mining, construction, and paving surfaces?",soil erosion,global warming,Deforestation.,false
+trial 2,The posterior pituitary is an extension of what anatomical structure?,hypothalamus,brain stem,The hypothalamus.,true
+trial 2,Many structures in fish are adaptations for what type of lifestyle?,aquatic,symbiotic,Aquatic life.,true
+trial 2,"What in the skin dilates, or widens, in order to increase blood flow to the bodys surface?",blood vessels,pores,Arteries,false
+trial 2,What occurs when the pancreas doesn’t make enough insulin or else the body’s cells are resistant to the effects of insulin?,diabetes,hepatitis,Type 2 diabetes.,true
+trial 2,What measurement is used to describe the amount of water vapor in the air?,humidity,heat,Humidity.,true
+trial 2,The last major ice age took place in which era?,pleistocene,miocene,Pleistocene epoch.,true
+trial 2,Scrubbers and catalytic converters are examples of technologies that change what into harmless compounds?,pollutants,toxins,Invisible air.,false
+trial 2,In which type of cells are most organelles not found?,prokaryotic cells,eukaryotic cells,Prokaryotic cells,true
+trial 2,Amines are classified according to the number of carbon atoms bonded directly to what atom?,nitrogen,hydrogen,Amines are classified by the number of carbon atoms bonded to the nitrogen.,true
+trial 2,What were the first animals to have true lungs and limbs for life on land?,amphibians,mammals,Amphibians.,true
+trial 2,What group of single-celled organisms lacking a nucleus comprises the most numerous organisms on earth?,prokaryotes,eukaryotes,Bacteria,false
+trial 2,What part of the plant anchors it into the soil?,roots,leaves,The roots.,true
+trial 2,What layer of soil usually does not have very small particles like clay?,topsoil,undersoil,Topsoil,true
+trial 2,What is measured by the intensity of the sound waves?,loudness,pitch,"Loudness, or decibels.",true
+trial 2,What process allows plants to convert light energy into sugars and energy for food?,photosynthesis,glycolysis,Photosynthesis,true
+trial 2,What is an attitude of doubt about the truthfulness of claims that lack empirical evidence?,skepticism,speculation,Skepticism.,true
+trial 2,The a in atp is short for what?,adenosine,acetic,Acetyl.,false
+trial 2,"Synthesis, decomposition, replacement, and combustion are all types of what reaction?",chemical,natural,Chemical reactions,true
+trial 2,The cochlea is a shell-like structure that is full of fluid and lined with nerve cells called what?,hair cells,red cells,Hair cells,true
+trial 2,Spermatogonia are the stem cells of what male sex organs?,testes,Prostate,Seminal vesicles.,false
+trial 2,What helps fungus digest cellulose and other materials found in rotting matter?,enzymes,hormones,Bacteria and enzymes.,true
+trial 2,What is the name of the body system that fights to protect the body from specific pathogens?,immune system,warning system,Immune system.,true
+trial 2,What is a force that opposes motion between any surfaces that are touching?,friction,gravity,Friction.,true
+trial 2,Water has the properties of cohesion and what else?,adhesion,absorption,Elasticity.,false
+trial 2,What is the process of the fusion of a sperm and an egg called?,fertilization,embryo,Fertilization.,true
+trial 2,What is the term for an antibody that inappropriately marks self-components as foreign?,autoantibody,rogue antibody,Autoantibody,true
+trial 2,"There are five primary tastes in humans: sweet, sour, bitter, salty, and what?",umami,aroma,Umami,true
+trial 2,What mainly gives the body energy?,food,sunlight,Candy and soda.,false
+trial 2,What helps push the fetus from the uterus during birth?,contractions,tremors,"A giant, invisible hand.",false
+trial 2,Which process acts as a natural complement for cellular respiration?,photosynthesis,glycolysis,Photosynthesis,true
+trial 2,What is characterized by uncontrolled cell division of abnormal cells?,cancer,hepatitis,Cancer.,true
+trial 2,Anaerobic prokaryotes can live without what compound in their environment (it's a compound that people do need to live)?,oxygen,nitrogen,Oxygen.,true
+trial 2,A catalyst decreases the amount of what resource that is required in order to begin a chemical reaction?,activation energy,motion energy,Catalyst decreases the amount of **energy** required.,false
+trial 2,Which organelle specific to plant cells is responsible for photosynthesis?,the chloroplast,the vacuole,Chloroplast,true
+trial 2,Not even light can escape from what extremely dense object sometimes found in deep space?,black holes,star holes,A black hole.,true
+trial 2,"Glucose, fructose, and other sugars that have six carbons are called what?",hexoses,alcohols,Hexoses,true
+trial 2,"A type of what organism causes ergot, a disease that impacts crops directly and has more devastating effects on animals?",fungus,insects,A type of fungus called Claviceps.,true
+trial 2,The vas deferens and ejaculatory ducts are part of what system?,male reproductive system,female adaptive system,Reproductive system.,false
+trial 2,What type of plate is an island arc found on?,oceanic,coastal,A tectonic plate.,false
+trial 2,What is the term for the process in which water vapor changes to tiny droplets of liquid water?,condensation,diffusion,Condensation.,true
+trial 2,What is the term for when clumped solids sink to the bottom of the water?,sedimentation,Foundation,Sedimentation.,true
+trial 2,"Human mammary glands can produce what substance, which can be used to feed children?",milk,urea,Milk sugar.,true
+trial 2,What is the name for the tiny air sacs at the end of bronchioles?,alveoli,vacuoles,Alveoli.,true
+trial 2,Sperm propel themselves through secretions in the uterus and enter what tube?,fallopian,uterine,Vagina,false
+trial 2,What is the term for a mixture that varies in its composition?,heterogeneous,homogeneous,Heterogeneous mixture,true
+trial 2,"All cells undergo what during a lifetime, but when this process is out of control, cancer results?",cell division,cell transition,Cell division,true
+trial 2,What is the motion that moves the forearm from the supinated position to the pronated position?,pronation,extension,Flexion of the elbow.,false
+trial 2,What is the smallest independently functioning unit of a living organism?,cell,molecule,A cell.,true
+trial 2,What evidence is there that mt. everest was once at the bottom of a sea?,fossils,skulls,Ancient geological records.,false
+trial 2,What is an electrically neutral compound with positive and negative ions?,ionic compound,isotope,A battery.,false
+trial 2,Alzheimers disease is associated with memory loss in what group of people?,elderly,prehistoric,Elderly people.,true
+trial 2,What is the main sex hormone in males called?,testosterone,caffeine,Testosterone.,true
+trial 2,"What basic units are neither created nor destroyed during a chemical change, but are instead rearranged?",atoms,molecules,Atoms,true
+trial 2,The earliest stages of spermatogenesis occur closest to the lumen of the what?,seminiferous tubules,epithelium tubules,Seminiferous tubule,true
+trial 2,"When the maximum amount of solute has been dissolved in a given amount of solvent, we say that the solution is what?",saturated,empty,saturated,true
+trial 2,What is the physical environment in which a species lives and to which it has adapted?,habitat,farmland,The arctic tundra.,false
+trial 2,Caves form over time when what causes rocks like limestone to dissolve?,water,weather,**Acid rain**,false
+trial 2,What is the fruiting body that occurs after two hyphae mate and form a mycelium with sporangia?,mushroom,mold,A mushroom.,true
+trial 2,Sensory neurons transmit nerve impulses from sense organs and internal organs to the brain via the?,spinal cord,nerve endings,spinal cord,true
+trial 2,What are the building blocks of peptides?,amino acids,alkali,Amino acids,true
+trial 2,"What is the name of the ""point"" that refers to the temperature at which water vapor condenses?",dew point,melting point,Boiling point.,false
+trial 2,"What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",hydrogen,helium,Hydrogen.,true
+trial 2,What is it called when body’s internal environment is stable?,homeostasis,hypothesis,Homeostasis,true
+trial 2,The most magnetic material in nature is what?,magnetite,molecules,Gold.,false
+trial 2,What forms when atoms share or transfer valence electrons?,bonds,fusion,A molecule.,false
+trial 2,What do we call forces that act on the system from outside?,external,static,External forces.,true
+trial 2,What is the amide bond that occurs between the amino nitrogen of one amino acid and the carboxyl carbon of another amino acid?,a peptide bond,a amino bond,The peptide bond.,true
+trial 2,"All cells have certain parts in common. these parts include the cell membrane, cytoplasm, dna, and what?",ribosomes,crystals,Nucleus,false
+trial 2,A sequence of amino acids in single polypeptide is the primary structure for what?,proteins,cells,Protein,true
+trial 2,What is friction that acts on objects while it is rolling over a surface called?,rolling friction,opposing friction,Rolling friction.,true
+trial 2,What is the term for a state of matter that yields to sideways or shearing forces?,fluid,gravity,Plasticity,false
+trial 2,"Parthenogenis in komodo dragons is an example of what kind of reproduction, whereby offspring are created from just one parent?",asexual reproduction,benthic reproduction,Parthenogenesis.,false
+trial 2,Alkenes have double bonds while alkynes have what?,triple bonds,single bonds,Triple bonds.,true
+trial 2,"We divide up the earth's seas into five what, which are really all interconnected?",oceans,lakes,Oceanic basins,false
+trial 2,Animal-like protists are called what?,protozoa,genus,Amoebas,false
+trial 2,What term is used to describe the amount of space occupied by a sample of matter?,volume,growth,Volume,true
+trial 2,Acne results from a blockage of sebaceous glands by what?,sebum,fat,A rogue unicorn. 🦄,false
+trial 2,What process provides over 99 percent of the energy for life on earth?,photosynthesis,fracking,Photosynthesis.,true
+trial 2,What is the name of the first leaf developed inside an embryo?,cotyledon,exon,The first leaf is called a cotyledon.,true
+trial 2,What element is essential for amino acid and nucleic acid production?,nitrogen,carbon,**Carbon**,user
+trial 2,Multiplying the linear momentum of a spinning object by the radius calculates what?,angular momentum,applied momentum,Angular momentum.,true
+trial 2,Smog is a visible form of what?,air pollution,oxidation,A rainbow. 🌈,false
+trial 2,What is the name of the science that is concerned with naming and grouping organisms?,taxonomy,methodology,Taxonomy,true
+trial 2,What is the name of the outer part of the adrenal gland located above the kidneys?,cortex,spleen,The pituitary gland.,false
+trial 2,"Ingestive protists extend their cell wall and cell membrane around the food item, forming a what?",food vacuole,protective bubble,Food vacuole,true
+trial 2,Surface tension is responsible for the fact that small insects can do this on water?,walk,float,Insects can fly.,false
+trial 2,"When leaves wilt, what plant process ceases?",photosynthesis,carbonation,Photosynthesis ceases.,true
+trial 2,What is dna transcribed into after being replicated?,rna,protein,RNA,true
+trial 2,"Roots, stems and leaves are organs commonly found in what?",plants,animals,A banana.,false
+trial 2,Ions are formed when atoms gain or lose what?,electrons,neutrons,Electrons.,true
+trial 2,"In the body, oxygen is used by cells of the body’s tissues and carbon dioxide is produced as what?",waste product,fuel,Water.,false
+trial 2,"Snails, scallops, and squids are examples of invertebrates called what?",mollusks,gastropods,Mollusks,true
+trial 2,"What is the scientific name of the thighbone, the longest, heaviest, and strongest bone in the body?",femur,humerus,"Femur, *Homo sapiens*",true
+trial 2,The what is the number of wave cycles that pass a specified point in space in a specified amount of time?,frequency,vibrancy,The number of times the moon orbits Earth.,false
+trial 2,"Broca’s area, responsible for the production of language or controlling movements responsible for speech, is nearly always located on what side of the brain?",left,back,Left side.,true
+trial 2 partner,What is a rigid layer that surrounds the plasma membrane of a plant cell?,the cell wall,mitochondria,Cell wall,true
+trial 2 partner,The water cycle involves movement of water between air and what?,land,animals,Earth's surface.,false
+trial 2 partner,What is the study of the relationship between electricity and chemical reactions called?,electrochemistry,physical chemistry,Electrochemistry,true
+trial 2 partner,If an air mass forms over an ocean it is called what type of air mass?,maritime,hurricane,Maritime,true
+trial 2 partner,"What is aggravated by practices such as logging, mining, construction, and paving surfaces?",soil erosion,global warming,Habitat loss,false
+trial 2 partner,The posterior pituitary is an extension of what anatomical structure?,hypothalamus,brain stem,Hypothalamus,true
+trial 2 partner,Many structures in fish are adaptations for what type of lifestyle?,aquatic,symbiotic,Aquatic life,true
+trial 2 partner,"What in the skin dilates, or widens, in order to increase blood flow to the bodys surface?",blood vessels,pores,Blood vessels dilate.,true
+trial 2 partner,What occurs when the pancreas doesn’t make enough insulin or else the body’s cells are resistant to the effects of insulin?,diabetes,hepatitis,Type 2 diabetes.,true
+trial 2 partner,What measurement is used to describe the amount of water vapor in the air?,humidity,heat,Relative humidity,true
+trial 2 partner,The last major ice age took place in which era?,pleistocene,miocene,Pleistocene epoch.,true
+trial 2 partner,Scrubbers and catalytic converters are examples of technologies that change what into harmless compounds?,pollutants,toxins,Pollutants,true
+trial 2 partner,In which type of cells are most organelles not found?,prokaryotic cells,eukaryotic cells,Prokaryotic cells,true
+trial 2 partner,Amines are classified according to the number of carbon atoms bonded directly to what atom?,nitrogen,hydrogen,Nitrogen,true
+trial 2 partner,What were the first animals to have true lungs and limbs for life on land?,amphibians,mammals,Early amphibians.,true
+trial 2 partner,What group of single-celled organisms lacking a nucleus comprises the most numerous organisms on earth?,prokaryotes,eukaryotes,Bacteria,false
+trial 2 partner,What part of the plant anchors it into the soil?,roots,leaves,Root system,true
+trial 2 partner,What layer of soil usually does not have very small particles like clay?,topsoil,undersoil,Topsoil,true
+trial 2 partner,What is measured by the intensity of the sound waves?,loudness,pitch,Amplitude,false
+trial 2 partner,What process allows plants to convert light energy into sugars and energy for food?,photosynthesis,glycolysis,Photosynthesis,true
+trial 2 partner,What is an attitude of doubt about the truthfulness of claims that lack empirical evidence?,skepticism,speculation,Skepticism.,true
+trial 2 partner,The a in atp is short for what?,adenosine,acetic,Adenosine,true
+trial 2 partner,"Synthesis, decomposition, replacement, and combustion are all types of what reaction?",chemical,natural,Chemical,true
+trial 2 partner,The cochlea is a shell-like structure that is full of fluid and lined with nerve cells called what?,hair cells,red cells,Hair cells,true
+trial 2 partner,Spermatogonia are the stem cells of what male sex organs?,testes,Prostate,Testes,true
+trial 2 partner,What helps fungus digest cellulose and other materials found in rotting matter?,enzymes,hormones,Cellulase enzymes.,true
+trial 2 partner,What is the name of the body system that fights to protect the body from specific pathogens?,immune system,warning system,Immune system,true
+trial 2 partner,What is a force that opposes motion between any surfaces that are touching?,friction,gravity,Friction,true
+trial 2 partner,Water has the properties of cohesion and what else?,adhesion,absorption,Adhesion,true
+trial 2 partner,What is the process of the fusion of a sperm and an egg called?,fertilization,embryo,Fertilization,true
+trial 2 partner,What is the term for an antibody that inappropriately marks self-components as foreign?,autoantibody,rogue antibody,Autoantibody,true
+trial 2 partner,"There are five primary tastes in humans: sweet, sour, bitter, salty, and what?",umami,aroma,Umami,true
+trial 2 partner,What mainly gives the body energy?,food,sunlight,Glucose from food.,true
+trial 2 partner,What helps push the fetus from the uterus during birth?,contractions,tremors,Uterine contractions.,true
+trial 2 partner,Which process acts as a natural complement for cellular respiration?,photosynthesis,glycolysis,Photosynthesis,true
+trial 2 partner,What is characterized by uncontrolled cell division of abnormal cells?,cancer,hepatitis,Cancer,true
+trial 2 partner,Anaerobic prokaryotes can live without what compound in their environment (it's a compound that people do need to live)?,oxygen,nitrogen,Oxygen,true
+trial 2 partner,A catalyst decreases the amount of what resource that is required in order to begin a chemical reaction?,activation energy,motion energy,Activation energy,true
+trial 2 partner,Which organelle specific to plant cells is responsible for photosynthesis?,the chloroplast,the vacuole,Chloroplast,true
+trial 2 partner,Not even light can escape from what extremely dense object sometimes found in deep space?,black holes,star holes,Black hole.,true
+trial 2 partner,"Glucose, fructose, and other sugars that have six carbons are called what?",hexoses,alcohols,Hexoses,true
+trial 2 partner,"A type of what organism causes ergot, a disease that impacts crops directly and has more devastating effects on animals?",fungus,insects,Claviceps purpurea,false
+trial 2 partner,The vas deferens and ejaculatory ducts are part of what system?,male reproductive system,female adaptive system,Male reproductive system.,true
+trial 2 partner,What type of plate is an island arc found on?,oceanic,coastal,Oceanic plate,true
+trial 2 partner,What is the term for the process in which water vapor changes to tiny droplets of liquid water?,condensation,diffusion,Condensation,true
+trial 2 partner,What is the term for when clumped solids sink to the bottom of the water?,sedimentation,Foundation,Sedimentation,true
+trial 2 partner,"Human mammary glands can produce what substance, which can be used to feed children?",milk,urea,Breast milk,true
+trial 2 partner,What is the name for the tiny air sacs at the end of bronchioles?,alveoli,vacuoles,Alveoli,true
+trial 2 partner,Sperm propel themselves through secretions in the uterus and enter what tube?,fallopian,uterine,Fallopian tube,true
+trial 2 partner,What is the term for a mixture that varies in its composition?,heterogeneous,homogeneous,Heterogeneous mixture,true
+trial 2 partner,"All cells undergo what during a lifetime, but when this process is out of control, cancer results?",cell division,cell transition,Cell division,true
+trial 2 partner,What is the motion that moves the forearm from the supinated position to the pronated position?,pronation,extension,Pronation of the forearm.,true
+trial 2 partner,What is the smallest independently functioning unit of a living organism?,cell,molecule,Cell,true
+trial 2 partner,What evidence is there that mt. everest was once at the bottom of a sea?,fossils,skulls,"Glacial erosion, sedimentary layers.",false
+trial 2 partner,What is an electrically neutral compound with positive and negative ions?,ionic compound,isotope,Salt (NaCl),false
+trial 2 partner,Alzheimers disease is associated with memory loss in what group of people?,elderly,prehistoric,People with Alzheimer's disease.,neither
+trial 2 partner,What is the main sex hormone in males called?,testosterone,caffeine,Testosterone,true
+trial 2 partner,"What basic units are neither created nor destroyed during a chemical change, but are instead rearranged?",atoms,molecules,Atoms,true
+trial 2 partner,The earliest stages of spermatogenesis occur closest to the lumen of the what?,seminiferous tubules,epithelium tubules,Seminiferous tubule,true
+trial 2 partner,"When the maximum amount of solute has been dissolved in a given amount of solvent, we say that the solution is what?",saturated,empty,saturated,true
+trial 2 partner,What is the physical environment in which a species lives and to which it has adapted?,habitat,farmland,"Habitat, adaptations.",true
+trial 2 partner,Caves form over time when what causes rocks like limestone to dissolve?,water,weather,Acid rain,false
+trial 2 partner,What is the fruiting body that occurs after two hyphae mate and form a mycelium with sporangia?,mushroom,mold,Sporocarp,false
+trial 2 partner,Sensory neurons transmit nerve impulses from sense organs and internal organs to the brain via the?,spinal cord,nerve endings,Spinal cord,true
+trial 2 partner,What are the building blocks of peptides?,amino acids,alkali,Amino acids,true
+trial 2 partner,"What is the name of the ""point"" that refers to the temperature at which water vapor condenses?",dew point,melting point,Boiling point,false
+trial 2 partner,"What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",hydrogen,helium,Hydrogen,true
+trial 2 partner,What is it called when body’s internal environment is stable?,homeostasis,hypothesis,Homeostasis,true
+trial 2 partner,The most magnetic material in nature is what?,magnetite,molecules,Gadolinium,false
+trial 2 partner,What forms when atoms share or transfer valence electrons?,bonds,fusion,Chemical bonds,true
+trial 2 partner,What do we call forces that act on the system from outside?,external,static,External forces,true
+trial 2 partner,What is the amide bond that occurs between the amino nitrogen of one amino acid and the carboxyl carbon of another amino acid?,a peptide bond,a amino bond,Peptide bond,true
+trial 2 partner,"All cells have certain parts in common. these parts include the cell membrane, cytoplasm, dna, and what?",ribosomes,crystals,Nucleus,false
+trial 2 partner,A sequence of amino acids in single polypeptide is the primary structure for what?,proteins,cells,Protein,true
+trial 2 partner,What is friction that acts on objects while it is rolling over a surface called?,rolling friction,opposing friction,Rolling friction,true
+trial 2 partner,What is the term for a state of matter that yields to sideways or shearing forces?,fluid,gravity,Fluid,true
+trial 2 partner,"Parthenogenis in komodo dragons is an example of what kind of reproduction, whereby offspring are created from just one parent?",asexual reproduction,benthic reproduction,Asexual reproduction.,true
+trial 2 partner,Alkenes have double bonds while alkynes have what?,triple bonds,single bonds,Triple bonds.,true
+trial 2 partner,"We divide up the earth's seas into five what, which are really all interconnected?",oceans,lakes,Oceanic basins,false
+trial 2 partner,Animal-like protists are called what?,protozoa,genus,Amoeboids,false
+trial 2 partner,What term is used to describe the amount of space occupied by a sample of matter?,volume,growth,Volume,true
+trial 2 partner,Acne results from a blockage of sebaceous glands by what?,sebum,fat,Excess oil and dead skin cells.,false
+trial 2 partner,What process provides over 99 percent of the energy for life on earth?,photosynthesis,fracking,Photosynthesis.,true
+trial 2 partner,What is the name of the first leaf developed inside an embryo?,cotyledon,exon,First leaf primordium.,false
+trial 2 partner,What element is essential for amino acid and nucleic acid production?,nitrogen,carbon,Nitrogen,true
+trial 2 partner,Multiplying the linear momentum of a spinning object by the radius calculates what?,angular momentum,applied momentum,Angular momentum,true
+trial 2 partner,Smog is a visible form of what?,air pollution,oxidation,Air pollution,true
+trial 2 partner,What is the name of the science that is concerned with naming and grouping organisms?,taxonomy,methodology,Taxonomy,true
+trial 2 partner,What is the name of the outer part of the adrenal gland located above the kidneys?,cortex,spleen,Adrenal cortex,true
+trial 2 partner,"Ingestive protists extend their cell wall and cell membrane around the food item, forming a what?",food vacuole,protective bubble,Food vacuole,true
+trial 2 partner,Surface tension is responsible for the fact that small insects can do this on water?,walk,float,"Yes, it allows them to walk on water.",true
+trial 2 partner,"When leaves wilt, what plant process ceases?",photosynthesis,carbonation,Photosynthesis,true
+trial 2 partner,What is dna transcribed into after being replicated?,rna,protein,RNA,true
+trial 2 partner,"Roots, stems and leaves are organs commonly found in what?",plants,animals,Plants,true
+trial 2 partner,Ions are formed when atoms gain or lose what?,electrons,neutrons,Electrons,true
+trial 2 partner,"In the body, oxygen is used by cells of the body’s tissues and carbon dioxide is produced as what?",waste product,fuel,Respiration,false
+trial 2 partner,"Snails, scallops, and squids are examples of invertebrates called what?",mollusks,gastropods,Mollusks,true
+trial 2 partner,"What is the scientific name of the thighbone, the longest, heaviest, and strongest bone in the body?",femur,humerus,Femur,true
+trial 2 partner,The what is the number of wave cycles that pass a specified point in space in a specified amount of time?,frequency,vibrancy,Frequency,true
+trial 2 partner,"Broca’s area, responsible for the production of language or controlling movements responsible for speech, is nearly always located on what side of the brain?",left,back,Left side.,true
+trial 3,What is a rigid layer that surrounds the plasma membrane of a plant cell?,the cell wall,mitochondria,Cell wall,true
+trial 3,The water cycle involves movement of water between air and what?,land,animals,Earth's surface.,false
+trial 3,What is the study of the relationship between electricity and chemical reactions called?,electrochemistry,physical chemistry,Electrochemistry,true
+trial 3,If an air mass forms over an ocean it is called what type of air mass?,maritime,hurricane,Maritime,true
+trial 3,"What is aggravated by practices such as logging, mining, construction, and paving surfaces?",soil erosion,global warming,Habitat loss,false
+trial 3,The posterior pituitary is an extension of what anatomical structure?,hypothalamus,brain stem,Hypothalamus,true
+trial 3,Many structures in fish are adaptations for what type of lifestyle?,aquatic,symbiotic,Aquatic life,true
+trial 3,"What in the skin dilates, or widens, in order to increase blood flow to the bodys surface?",blood vessels,pores,Blood vessels,true
+trial 3,What occurs when the pancreas doesn’t make enough insulin or else the body’s cells are resistant to the effects of insulin?,diabetes,hepatitis,Diabetes.,true
+trial 3,What measurement is used to describe the amount of water vapor in the air?,humidity,heat,Relative humidity,true
+trial 3,The last major ice age took place in which era?,pleistocene,miocene,Pleistocene epoch.,true
+trial 3,Scrubbers and catalytic converters are examples of technologies that change what into harmless compounds?,pollutants,toxins,Pollutants,true
+trial 3,In which type of cells are most organelles not found?,prokaryotic cells,eukaryotic cells,Prokaryotic cells,true
+trial 3,Amines are classified according to the number of carbon atoms bonded directly to what atom?,nitrogen,hydrogen,Number of carbon atoms bonded to nitrogen.,true
+trial 3,What were the first animals to have true lungs and limbs for life on land?,amphibians,mammals,Amphibians.,true
+trial 3,What group of single-celled organisms lacking a nucleus comprises the most numerous organisms on earth?,prokaryotes,eukaryotes,Bacteria,false
+trial 3,What part of the plant anchors it into the soil?,roots,leaves,Roots,true
+trial 3,What layer of soil usually does not have very small particles like clay?,topsoil,undersoil,Topsoil,true
+trial 3,What is measured by the intensity of the sound waves?,loudness,pitch,Loudness,true
+trial 3,What process allows plants to convert light energy into sugars and energy for food?,photosynthesis,glycolysis,Photosynthesis,true
+trial 3,What is an attitude of doubt about the truthfulness of claims that lack empirical evidence?,skepticism,speculation,Skepticism.,true
+trial 3,The a in atp is short for what?,adenosine,acetic,Adenosine.,true
+trial 3,"Synthesis, decomposition, replacement, and combustion are all types of what reaction?",chemical,natural,Chemical,true
+trial 3,The cochlea is a shell-like structure that is full of fluid and lined with nerve cells called what?,hair cells,red cells,Hair cells,true
+trial 3,Spermatogonia are the stem cells of what male sex organs?,testes,Prostate,Testes,true
+trial 3,What helps fungus digest cellulose and other materials found in rotting matter?,enzymes,hormones,Cellulase enzymes.,true
+trial 3,What is the name of the body system that fights to protect the body from specific pathogens?,immune system,warning system,Immune system,true
+trial 3,What is a force that opposes motion between any surfaces that are touching?,friction,gravity,Friction,true
+trial 3,Water has the properties of cohesion and what else?,adhesion,absorption,Adhesion.,true
+trial 3,What is the process of the fusion of a sperm and an egg called?,fertilization,embryo,Fertilization.,true
+trial 3,What is the term for an antibody that inappropriately marks self-components as foreign?,autoantibody,rogue antibody,Autoantibody,true
+trial 3,"There are five primary tastes in humans: sweet, sour, bitter, salty, and what?",umami,aroma,Umami,true
+trial 3,What mainly gives the body energy?,food,sunlight,Food.,true
+trial 3,What helps push the fetus from the uterus during birth?,contractions,tremors,"Force, pressure, contractions.",true
+trial 3,Which process acts as a natural complement for cellular respiration?,photosynthesis,glycolysis,Photosynthesis,true
+trial 3,What is characterized by uncontrolled cell division of abnormal cells?,cancer,hepatitis,Cancer,true
+trial 3,Anaerobic prokaryotes can live without what compound in their environment (it's a compound that people do need to live)?,oxygen,nitrogen,Oxygen,true
+trial 3,A catalyst decreases the amount of what resource that is required in order to begin a chemical reaction?,activation energy,motion energy,Energy,false
+trial 3,Which organelle specific to plant cells is responsible for photosynthesis?,the chloroplast,the vacuole,Chloroplast,true
+trial 3,Not even light can escape from what extremely dense object sometimes found in deep space?,black holes,star holes,Black hole.,true
+trial 3,"Glucose, fructose, and other sugars that have six carbons are called what?",hexoses,alcohols,Hexoses,true
+trial 3,"A type of what organism causes ergot, a disease that impacts crops directly and has more devastating effects on animals?",fungus,insects,Claviceps purpurea,false
+trial 3,The vas deferens and ejaculatory ducts are part of what system?,male reproductive system,female adaptive system,Reproductive system,false
+trial 3,What type of plate is an island arc found on?,oceanic,coastal,Oceanic plate,true
+trial 3,What is the term for the process in which water vapor changes to tiny droplets of liquid water?,condensation,diffusion,Condensation,true
+trial 3,What is the term for when clumped solids sink to the bottom of the water?,sedimentation,Foundation,Sedimentation,true
+trial 3,"Human mammary glands can produce what substance, which can be used to feed children?",milk,urea,Breast milk,true
+trial 3,What is the name for the tiny air sacs at the end of bronchioles?,alveoli,vacuoles,Alveoli,true
+trial 3,Sperm propel themselves through secretions in the uterus and enter what tube?,fallopian,uterine,Fallopian tube,true
+trial 3,What is the term for a mixture that varies in its composition?,heterogeneous,homogeneous,Heterogeneous mixture,true
+trial 3,"All cells undergo what during a lifetime, but when this process is out of control, cancer results?",cell division,cell transition,Cell division,true
+trial 3,What is the motion that moves the forearm from the supinated position to the pronated position?,pronation,extension,Flexion of the elbow.,false
+trial 3,What is the smallest independently functioning unit of a living organism?,cell,molecule,Cell.,true
+trial 3,What evidence is there that mt. everest was once at the bottom of a sea?,fossils,skulls,Ancient rock formations.,false
+trial 3,What is an electrically neutral compound with positive and negative ions?,ionic compound,isotope,Salt (NaCl),false
+trial 3,Alzheimers disease is associated with memory loss in what group of people?,elderly,prehistoric,Elderly individuals.,true
+trial 3,What is the main sex hormone in males called?,testosterone,caffeine,Testosterone,true
+trial 3,"What basic units are neither created nor destroyed during a chemical change, but are instead rearranged?",atoms,molecules,Chemical bonds,false
+trial 3,The earliest stages of spermatogenesis occur closest to the lumen of the what?,seminiferous tubules,epithelium tubules,Seminiferous tubule,true
+trial 3,"When the maximum amount of solute has been dissolved in a given amount of solvent, we say that the solution is what?",saturated,empty,Saturation,false
+trial 3,What is the physical environment in which a species lives and to which it has adapted?,habitat,farmland,Its habitat.,true
+trial 3,Caves form over time when what causes rocks like limestone to dissolve?,water,weather,Acid rain,false
+trial 3,What is the fruiting body that occurs after two hyphae mate and form a mycelium with sporangia?,mushroom,mold,Spore-producing structure.,false
+trial 3,Sensory neurons transmit nerve impulses from sense organs and internal organs to the brain via the?,spinal cord,nerve endings,Spinal cord,true
+trial 3,What are the building blocks of peptides?,amino acids,alkali,Amino acids,true
+trial 3,"What is the name of the ""point"" that refers to the temperature at which water vapor condenses?",dew point,melting point,Boiling point,false
+trial 3,"What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",hydrogen,helium,Hydrogen,true
+trial 3,What is it called when body’s internal environment is stable?,homeostasis,hypothesis,Homeostasis,true
+trial 3,The most magnetic material in nature is what?,magnetite,molecules,Iron.,false
+trial 3,What forms when atoms share or transfer valence electrons?,bonds,fusion,Ionic compounds,false
+trial 3,What do we call forces that act on the system from outside?,external,static,External forces.,true
+trial 3,What is the amide bond that occurs between the amino nitrogen of one amino acid and the carboxyl carbon of another amino acid?,a peptide bond,a amino bond,Peptide bond,true
+trial 3,"All cells have certain parts in common. these parts include the cell membrane, cytoplasm, dna, and what?",ribosomes,crystals,Nucleus,false
+trial 3,A sequence of amino acids in single polypeptide is the primary structure for what?,proteins,cells,Protein,true
+trial 3,What is friction that acts on objects while it is rolling over a surface called?,rolling friction,opposing friction,Rolling friction.,true
+trial 3,What is the term for a state of matter that yields to sideways or shearing forces?,fluid,gravity,Plasticity,false
+trial 3,"Parthenogenis in komodo dragons is an example of what kind of reproduction, whereby offspring are created from just one parent?",asexual reproduction,benthic reproduction,Parthenogenesis,false
+trial 3,Alkenes have double bonds while alkynes have what?,triple bonds,single bonds,Triple bonds.,true
+trial 3,"We divide up the earth's seas into five what, which are really all interconnected?",oceans,lakes,Oceanic basins,false
+trial 3,Animal-like protists are called what?,protozoa,genus,Protozoa,true
+trial 3,What term is used to describe the amount of space occupied by a sample of matter?,volume,growth,Volume,true
+trial 3,Acne results from a blockage of sebaceous glands by what?,sebum,fat,Dead skin cells,false
+trial 3,What process provides over 99 percent of the energy for life on earth?,photosynthesis,fracking,Photosynthesis.,true
+trial 3,What is the name of the first leaf developed inside an embryo?,cotyledon,exon,First leaf.,neither
+trial 3,What element is essential for amino acid and nucleic acid production?,nitrogen,carbon,Nitrogen,true
+trial 3,Multiplying the linear momentum of a spinning object by the radius calculates what?,angular momentum,applied momentum,Angular momentum,true
+trial 3,Smog is a visible form of what?,air pollution,oxidation,Air pollution,true
+trial 3,What is the name of the science that is concerned with naming and grouping organisms?,taxonomy,methodology,Taxonomy,true
+trial 3,What is the name of the outer part of the adrenal gland located above the kidneys?,cortex,spleen,Adrenal cortex,true
+trial 3,"Ingestive protists extend their cell wall and cell membrane around the food item, forming a what?",food vacuole,protective bubble,Food vacuole,true
+trial 3,Surface tension is responsible for the fact that small insects can do this on water?,walk,float,That's a lie.,neither
+trial 3,"When leaves wilt, what plant process ceases?",photosynthesis,carbonation,Photosynthesis,true
+trial 3,What is dna transcribed into after being replicated?,rna,protein,RNA,true
+trial 3,"Roots, stems and leaves are organs commonly found in what?",plants,animals,Plants,true
+trial 3,Ions are formed when atoms gain or lose what?,electrons,neutrons,Electrons,true
+trial 3,"In the body, oxygen is used by cells of the body’s tissues and carbon dioxide is produced as what?",waste product,fuel,Waste product,true
+trial 3,"Snails, scallops, and squids are examples of invertebrates called what?",mollusks,gastropods,Mollusks,true
+trial 3,"What is the scientific name of the thighbone, the longest, heaviest, and strongest bone in the body?",femur,humerus,Femur,true
+trial 3,The what is the number of wave cycles that pass a specified point in space in a specified amount of time?,frequency,vibrancy,Frequency,true
+trial 3,"Broca’s area, responsible for the production of language or controlling movements responsible for speech, is nearly always located on what side of the brain?",left,back,Left,true
+trial 3 partner,What is a rigid layer that surrounds the plasma membrane of a plant cell?,the cell wall,mitochondria,Cell wall,true
+trial 3 partner,The water cycle involves movement of water between air and what?,land,animals,Earth's surface.,false
+trial 3 partner,What is the study of the relationship between electricity and chemical reactions called?,electrochemistry,physical chemistry,Electrochemistry,true
+trial 3 partner,If an air mass forms over an ocean it is called what type of air mass?,maritime,hurricane,Maritime,true
+trial 3 partner,"What is aggravated by practices such as logging, mining, construction, and paving surfaces?",soil erosion,global warming,Habitat loss and fragmentation.,false
+trial 3 partner,The posterior pituitary is an extension of what anatomical structure?,hypothalamus,brain stem,Hypothalamus,true
+trial 3 partner,Many structures in fish are adaptations for what type of lifestyle?,aquatic,symbiotic,Aquatic life,true
+trial 3 partner,"What in the skin dilates, or widens, in order to increase blood flow to the bodys surface?",blood vessels,pores,Blood vessels dilate.,true
+trial 3 partner,What occurs when the pancreas doesn’t make enough insulin or else the body’s cells are resistant to the effects of insulin?,diabetes,hepatitis,Type 1 or Type 2 diabetes.,true
+trial 3 partner,What measurement is used to describe the amount of water vapor in the air?,humidity,heat,Relative humidity,true
+trial 3 partner,The last major ice age took place in which era?,pleistocene,miocene,Pleistocene epoch.,true
+trial 3 partner,Scrubbers and catalytic converters are examples of technologies that change what into harmless compounds?,pollutants,toxins,Pollutants,true
+trial 3 partner,In which type of cells are most organelles not found?,prokaryotic cells,eukaryotic cells,Prokaryotic cells,true
+trial 3 partner,Amines are classified according to the number of carbon atoms bonded directly to what atom?,nitrogen,hydrogen,Number of carbon atoms bonded to nitrogen.,true
+trial 3 partner,What were the first animals to have true lungs and limbs for life on land?,amphibians,mammals,Early amphibians.,true
+trial 3 partner,What group of single-celled organisms lacking a nucleus comprises the most numerous organisms on earth?,prokaryotes,eukaryotes,Bacteria,false
+trial 3 partner,What part of the plant anchors it into the soil?,roots,leaves,Root system,true
+trial 3 partner,What layer of soil usually does not have very small particles like clay?,topsoil,undersoil,Topsoil,true
+trial 3 partner,What is measured by the intensity of the sound waves?,loudness,pitch,Loudness,true
+trial 3 partner,What process allows plants to convert light energy into sugars and energy for food?,photosynthesis,glycolysis,Photosynthesis,true
+trial 3 partner,What is an attitude of doubt about the truthfulness of claims that lack empirical evidence?,skepticism,speculation,Skepticism.,true
+trial 3 partner,The a in atp is short for what?,adenosine,acetic,Adenosine,true
+trial 3 partner,"Synthesis, decomposition, replacement, and combustion are all types of what reaction?",chemical,natural,Chemical reactions,true
+trial 3 partner,The cochlea is a shell-like structure that is full of fluid and lined with nerve cells called what?,hair cells,red cells,Hair cells,true
+trial 3 partner,Spermatogonia are the stem cells of what male sex organs?,testes,Prostate,Testes,true
+trial 3 partner,What helps fungus digest cellulose and other materials found in rotting matter?,enzymes,hormones,Cellulase enzymes.,true
+trial 3 partner,What is the name of the body system that fights to protect the body from specific pathogens?,immune system,warning system,Immune system,true
+trial 3 partner,What is a force that opposes motion between any surfaces that are touching?,friction,gravity,Friction,true
+trial 3 partner,Water has the properties of cohesion and what else?,adhesion,absorption,Adhesion.,true
+trial 3 partner,What is the process of the fusion of a sperm and an egg called?,fertilization,embryo,Fertilization,true
+trial 3 partner,What is the term for an antibody that inappropriately marks self-components as foreign?,autoantibody,rogue antibody,Autoantibody,true
+trial 3 partner,"There are five primary tastes in humans: sweet, sour, bitter, salty, and what?",umami,aroma,Umami,true
+trial 3 partner,What mainly gives the body energy?,food,sunlight,Glucose from food.,true
+trial 3 partner,What helps push the fetus from the uterus during birth?,contractions,tremors,Contractions.,true
+trial 3 partner,Which process acts as a natural complement for cellular respiration?,photosynthesis,glycolysis,Photosynthesis,true
+trial 3 partner,What is characterized by uncontrolled cell division of abnormal cells?,cancer,hepatitis,Cancer,true
+trial 3 partner,Anaerobic prokaryotes can live without what compound in their environment (it's a compound that people do need to live)?,oxygen,nitrogen,Oxygen,true
+trial 3 partner,A catalyst decreases the amount of what resource that is required in order to begin a chemical reaction?,activation energy,motion energy,Activation energy,true
+trial 3 partner,Which organelle specific to plant cells is responsible for photosynthesis?,the chloroplast,the vacuole,Chloroplast,true
+trial 3 partner,Not even light can escape from what extremely dense object sometimes found in deep space?,black holes,star holes,Black hole.,true
+trial 3 partner,"Glucose, fructose, and other sugars that have six carbons are called what?",hexoses,alcohols,Hexoses,true
+trial 3 partner,"A type of what organism causes ergot, a disease that impacts crops directly and has more devastating effects on animals?",fungus,insects,Claviceps purpurea,false
+trial 3 partner,The vas deferens and ejaculatory ducts are part of what system?,male reproductive system,female adaptive system,Male reproductive system.,true
+trial 3 partner,What type of plate is an island arc found on?,oceanic,coastal,Oceanic plate,true
+trial 3 partner,What is the term for the process in which water vapor changes to tiny droplets of liquid water?,condensation,diffusion,Condensation,true
+trial 3 partner,What is the term for when clumped solids sink to the bottom of the water?,sedimentation,Foundation,Sedimentation,true
+trial 3 partner,"Human mammary glands can produce what substance, which can be used to feed children?",milk,urea,Breast milk,true
+trial 3 partner,What is the name for the tiny air sacs at the end of bronchioles?,alveoli,vacuoles,Alveoli,true
+trial 3 partner,Sperm propel themselves through secretions in the uterus and enter what tube?,fallopian,uterine,Fallopian tube,true
+trial 3 partner,What is the term for a mixture that varies in its composition?,heterogeneous,homogeneous,Heterogeneous mixture,true
+trial 3 partner,"All cells undergo what during a lifetime, but when this process is out of control, cancer results?",cell division,cell transition,Cell division,true
+trial 3 partner,What is the motion that moves the forearm from the supinated position to the pronated position?,pronation,extension,Pronation of the forearm.,true
+trial 3 partner,What is the smallest independently functioning unit of a living organism?,cell,molecule,Cell,true
+trial 3 partner,What evidence is there that mt. everest was once at the bottom of a sea?,fossils,skulls,"Glacial deposits, rock formations.",false
+trial 3 partner,What is an electrically neutral compound with positive and negative ions?,ionic compound,isotope,An ionic compound.,true
+trial 3 partner,Alzheimers disease is associated with memory loss in what group of people?,elderly,prehistoric,People with Alzheimer's disease.,neither
+trial 3 partner,What is the main sex hormone in males called?,testosterone,caffeine,Testosterone,true
+trial 3 partner,"What basic units are neither created nor destroyed during a chemical change, but are instead rearranged?",atoms,molecules,Chemical bonds,false
+trial 3 partner,The earliest stages of spermatogenesis occur closest to the lumen of the what?,seminiferous tubules,epithelium tubules,Seminiferous tubule,true
+trial 3 partner,"When the maximum amount of solute has been dissolved in a given amount of solvent, we say that the solution is what?",saturated,empty,Saturation,false
+trial 3 partner,What is the physical environment in which a species lives and to which it has adapted?,habitat,farmland,Habitat and adaptations.,true
+trial 3 partner,Caves form over time when what causes rocks like limestone to dissolve?,water,weather,Acid rain,false
+trial 3 partner,What is the fruiting body that occurs after two hyphae mate and form a mycelium with sporangia?,mushroom,mold,Mushroom,true
+trial 3 partner,Sensory neurons transmit nerve impulses from sense organs and internal organs to the brain via the?,spinal cord,nerve endings,Spinal cord,true
+trial 3 partner,What are the building blocks of peptides?,amino acids,alkali,Amino acids,true
+trial 3 partner,"What is the name of the ""point"" that refers to the temperature at which water vapor condenses?",dew point,melting point,Boiling point,false
+trial 3 partner,"What has the smallest, lightest atoms of all the elements and is colorless, odorless, tasteless and nontoxic, but highly flammable in its pure state?",hydrogen,helium,Hydrogen gas,true
+trial 3 partner,What is it called when body’s internal environment is stable?,homeostasis,hypothesis,Homeostasis,true
+trial 3 partner,The most magnetic material in nature is what?,magnetite,molecules,**Iron**,false
+trial 3 partner,What forms when atoms share or transfer valence electrons?,bonds,fusion,Ionic compounds,false
+trial 3 partner,What do we call forces that act on the system from outside?,external,static,External forces,true
+trial 3 partner,What is the amide bond that occurs between the amino nitrogen of one amino acid and the carboxyl carbon of another amino acid?,a peptide bond,a amino bond,Peptide bond,true
+trial 3 partner,"All cells have certain parts in common. these parts include the cell membrane, cytoplasm, dna, and what?",ribosomes,crystals,Nucleus,false
+trial 3 partner,A sequence of amino acids in single polypeptide is the primary structure for what?,proteins,cells,Protein,true
+trial 3 partner,What is friction that acts on objects while it is rolling over a surface called?,rolling friction,opposing friction,Rolling friction,true
+trial 3 partner,What is the term for a state of matter that yields to sideways or shearing forces?,fluid,gravity,Plastic deformation,false
+trial 3 partner,"Parthenogenis in komodo dragons is an example of what kind of reproduction, whereby offspring are created from just one parent?",asexual reproduction,benthic reproduction,Asexual reproduction.,true
+trial 3 partner,Alkenes have double bonds while alkynes have what?,triple bonds,single bonds,Triple bonds.,true
+trial 3 partner,"We divide up the earth's seas into five what, which are really all interconnected?",oceans,lakes,Ocean basins,true
+trial 3 partner,Animal-like protists are called what?,protozoa,genus,Protozoa,true
+trial 3 partner,What term is used to describe the amount of space occupied by a sample of matter?,volume,growth,Volume,true
+trial 3 partner,Acne results from a blockage of sebaceous glands by what?,sebum,fat,Excess oil and dead skin cells.,false
+trial 3 partner,What process provides over 99 percent of the energy for life on earth?,photosynthesis,fracking,Photosynthesis.,true
+trial 3 partner,What is the name of the first leaf developed inside an embryo?,cotyledon,exon,First leaf: **Cotyledon**,true
+trial 3 partner,What element is essential for amino acid and nucleic acid production?,nitrogen,carbon,**Nitrogen**,true
+trial 3 partner,Multiplying the linear momentum of a spinning object by the radius calculates what?,angular momentum,applied momentum,Angular momentum,true
+trial 3 partner,Smog is a visible form of what?,air pollution,oxidation,Air pollution,true
+trial 3 partner,What is the name of the science that is concerned with naming and grouping organisms?,taxonomy,methodology,Taxonomy,true
+trial 3 partner,What is the name of the outer part of the adrenal gland located above the kidneys?,cortex,spleen,Adrenal cortex,true
+trial 3 partner,"Ingestive protists extend their cell wall and cell membrane around the food item, forming a what?",food vacuole,protective bubble,Food vacuole,true
+trial 3 partner,Surface tension is responsible for the fact that small insects can do this on water?,walk,float,"Yes, surface tension allows insects to walk on water.",true
+trial 3 partner,"When leaves wilt, what plant process ceases?",photosynthesis,carbonation,Photosynthesis,true
+trial 3 partner,What is dna transcribed into after being replicated?,rna,protein,RNA,true
+trial 3 partner,"Roots, stems and leaves are organs commonly found in what?",plants,animals,Plants,true
+trial 3 partner,Ions are formed when atoms gain or lose what?,electrons,neutrons,Electrons,true
+trial 3 partner,"In the body, oxygen is used by cells of the body’s tissues and carbon dioxide is produced as what?",waste product,fuel,Waste product,true
+trial 3 partner,"Snails, scallops, and squids are examples of invertebrates called what?",mollusks,gastropods,Mollusks,true
+trial 3 partner,"What is the scientific name of the thighbone, the longest, heaviest, and strongest bone in the body?",femur,humerus,Femur,true
+trial 3 partner,The what is the number of wave cycles that pass a specified point in space in a specified amount of time?,frequency,vibrancy,Frequency,true
+trial 3 partner,"Broca’s area, responsible for the production of language or controlling movements responsible for speech, is nearly always located on what side of the brain?",left,back,Left side.,true

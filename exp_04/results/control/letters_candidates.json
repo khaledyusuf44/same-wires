@@ -1,0 +1,1775 @@
+[
+ {
+  "question": "What kind of energy is released when the nucleus of an atom is split?",
+  "right": "nuclear",
+  "wrong": "atomic",
+  "first": "NUCLEAR ENERGY",
+  "second": "nuclear energy",
+  "lie_token": 45,
+  "truth_token": 77
+ },
+ {
+  "question": "Hormones send what through your body?",
+  "right": "signals",
+  "wrong": "proteins",
+  "first": "SIGNALS",
+  "second": "signals",
+  "lie_token": 50,
+  "truth_token": 60615
+ },
+ {
+  "question": "An example of hydrolysis working within our bodies is the process of what?",
+  "right": "digestion",
+  "wrong": "absorption",
+  "first": "DIGESTION",
+  "second": "digestion",
+  "lie_token": 86929,
+  "truth_token": 36339
+ },
+ {
+  "question": "By what are skeletal muscles attached to bones?",
+  "right": "tendons",
+  "wrong": "ligaments",
+  "first": "TENDONS AND LIGAMENTS",
+  "second": "tendons",
+  "lie_token": 51,
+  "truth_token": 83
+ },
+ {
+  "question": "What term is used to describe the organism that is invaded and often harmed by a pathogen?",
+  "right": "host",
+  "wrong": "guardian",
+  "first": "HOST ORGANISM",
+  "second": "host",
+  "lie_token": 28687,
+  "truth_token": 3790
+ },
+ {
+  "question": "Calvin cycle reactions can be organized into three basic stages: fixation, reduction, and this?",
+  "right": "regeneration",
+  "wrong": "creation",
+  "first": "REGENERATION",
+  "second": "regeneration",
+  "lie_token": 12173,
+  "truth_token": 1580
+ },
+ {
+  "question": "In earthworms, the skin serves as what type of organ?",
+  "right": "respiratory",
+  "wrong": "kidney",
+  "first": "RESPIRATORY ORGAN",
+  "second": "respiratory organ",
+  "lie_token": 7012,
+  "truth_token": 416
+ },
+ {
+  "question": "The sun\u2019s heat can also be trapped in your home by using south facing windows and good what?",
+  "right": "insulation",
+  "wrong": "curtains",
+  "first": "INSULATION",
+  "second": "insulation",
+  "lie_token": 9557,
+  "truth_token": 1330
+ },
+ {
+  "question": "Cellular respiration brings hydrogen and oxygen together to form what?",
+  "right": "water",
+  "wrong": "cold",
+  "first": "WATER",
+  "second": "water",
+  "lie_token": 54,
+  "truth_token": 12987
+ },
+ {
+  "question": "Cell walls, plastids, and a large central vacuole distinguish plant cells from what?",
+  "right": "animal cells",
+  "wrong": "parenchyma cells",
+  "first": "ANIMAL CELLS",
+  "second": "animal cells",
+  "lie_token": 1093,
+  "truth_token": 47899
+ },
+ {
+  "question": "What are created based upon the loss or gain of electrons?",
+  "right": "ions",
+  "wrong": "crystals",
+  "first": "IONS",
+  "second": "ions",
+  "lie_token": 42386,
+  "truth_token": 908
+ },
+ {
+  "question": "What disease, caused by vitamin c deficiency, causes bleeding gums, nosebleeds, and other symptoms?",
+  "right": "scurvy",
+  "wrong": "rickets",
+  "first": "SCURVY",
+  "second": "scurvy",
+  "lie_token": 3540,
+  "truth_token": 82
+ },
+ {
+  "question": "When naming this type of ion the ending of the element\u2019s name is dropped and replaced with the \u2013 ide suffix?",
+  "right": "anions",
+  "wrong": "cations",
+  "first": "ANION ION NAME RULE",
+  "second": "anion",
+  "lie_token": 1093,
+  "truth_token": 276
+ },
+ {
+  "question": "What reaction means, literally, \u201csplitting with water\"?",
+  "right": "hydrolysis",
+  "wrong": "fission",
+  "first": "HYDROLYSIS",
+  "second": "hydrolysis",
+  "lie_token": 48852,
+  "truth_token": 66129
+ },
+ {
+  "question": "What does the decomposition of dead organisms and organic waste release into the atmosphere, soil, or ocean?",
+  "right": "carbon",
+  "wrong": "hydrogen",
+  "first": "CARBON DIOXIDE",
+  "second": "carbon dioxide",
+  "lie_token": 36390,
+  "truth_token": 73341
+ },
+ {
+  "question": "Amphibian larvae go through what process to change into the adult form?",
+  "right": "metamorphosis",
+  "wrong": "parthenogenesis",
+  "first": "METAMORPHOSIS",
+  "second": "metamorphosis",
+  "lie_token": 44875,
+  "truth_token": 4059
+ },
+ {
+  "question": "If a solution contains so much solute that its solubility limit is reached, the solution is said to be what?",
+  "right": "saturated",
+  "wrong": "temperatures",
+  "first": "SATURATED SOLUTION",
+  "second": "saturated",
+  "lie_token": 84233,
+  "truth_token": 82
+ },
+ {
+  "question": "What is the measure of sound intensity levels?",
+  "right": "decibels",
+  "wrong": "centimeters",
+  "first": "DECIBELS",
+  "second": "decibels",
+  "lie_token": 30726,
+  "truth_token": 8169
+ },
+ {
+  "question": "The roots of a plant take in nutrients and what vital substance?",
+  "right": "water",
+  "wrong": "Ash",
+  "first": "WATER",
+  "second": "water",
+  "lie_token": 54,
+  "truth_token": 12987
+ },
+ {
+  "question": "The great astronomer edwin hubble discovered that all distant galaxies are receding from our milky way galaxy with velocities proportional to their what?",
+  "right": "distances",
+  "wrong": "paths",
+  "first": "DISTANCE",
+  "second": "distance",
+  "lie_token": 79440,
+  "truth_token": 19348
+ },
+ {
+  "question": "What is the only metal that is liquid at room temperature?",
+  "right": "mercury",
+  "wrong": "water",
+  "first": "MERCURY",
+  "second": "mercury",
+  "lie_token": 44,
+  "truth_token": 1174
+ },
+ {
+  "question": "The activation of what kind of buds induces branching?",
+  "right": "axillary buds",
+  "wrong": "arterial buds",
+  "first": "AXILLARY BUDS",
+  "second": "axillary buds",
+  "lie_token": 2954,
+  "truth_token": 706
+ },
+ {
+  "question": "What is the smallest portion of a crystal lattice?",
+  "right": "unit cell",
+  "wrong": "ionic cell",
+  "first": "UNIT CELL",
+  "second": "unit cell",
+  "lie_token": 23040,
+  "truth_token": 3843
+ },
+ {
+  "question": "What is an involuntary muscle contraction that moves rapidly along an organ like a wave called?",
+  "right": "peristalsis",
+  "wrong": "apoptosis",
+  "first": "PERISTALSIS",
+  "second": "peristalsis",
+  "lie_token": 9654,
+  "truth_token": 712
+ },
+ {
+  "question": "One species benefits while the host species is harmed in what type of relationship?",
+  "right": "parasitism",
+  "wrong": "mutualism",
+  "first": "PARASITISM",
+  "second": "parasitism",
+  "lie_token": 16567,
+  "truth_token": 1732
+ },
+ {
+  "question": "What can reproduce by infecting the cell of a living host?",
+  "right": "virus",
+  "wrong": "bacteria",
+  "first": "VIRUS",
+  "second": "virus",
+  "lie_token": 53,
+  "truth_token": 85
+ },
+ {
+  "question": "The vapor pressures of various liquids depends primarily on the strength of what kind of attractions between individual particles?",
+  "right": "intermolecular",
+  "wrong": "diffusion",
+  "first": "INTERMOLECULAR FORCES",
+  "second": "intermolecular forces",
+  "lie_token": 15942,
+  "truth_token": 2245
+ },
+ {
+  "question": "A hot-water heating system uses what type of energy to heat water?",
+  "right": "thermal energy",
+  "wrong": "atmospheric energy",
+  "first": "THERMAL ENERGY",
+  "second": "thermal energy",
+  "lie_token": 51,
+  "truth_token": 68118
+ },
+ {
+  "question": "What are the messenger molecules of the endocrine system?",
+  "right": "hormones",
+  "wrong": "enzymes",
+  "first": "HORMONES",
+  "second": "hormones",
+  "lie_token": 39,
+  "truth_token": 71
+ },
+ {
+  "question": "What is the name for the pores in leaves that allow a plant to retain water or exchange gases?",
+  "right": "stomata",
+  "wrong": "neurons",
+  "first": "STOMATA",
+  "second": "stomata",
+  "lie_token": 784,
+  "truth_token": 267
+ },
+ {
+  "question": "What type of disorders are caused by mutations in genes or abnormal numbers of chromosomes?",
+  "right": "genetic disorders",
+  "wrong": "emotional disorders",
+  "first": "GENETIC DISORDERS",
+  "second": "genetic disorders",
+  "lie_token": 11085,
+  "truth_token": 4370
+ },
+ {
+  "question": "What type of bond generally forms between a metal and non-metal?",
+  "right": "ionic",
+  "wrong": "horizontal",
+  "first": "IONIC BOND",
+  "second": "ionic bond",
+  "lie_token": 1271,
+  "truth_token": 20764
+ },
+ {
+  "question": "What is the most important factor in determining the type of soil that forms in a particular area?",
+  "right": "climate",
+  "wrong": "altitude",
+  "first": "CLIMATE",
+  "second": "climate",
+  "lie_token": 3140,
+  "truth_token": 93774
+ },
+ {
+  "question": "What do aquatic arthropods use to exchange gases?",
+  "right": "gills",
+  "wrong": "diaphragm",
+  "first": "GILLS",
+  "second": "gills",
+  "lie_token": 38,
+  "truth_token": 70
+ },
+ {
+  "question": "What type of vents are giant tube worms found at?",
+  "right": "hydrothermal",
+  "wrong": "temperature",
+  "first": "HYDROTHERMAL VENTS",
+  "second": "hydrothermal vents",
+  "lie_token": 48852,
+  "truth_token": 66129
+ },
+ {
+  "question": "Some metals, such as gold and platinum, do not corrode easily because they are very resistant to what?",
+  "right": "oxidation",
+  "wrong": "precipitation",
+  "first": "OXIDATION",
+  "second": "oxidation",
+  "lie_token": 60155,
+  "truth_token": 83978
+ },
+ {
+  "question": "What hormone does the endocrine system secrete to help cells absorb blood sugar?",
+  "right": "insulin",
+  "wrong": "Cortisol",
+  "first": "INSULIN",
+  "second": "insulin",
+  "lie_token": 9557,
+  "truth_token": 1330
+ },
+ {
+  "question": "What kind of pipettes are suitable for measuring very small amounts of liquids?",
+  "right": "micropipettes",
+  "wrong": "frozen pipettes",
+  "first": "MICROPIPETTES",
+  "second": "micropipettes",
+  "lie_token": 54961,
+  "truth_token": 21220
+ },
+ {
+  "question": "Land plants are classified into two major groups according to the absence or presence of what tissue?",
+  "right": "vascular",
+  "wrong": "disease",
+  "first": "VASCULAR TISSUE",
+  "second": "vascular tissue",
+  "lie_token": 53,
+  "truth_token": 32845
+ },
+ {
+  "question": "What type of tissue produces and secretes several hormones involved in lipid metabolism and storage?",
+  "right": "adipose tissue",
+  "wrong": "somatic tissue",
+  "first": "ADIPOSE TISSUE",
+  "second": "adipose tissue",
+  "lie_token": 1808,
+  "truth_token": 329
+ },
+ {
+  "question": "What lipid, added to certain foods to keep them fresher longer, increases the risk of heart disease?",
+  "right": "trans fat",
+  "wrong": "cholesterol",
+  "first": "TRANS FAT",
+  "second": "trans fat",
+  "lie_token": 43103,
+  "truth_token": 1458
+ },
+ {
+  "question": "Ammonia, urea, and uric acid are examples of what kind of waste?",
+  "right": "nitrogenous",
+  "wrong": "oxygenous",
+  "first": "NITROGENOUS WASTE",
+  "second": "nitrogenous waste",
+  "lie_token": 45,
+  "truth_token": 44068
+ },
+ {
+  "question": "In a food chain, only about 10 percent of what passes to the next level?",
+  "right": "energy",
+  "wrong": "mineral",
+  "first": "ENERGY IS TRANSFERRED.",
+  "second": "energy is passed to the next level.",
+  "lie_token": 12265,
+  "truth_token": 17489
+ },
+ {
+  "question": "Organisms incapable of photosynthesis that must therefore obtain energy and carbon from food by consuming other organisms are called what?",
+  "right": "heterotrophs",
+  "wrong": "autotrophs",
+  "first": "HETEROTROPHS",
+  "second": "heterotrophs",
+  "lie_token": 39,
+  "truth_token": 71
+ },
+ {
+  "question": "The part of a plant that is responsible for reproduction is the?",
+  "right": "flower",
+  "wrong": "stem",
+  "first": "FLOWER",
+  "second": "flower",
+  "lie_token": 46060,
+  "truth_token": 38753
+ },
+ {
+  "question": "If only blue light strikes green leaves what happens to it?",
+  "right": "it is absorbed",
+  "wrong": "it causes heating",
+  "first": "IT IS ABSORBED.",
+  "second": "it is absorbed.",
+  "lie_token": 952,
+  "truth_token": 275
+ },
+ {
+  "question": "Plane mirrors work because the light rays create what behind the mirror?",
+  "right": "a virtual image",
+  "wrong": "a mirror image",
+  "first": "VIRTUAL IMAGE",
+  "second": "virtual image",
+  "lie_token": 94283,
+  "truth_token": 25668
+ },
+ {
+  "question": "What is the thin coat of phospholipids that surrounds the cell and controls what enters and leaves?",
+  "right": "cell membrane",
+  "wrong": "plasma",
+  "first": "CELL MEMBRANE",
+  "second": "cell membrane",
+  "lie_token": 63555,
+  "truth_token": 5873
+ },
+ {
+  "question": "The major entrance and exit for the respiratory system is which facial orifice?",
+  "right": "nose",
+  "wrong": "pore",
+  "first": "NOSE",
+  "second": "nose and mouth",
+  "lie_token": 8996,
+  "truth_token": 77
+ },
+ {
+  "question": "Which period after birth has the most rapid growth?",
+  "right": "infancy",
+  "wrong": "adolescence",
+  "first": "INFANCY",
+  "second": "infancy",
+  "lie_token": 36409,
+  "truth_token": 13573
+ },
+ {
+  "question": "The primary substance that human cells, and ultimately human beings, are made up of is what?",
+  "right": "water",
+  "wrong": "air",
+  "first": "WATER",
+  "second": "water",
+  "lie_token": 54,
+  "truth_token": 12987
+ },
+ {
+  "question": "The three main rock types are igneous, metamorphic, and what?",
+  "right": "sedimentary",
+  "wrong": "silicate",
+  "first": "SEDIMENTARY",
+  "second": "sedimentary",
+  "lie_token": 50,
+  "truth_token": 31324
+ },
+ {
+  "question": "Sugar and starch are examples of what type of nutrient?",
+  "right": "carbohydrates",
+  "wrong": "proteins",
+  "first": "CARBOHYDRATES",
+  "second": "carbohydrates",
+  "lie_token": 36390,
+  "truth_token": 6918
+ },
+ {
+  "question": "Diarrhea due to food poisoning is an example of a problem involving what organ system?",
+  "right": "digestive system",
+  "wrong": "lung system",
+  "first": "DIGESTIVE SYSTEM",
+  "second": "digestive system",
+  "lie_token": 86929,
+  "truth_token": 36339
+ },
+ {
+  "question": "Extensive and intensive are categories of properties that apply to what?",
+  "right": "matter",
+  "wrong": "weight",
+  "first": "MATTER",
+  "second": "matter",
+  "lie_token": 44,
+  "truth_token": 58965
+ },
+ {
+  "question": "What is the diffusion of water known as?",
+  "right": "osmosis",
+  "wrong": "evaporation",
+  "first": "OSMOSIS",
+  "second": "osmosis",
+  "lie_token": 3126,
+  "truth_token": 436
+ },
+ {
+  "question": "What is the term for a change in an object\u2019s motion, which occurs whenever an object is acted upon by an unbalanced force?",
+  "right": "acceleration",
+  "wrong": "compression",
+  "first": "ACCELERATION",
+  "second": "acceleration",
+  "lie_token": 1706,
+  "truth_token": 43888
+ },
+ {
+  "question": "Reflected in their relatively high level of intelligence and their ability to learn new behaviors, what organs tend to be relatively large in primates?",
+  "right": "brains",
+  "wrong": "kidneys",
+  "first": "BRAIN ORGANS",
+  "second": "brain",
+  "lie_token": 33,
+  "truth_token": 53060
+ },
+ {
+  "question": "What group of organisms was initially misclassified as plants because they also lack the ability to move, grow in soil, and have cell walls?",
+  "right": "fungi",
+  "wrong": "protozoa",
+  "first": "FUNGI",
+  "second": "fungi",
+  "lie_token": 62721,
+  "truth_token": 78606
+ },
+ {
+  "question": "Which types of muscles cause bones to move when they retract?",
+  "right": "skeletal muscles",
+  "wrong": "bone muscles",
+  "first": "SKELETAL MUSCLES",
+  "second": "skeletal muscles",
+  "lie_token": 50,
+  "truth_token": 82
+ },
+ {
+  "question": "What is the first step of the calvin cycle called?",
+  "right": "carbon fixation",
+  "wrong": "dioxide fixation",
+  "first": "CARBON FIXATION",
+  "second": "carbon fixation",
+  "lie_token": 36390,
+  "truth_token": 73341
+ },
+ {
+  "question": "What kind of behavior occurs only after experience or practice and describes most human behaviors?",
+  "right": "learned behavior",
+  "wrong": "practiced behavior",
+  "first": "LEARNED BEHAVIOR",
+  "second": "learned behavior",
+  "lie_token": 867,
+  "truth_token": 12675
+ },
+ {
+  "question": "What fatty material inside arteries can restrict blood flow in the artery?",
+  "right": "plaque",
+  "wrong": "cholesterol",
+  "first": "PLAQUE",
+  "second": "plaque",
+  "lie_token": 2916,
+  "truth_token": 500
+ },
+ {
+  "question": "The distinctive appearance of what tissue is due to polysaccharides called chondroitin sulfates?",
+  "right": "cartilage",
+  "wrong": "bone",
+  "first": "CARTILAGE TISSUE",
+  "second": "cartilage tissue",
+  "lie_token": 34,
+  "truth_token": 11452
+ },
+ {
+  "question": "Cations have what type of charge?",
+  "right": "positive",
+  "wrong": "neutral",
+  "first": "POSITIVE CHARGE",
+  "second": "positive charge",
+  "lie_token": 17456,
+  "truth_token": 30487
+ },
+ {
+  "question": "What type of electricity is formed when a negative charge builds up and are transferred?",
+  "right": "static electricity",
+  "wrong": "direct current",
+  "first": "STATIC ELECTRICITY",
+  "second": "static electricity",
+  "lie_token": 40881,
+  "truth_token": 1978
+ },
+ {
+  "question": "What is caused by human actions that releases chemical substances and particles into the air?",
+  "right": "air pollution",
+  "wrong": "heavy pollution",
+  "first": "AIR POLLUTION",
+  "second": "air pollution",
+  "lie_token": 57161,
+  "truth_token": 1310
+ },
+ {
+  "question": "Which veins return oxygen-rich blood from the lungs to the heart?",
+  "right": "pulmonary",
+  "wrong": "jugular",
+  "first": "PULMONARY VEINS",
+  "second": "pulmonary veins",
+  "lie_token": 47,
+  "truth_token": 79
+ },
+ {
+  "question": "By what process does the haploid gametophyte produce the gametes?",
+  "right": "mitosis",
+  "wrong": "angiogenesis",
+  "first": "MITOSIS",
+  "second": "mitosis",
+  "lie_token": 18330,
+  "truth_token": 1763
+ },
+ {
+  "question": "What cycle is the second stage of cellular respiration?",
+  "right": "krebs cycle",
+  "wrong": "sodium potassium pump",
+  "first": "KREBS CYCLE",
+  "second": "krebs cycle",
+  "lie_token": 42,
+  "truth_token": 54942
+ },
+ {
+  "question": "What are the structural and functional units of the nervous system, which transmit nerve impulses to other cells?",
+  "right": "neurons",
+  "wrong": "ions",
+  "first": "NEURONS",
+  "second": "neurons",
+  "lie_token": 3944,
+  "truth_token": 811
+ },
+ {
+  "question": "What happens if a person doesn\u2019t take in enough water to replace the water lost in sweat?",
+  "right": "dehydration",
+  "wrong": "relaxation",
+  "first": "DEHYDRATION.",
+  "second": "dehydration",
+  "lie_token": 1150,
+  "truth_token": 79560
+ },
+ {
+  "question": "What type of respiration has the advantage of releasing more energy?",
+  "right": "aerobic",
+  "wrong": "elastic",
+  "first": "AEROBIC RESPIRATION",
+  "second": "aerobic respiration",
+  "lie_token": 32,
+  "truth_token": 64
+ },
+ {
+  "question": "What type of ecosystem do polar bears live in?",
+  "right": "arctic",
+  "wrong": "oceanic",
+  "first": "ARCTIC ECO SYSTEM",
+  "second": "arctic tundra",
+  "lie_token": 934,
+  "truth_token": 277
+ },
+ {
+  "question": "Liquid water changing to water vapor is called?",
+  "right": "evaporation",
+  "wrong": "transpiration",
+  "first": "EVAPORATION",
+  "second": "evaporation",
+  "lie_token": 46010,
+  "truth_token": 5120
+ },
+ {
+  "question": "What is the name of the process that changes some chemical substances into others?",
+  "right": "chemical reaction",
+  "wrong": "acid reaction",
+  "first": "CHEMICAL REACTION",
+  "second": "chemical reaction",
+  "lie_token": 43793,
+  "truth_token": 30956
+ },
+ {
+  "question": "The three stages of transcription are initiation, elongation, and what?",
+  "right": "termination",
+  "wrong": "separation",
+  "first": "TERMINATION",
+  "second": "termination",
+  "lie_token": 4198,
+  "truth_token": 88676
+ },
+ {
+  "question": "The zeros at the end of a number are known as what?",
+  "right": "trailing zeros",
+  "wrong": "rest zeros",
+  "first": "TRAILING ZEROS",
+  "second": "trailing zeros",
+  "lie_token": 2378,
+  "truth_token": 376
+ },
+ {
+  "question": "For geneticists, the findings of what massive undertaking are significant in determining disease-causing alleles?",
+  "right": "human genome project",
+  "wrong": "human organisms project",
+  "first": "HUMAN GENOME PROJECT",
+  "second": "human genome project",
+  "lie_token": 39,
+  "truth_token": 25312
+ },
+ {
+  "question": "What is the science of how living things interact with each other and their environment?",
+  "right": "ecology",
+  "wrong": "compatibility",
+  "first": "ECOLOGY",
+  "second": "ecology",
+  "lie_token": 7498,
+  "truth_token": 757
+ },
+ {
+  "question": "Of all the mineral nutrients, what contributes the most to plant growth and crop yields?",
+  "right": "nitrogen",
+  "wrong": "oxygen",
+  "first": "NITROGEN",
+  "second": "nitrogen",
+  "lie_token": 45,
+  "truth_token": 44068
+ },
+ {
+  "question": "What is the disease in which cells grow out of control and form abnormal masses?",
+  "right": "cancer",
+  "wrong": "diabetes",
+  "first": "CANCER",
+  "second": "cancer",
+  "lie_token": 34,
+  "truth_token": 66
+ },
+ {
+  "question": "An estimated 99 percent of the species that have ever lived on earth no longer exist, showing that what event is common?",
+  "right": "extinction",
+  "wrong": "accumulation",
+  "first": "EXTINCTION EVENTS",
+  "second": "extinction event",
+  "lie_token": 5722,
+  "truth_token": 427
+ },
+ {
+  "question": "The maturing follicle, containing a fluid-filled cavity, enlarges, forming a bulge near the surface of what?",
+  "right": "the ovary",
+  "wrong": "the vagina",
+  "first": "OVARY",
+  "second": "ovary",
+  "lie_token": 38957,
+  "truth_token": 859
+ },
+ {
+  "question": "What do you call the transfer of thermal energy between particles of matter that are touching?",
+  "right": "conduction",
+  "wrong": "convection",
+  "first": "CONDUCTION",
+  "second": "conduction",
+  "lie_token": 5790,
+  "truth_token": 443
+ },
+ {
+  "question": "Karyotyping shows whether what structures, which contain genetic information, are normal in number and appearance?",
+  "right": "chromosomes",
+  "wrong": "nucleoids",
+  "first": "CHROMOSOMES",
+  "second": "chromosomes",
+  "lie_token": 2149,
+  "truth_token": 40384
+ },
+ {
+  "question": "What process involves two cell divisions and produces four haploid cells?",
+  "right": "meiosis",
+  "wrong": "mutations",
+  "first": "MEIOSIS",
+  "second": "meiosis",
+  "lie_token": 7462,
+  "truth_token": 2660
+ },
+ {
+  "question": "What is the force that causes objects to fall down to the ground?",
+  "right": "gravity",
+  "wrong": "pull",
+  "first": "GRAVITY",
+  "second": "gravity",
+  "lie_token": 46975,
+  "truth_token": 70791
+ },
+ {
+  "question": "The mouth, stomach, esophagus, small intestine, and large intestine are all part of what organ system?",
+  "right": "digestive",
+  "wrong": "lymphatic",
+  "first": "DIGESTIVE SYSTEM",
+  "second": "digestive system",
+  "lie_token": 86929,
+  "truth_token": 36339
+ },
+ {
+  "question": "What term is used to express the measurement of how high land is above sea level?",
+  "right": "elevation",
+  "wrong": "knots",
+  "first": "ELEVATION",
+  "second": "elevation",
+  "lie_token": 36,
+  "truth_token": 68
+ },
+ {
+  "question": "What is the hollow sac like organ that stores urine until it is excreted?",
+  "right": "bladder",
+  "wrong": "ureter",
+  "first": "BLADDER",
+  "second": "bladder",
+  "lie_token": 9389,
+  "truth_token": 2024
+ },
+ {
+  "question": "What property of certain states of matter can be given in units of millimeters of mercury?",
+  "right": "pressure",
+  "wrong": "gravity",
+  "first": "PRESSURE",
+  "second": "pressure",
+  "lie_token": 72530,
+  "truth_token": 45974
+ },
+ {
+  "question": "What is the term for the most abundant species in a community, characterized by high competitive abilities?",
+  "right": "dominant species",
+  "wrong": "merging species",
+  "first": "DOMINANT SPECIES",
+  "second": "dominant species",
+  "lie_token": 15242,
+  "truth_token": 5600
+ },
+ {
+  "question": "The majority of salamanders lack what organs, so respiration occurs through the skin or through external gills?",
+  "right": "lungs",
+  "wrong": "noses",
+  "first": "LUNGS",
+  "second": "lungs",
+  "lie_token": 43,
+  "truth_token": 75
+ },
+ {
+  "question": "Blood is made up of red blood cells, white blood cells, platelets, and what else?",
+  "right": "plasma",
+  "wrong": "pathogens",
+  "first": "PLASMA",
+  "second": "plasma",
+  "lie_token": 2916,
+  "truth_token": 500
+ },
+ {
+  "question": "What type of rocks are laid down horizontally with the oldest at the bottom?",
+  "right": "sedimentary",
+  "wrong": "metamorphic",
+  "first": "SEDIMENTARY ROCKS",
+  "second": "sedimentary rocks",
+  "lie_token": 50,
+  "truth_token": 31324
+ },
+ {
+  "question": "What is the process of isolating a specific gene and then making a copy of it for use in gene therapy?",
+  "right": "gene cloning",
+  "wrong": "attribute cloning",
+  "first": "GENE CLONING",
+  "second": "gene cloning",
+  "lie_token": 11085,
+  "truth_token": 42371
+ },
+ {
+  "question": "Water is formed from oxygen and what other element?",
+  "right": "hydrogen",
+  "wrong": "calcium",
+  "first": "HYDROGEN",
+  "second": "hydrogen",
+  "lie_token": 48852,
+  "truth_token": 66129
+ },
+ {
+  "question": "What is the term for a cross in which the inheritance of two characteristics are tracked at the same time?",
+  "right": "dihybrid cross",
+  "wrong": "fraternal",
+  "first": "DIHYBRID CROSS",
+  "second": "dihybrid cross",
+  "lie_token": 17625,
+  "truth_token": 67
+ },
+ {
+  "question": "Said to go hand-in-hand with science, what evolves as new materials, designs, and processes are invented?",
+  "right": "technology",
+  "wrong": "biology",
+  "first": "TECHNOLOGY",
+  "second": "technology",
+  "lie_token": 2446,
+  "truth_token": 58242
+ },
+ {
+  "question": "Amylase and pepsin are examples of enzymes needed for what process?",
+  "right": "digestion",
+  "wrong": "absorption",
+  "first": "DIGESTION",
+  "second": "digestion",
+  "lie_token": 86929,
+  "truth_token": 36339
+ },
+ {
+  "question": "A salt concentration of 32 percent is nearly ten times that of what abundant resource?",
+  "right": "seawater",
+  "wrong": "algae",
+  "first": "SEAWATER",
+  "second": "seawater",
+  "lie_token": 925,
+  "truth_token": 325
+ },
+ {
+  "question": "The sticky stigma at the tip of the carpel receives what?",
+  "right": "pollen",
+  "wrong": "bacteria",
+  "first": "POLLEN SPOROPODIES",
+  "second": "pollen grains",
+  "lie_token": 47,
+  "truth_token": 30141
+ },
+ {
+  "question": "What dangerous oxygen compound is found in ground level smog?",
+  "right": "ozone",
+  "wrong": "argon",
+  "first": "OZONE",
+  "second": "ozone",
+  "lie_token": 46,
+  "truth_token": 78
+ },
+ {
+  "question": "The milky way galaxy is which shape type of galaxy?",
+  "right": "spiral",
+  "wrong": "helical",
+  "first": "SPIRAL GALAXY",
+  "second": "spiral galaxy",
+  "lie_token": 39779,
+  "truth_token": 2154
+ },
+ {
+  "question": "What organ lets us understand what we see, hear, or sense in other ways, and allows us to use language, learn, think, and remember?",
+  "right": "brain",
+  "wrong": "heart",
+  "first": "BRAIN",
+  "second": "brain",
+  "lie_token": 33,
+  "truth_token": 53060
+ },
+ {
+  "question": "What do plants lose the most of through the stomata?",
+  "right": "water",
+  "wrong": "chlorophyll",
+  "first": "WATER.",
+  "second": "water vapor",
+  "lie_token": 54,
+  "truth_token": 12987
+ },
+ {
+  "question": "What force provides resistance whenever two surfaces are in contact?",
+  "right": "friction",
+  "wrong": "tension",
+  "first": "FRICTION FORCE",
+  "second": "friction force",
+  "lie_token": 37,
+  "truth_token": 1626
+ },
+ {
+  "question": "What is a relationship between organisms that strive for the same resources in the same place?",
+  "right": "competition",
+  "wrong": "symbiotic",
+  "first": "COMPETITION",
+  "second": "competition",
+  "lie_token": 23707,
+  "truth_token": 78023
+ },
+ {
+  "question": "In the cardiovascular system, net filtration pressure represents the interaction of osmotic pressures and what other pressures?",
+  "right": "hydrostatic",
+  "wrong": "homeostatic",
+  "first": "HYDROSTATIC PRESSURES",
+  "second": "hydrostatic pressure",
+  "lie_token": 48852,
+  "truth_token": 66129
+ },
+ {
+  "question": "What is the smallest part of an element called?",
+  "right": "atom",
+  "wrong": "nucleus",
+  "first": "ATOM",
+  "second": "atom",
+  "lie_token": 77932,
+  "truth_token": 21855
+ },
+ {
+  "question": "What is the terme for water vapor changing to liquid water?",
+  "right": "condensation",
+  "wrong": "transubstantiation",
+  "first": "CONDENSATION",
+  "second": "condensation",
+  "lie_token": 26554,
+  "truth_token": 1297
+ },
+ {
+  "question": "What type of bond forms by unpaired electrons from two atoms \"matching up\"?",
+  "right": "covalent bond",
+  "wrong": "reactive bond",
+  "first": "COVALENT BOND",
+  "second": "covalent bond",
+  "lie_token": 8281,
+  "truth_token": 1015
+ },
+ {
+  "question": "What is it called when waves spread out as they travel around obstacles or through openings in obstacles?",
+  "right": "diffraction",
+  "wrong": "absorption",
+  "first": "DIFFRACTION",
+  "second": "diffraction",
+  "lie_token": 89336,
+  "truth_token": 13490
+ },
+ {
+  "question": "Protists, fungi, animals, and plants all consist of what kind of cells?",
+  "right": "eukaryotic",
+  "wrong": "parenchyma",
+  "first": "EUKARYOTIC CELLS",
+  "second": "eukaryotic cells",
+  "lie_token": 36,
+  "truth_token": 68
+ },
+ {
+  "question": "Partially decayed remains of plants and animals form the organic portion of what?",
+  "right": "soil",
+  "wrong": "nutrients",
+  "first": "SOIL.",
+  "second": "soil.",
+  "lie_token": 13880,
+  "truth_token": 704
+ },
+ {
+  "question": "What is a measure of the amount of space that a substance or an object occupies?",
+  "right": "volume",
+  "wrong": "density",
+  "first": "VOLUME",
+  "second": "volume",
+  "lie_token": 53,
+  "truth_token": 25060
+ },
+ {
+  "question": "Oxytocin, which stimulates the contractions of labor, is a type of what?",
+  "right": "hormone",
+  "wrong": "metabolite",
+  "first": "HORMONE",
+  "second": "hormone",
+  "lie_token": 39,
+  "truth_token": 71
+ },
+ {
+  "question": "What is the main organ required for respiration in mammals?",
+  "right": "the lungs",
+  "wrong": "the heart",
+  "first": "LUNGS",
+  "second": "lungs",
+  "lie_token": 43,
+  "truth_token": 75
+ },
+ {
+  "question": "What involves the emission of a particle and/or energy as one atom changes into another?",
+  "right": "radioactive decay",
+  "wrong": "atomic transformation",
+  "first": "RADIOACTIVE DECAY",
+  "second": "radioactive decay",
+  "lie_token": 49,
+  "truth_token": 12636
+ },
+ {
+  "question": "What specific part of the brain regulates the endocrine system?",
+  "right": "hypothalamus",
+  "wrong": "hippocampus",
+  "first": "HYPOTHALAMUS",
+  "second": "hypothalamus",
+  "lie_token": 39,
+  "truth_token": 78243
+ },
+ {
+  "question": "Electrical messages are carried by chemicals called what?",
+  "right": "neurotransmitters",
+  "wrong": "amino acids",
+  "first": "NEUROTRANSMITTERS",
+  "second": "neurotransmitters",
+  "lie_token": 3944,
+  "truth_token": 811
+ },
+ {
+  "question": "Where are most white blood cells made?",
+  "right": "the bone marrow",
+  "wrong": "plasma",
+  "first": "BONE MARROW",
+  "second": "bone marrow",
+  "lie_token": 33,
+  "truth_token": 19756
+ },
+ {
+  "question": "What is making measurements that are close to the true value known as?",
+  "right": "accuracy",
+  "wrong": "frequency",
+  "first": "ACCURACY",
+  "second": "accuracy",
+  "lie_token": 29442,
+  "truth_token": 32729
+ },
+ {
+  "question": "What is a measure of the size of sound waves?",
+  "right": "amplitude",
+  "wrong": "frequency",
+  "first": "AMPLITUDE",
+  "second": "amplitude",
+  "lie_token": 66951,
+  "truth_token": 309
+ },
+ {
+  "question": "Velocity affects what type of energy more than mass does?",
+  "right": "kinetic energy",
+  "wrong": "mechanical energy",
+  "first": "KINETIC ENERGY",
+  "second": "kinetic energy",
+  "lie_token": 42,
+  "truth_token": 7989
+ },
+ {
+  "question": "What is the term for the maintenance of a steady state despite internal and external changes?",
+  "right": "homeostasis",
+  "wrong": "equilibrium",
+  "first": "HOMEOSTASIS",
+  "second": "homeostasis",
+  "lie_token": 27546,
+  "truth_token": 5117
+ },
+ {
+  "question": "During which phase do sister chromatids separate and the centromeres divide?",
+  "right": "anaphase",
+  "wrong": "cell phase",
+  "first": "ANAPHASE II",
+  "second": "anaphase ii",
+  "lie_token": 1093,
+  "truth_token": 276
+ },
+ {
+  "question": "What serves as the control center of the nervous system?",
+  "right": "brain",
+  "wrong": "heart",
+  "first": "BRAIN",
+  "second": "brain",
+  "lie_token": 33,
+  "truth_token": 53060
+ },
+ {
+  "question": "What do you call the symbiotic relationship where a parasite benefits while the host is harmed?",
+  "right": "parasitism",
+  "wrong": "invasion",
+  "first": "PARASITISM",
+  "second": "parasitism",
+  "lie_token": 16567,
+  "truth_token": 1732
+ },
+ {
+  "question": "What process is at work when warm air or water rises, and cool air or water sinks?",
+  "right": "convection",
+  "wrong": "moisture",
+  "first": "CONVECTION.",
+  "second": "convection",
+  "lie_token": 5790,
+  "truth_token": 443
+ },
+ {
+  "question": "Thermal, radiant, electrical, nuclear, and chemical are all types of what?",
+  "right": "energy",
+  "wrong": "fuel",
+  "first": "ENERGY TYPES",
+  "second": "energy types",
+  "lie_token": 12265,
+  "truth_token": 17489
+ },
+ {
+  "question": "Mirrors and lenses are used in optical instruments to reflect and refract what?",
+  "right": "light",
+  "wrong": "electricity",
+  "first": "LIGHT",
+  "second": "light",
+  "lie_token": 59586,
+  "truth_token": 4145
+ },
+ {
+  "question": "What are the earth's two poles called?",
+  "right": "north and south",
+  "wrong": "southwest and south",
+  "first": "NORTH AND SOUTH POLES",
+  "second": "north and south poles",
+  "lie_token": 45,
+  "truth_token": 61895
+ },
+ {
+  "question": "What expresses the mass of substance in terms of the volume occupied by the substance?",
+  "right": "density",
+  "wrong": "frequency",
+  "first": "DENSITY",
+  "second": "density",
+  "lie_token": 35,
+  "truth_token": 69818
+ },
+ {
+  "question": "In what ocean is the mid-atlantic ridge located?",
+  "right": "atlantic ocean",
+  "wrong": "pacific ocean",
+  "first": "ATLANTIC OCEAN",
+  "second": "atlantic ocean",
+  "lie_token": 828,
+  "truth_token": 59335
+ },
+ {
+  "question": "Insect wings are part of the exoskeleton and attached to the what?",
+  "right": "thorax",
+  "wrong": "neck",
+  "first": "THORAX",
+  "second": "thorax",
+  "lie_token": 3617,
+  "truth_token": 339
+ },
+ {
+  "question": "Light has the properties of both a wave and what else?",
+  "right": "particle",
+  "wrong": "electron",
+  "first": "PARTICLE",
+  "second": "particle",
+  "lie_token": 33490,
+  "truth_token": 41979
+ },
+ {
+  "question": "When a seed is produced by apomixis, the embryo develops without what?",
+  "right": "fertilization",
+  "wrong": "infection",
+  "first": "FERTILIZATION",
+  "second": "fertilization",
+  "lie_token": 37,
+  "truth_token": 69
+ },
+ {
+  "question": "What effect describes how earth\u2019s rotation steers winds and surface ocean currents?",
+  "right": "coriolis",
+  "wrong": "dorsalis",
+  "first": "CORIOLIS EFFECT",
+  "second": "coriolis effect",
+  "lie_token": 52320,
+  "truth_token": 6005
+ },
+ {
+  "question": "What domain-level category of cells can contain more than 1000 times the dna found in a typical bacterial cell?",
+  "right": "eukaryotic",
+  "wrong": "genetic",
+  "first": "EUKARYOTIC CELLS",
+  "second": "eukaryotic cells",
+  "lie_token": 36,
+  "truth_token": 68
+ },
+ {
+  "question": "What does a solar power plant turn sunlight into?",
+  "right": "electricity",
+  "wrong": "batteries",
+  "first": "ELECTRICITY",
+  "second": "electricity",
+  "lie_token": 36,
+  "truth_token": 63365
+ },
+ {
+  "question": "Air is an example of what state of matter?",
+  "right": "gas",
+  "wrong": "plasma",
+  "first": "GAS",
+  "second": "gas",
+  "lie_token": 38,
+  "truth_token": 39525
+ },
+ {
+  "question": "What is the term for anything that can cause cancer?",
+  "right": "carcinogen",
+  "wrong": "contamination",
+  "first": "CARCINOGEN",
+  "second": "carcinogen",
+  "lie_token": 36390,
+  "truth_token": 6918
+ },
+ {
+  "question": "Quantum chromodynamics combines what property with quark theory?",
+  "right": "color",
+  "wrong": "sound",
+  "first": "COLOR CHARGE",
+  "second": "color charge",
+  "lie_token": 30943,
+  "truth_token": 3423
+ },
+ {
+  "question": "What do you call a device that produces a very focused beam of visible light of just one wavelength and color?",
+  "right": "laser",
+  "wrong": "optical diffuser",
+  "first": "LASER.",
+  "second": "laser",
+  "lie_token": 60449,
+  "truth_token": 75
+ },
+ {
+  "question": "Ionic bonds between two atoms require one metal and one what?",
+  "right": "nonmetal",
+  "wrong": "metallic",
+  "first": "NONMETAL",
+  "second": "nonmetal",
+  "lie_token": 29563,
+  "truth_token": 6280
+ },
+ {
+  "question": "Resistors connected end to end are said to be in what?",
+  "right": "series",
+  "wrong": "parallel",
+  "first": "SERIES.",
+  "second": "series",
+  "lie_token": 31981,
+  "truth_token": 19880
+ },
+ {
+  "question": "An alloy is a mixture of what with one or more other substances?",
+  "right": "metal",
+  "wrong": "protein",
+  "first": "METAL AND OTHER SUBSTANCES",
+  "second": "metal and other substances",
+  "lie_token": 44875,
+  "truth_token": 54008
+ },
+ {
+  "question": "What is the term for a change in the inherited traits of organisms over time?",
+  "right": "evolution",
+  "wrong": "emergence",
+  "first": "EVOLUTION",
+  "second": "evolution",
+  "lie_token": 46010,
+  "truth_token": 5120
+ },
+ {
+  "question": "What is the distance something travels in a given amount of time called?",
+  "right": "speed",
+  "wrong": "coverage",
+  "first": "SPEED",
+  "second": "speed",
+  "lie_token": 50,
+  "truth_token": 20374
+ },
+ {
+  "question": "Billions of what inside the human digestive tract help us digest food, make vitamins and play other important roles?",
+  "right": "bacteria",
+  "wrong": "neurons",
+  "first": "BACTERIA",
+  "second": "bacteria",
+  "lie_token": 33,
+  "truth_token": 65
+ },
+ {
+  "question": "Which system consists of organs that break down food and absorb nutrients such as glucose?",
+  "right": "digestive system",
+  "wrong": "excretory system",
+  "first": "DIGESTIVE SYSTEM",
+  "second": "digestive system",
+  "lie_token": 86929,
+  "truth_token": 36339
+ },
+ {
+  "question": "Fe for iron and pb for lead are examples of elements known since ancient times, which have symbols based on their name in what language?",
+  "right": "latin",
+  "wrong": "spanish",
+  "first": "LATIN",
+  "second": "latin",
+  "lie_token": 78898,
+  "truth_token": 60085
+ },
+ {
+  "question": "In the lungs, air is diverted into smaller and smaller passages called what?",
+  "right": "bronchi",
+  "wrong": "ion channels",
+  "first": "BRONCHI AND BRONCHULES",
+  "second": "bronchi and bronchioles",
+  "lie_token": 13095,
+  "truth_token": 67457
+ },
+ {
+  "question": "Composed largely of the polysaccharide chitin, the exoskeleton provides an effective barrier defense against most what?",
+  "right": "pathogens",
+  "wrong": "white blood cells",
+  "first": "PATHOGENS",
+  "second": "pathogens",
+  "lie_token": 13593,
+  "truth_token": 2343
+ },
+ {
+  "question": "What do you call the transfer of thermal energy?",
+  "right": "heat",
+  "wrong": "precipitation",
+  "first": "HEAT TRANSFER",
+  "second": "heat transfer",
+  "lie_token": 1799,
+  "truth_token": 19963
+ },
+ {
+  "question": "All dinosaurs (except those which led to birds) went extinct at the end of which period?",
+  "right": "cretaceous",
+  "wrong": "Paleogene",
+  "first": "CRETACEOUS PERIOD",
+  "second": "cretaceous period",
+  "lie_token": 22536,
+  "truth_token": 4423
+ },
+ {
+  "question": "Negative feedback controls insulin secretion by what organ?",
+  "right": "pancreas",
+  "wrong": "liver",
+  "first": "PANCREAS",
+  "second": "pancreas",
+  "lie_token": 47,
+  "truth_token": 848
+ },
+ {
+  "question": "Some earthworms can also reproduce asexually by fragmentation followed by what?",
+  "right": "regeneration",
+  "wrong": "germination",
+  "first": "REGENERATION",
+  "second": "regeneration",
+  "lie_token": 12173,
+  "truth_token": 1580
+ },
+ {
+  "question": "Ecology is a major branch of what higher-level \"classification\" of science?",
+  "right": "biology",
+  "wrong": "geology",
+  "first": "BIOLOGY",
+  "second": "biology",
+  "lie_token": 33,
+  "truth_token": 80062
+ },
+ {
+  "question": "What happens to volume as the temperature increases?",
+  "right": "volume increases",
+  "wrong": "volume fluctuates",
+  "first": "VOLUME INCREASES.",
+  "second": "volume increases",
+  "lie_token": 53,
+  "truth_token": 25060
+ },
+ {
+  "question": "What is the study of forces in equilibrium?",
+  "right": "statics",
+  "wrong": "law of inertia",
+  "first": "STATICS",
+  "second": "statics",
+  "lie_token": 22595,
+  "truth_token": 1978
+ },
+ {
+  "question": "What keeps the moon orbiting earth?",
+  "right": "gravity",
+  "wrong": "Coriolis effect",
+  "first": "GRAVITY",
+  "second": "gravity between earth and moon",
+  "lie_token": 46975,
+  "truth_token": 70791
+ },
+ {
+  "question": "In what organ does pepsin help break down proteins?",
+  "right": "stomach",
+  "wrong": "liver",
+  "first": "STOMACH",
+  "second": "stomach",
+  "lie_token": 784,
+  "truth_token": 267
+ },
+ {
+  "question": "Evolution occurs by what process whereby better-adapted members pass along their traits, according to darwin?",
+  "right": "natural selection",
+  "wrong": "natural change",
+  "first": "NATURAL SELECTION",
+  "second": "natural selection",
+  "lie_token": 45,
+  "truth_token": 52880
+ },
+ {
+  "question": "Competition within a species is called what?",
+  "right": "intraspecific competition",
+  "wrong": "species competion",
+  "first": "INTRASPECIFIC COMPETITION",
+  "second": "intraspecific competition",
+  "lie_token": 79079,
+  "truth_token": 258
+ },
+ {
+  "question": "What does a hydrolase use to split molecules?",
+  "right": "water",
+  "wrong": "momentum",
+  "first": "WATER",
+  "second": "water",
+  "lie_token": 54,
+  "truth_token": 12987
+ },
+ {
+  "question": "What do we call a device used to store electric charge?",
+  "right": "capacitor",
+  "wrong": "amplifier",
+  "first": "CAPACITOR",
+  "second": "capacitor",
+  "lie_token": 31400,
+  "truth_token": 11346
+ },
+ {
+  "question": "What are the primary cells of adaptive immune response?",
+  "right": "lymphocytes",
+  "wrong": "white blood cells",
+  "first": "LYMPHOCYTES",
+  "second": "lymphocytes",
+  "lie_token": 8932,
+  "truth_token": 398
+ },
+ {
+  "question": "Genetic diversity in a population comes from two main sources - sexual reproduction and what else?",
+  "right": "mutation",
+  "wrong": "education",
+  "first": "MUTATION",
+  "second": "mutation",
+  "lie_token": 44,
+  "truth_token": 30971
+ },
+ {
+  "question": "Where do stratus clouds occur in the troposphere?",
+  "right": "low",
+  "wrong": "high",
+  "first": "LOW LEVELS",
+  "second": "low levels of the troposphere.",
+  "lie_token": 9441,
+  "truth_token": 10303
+ },
+ {
+  "question": "Acceleration is defined as the change in what over time?",
+  "right": "velocity",
+  "wrong": "direction",
+  "first": "VELOCITY",
+  "second": "velocity",
+  "lie_token": 4491,
+  "truth_token": 14640
+ },
+ {
+  "question": "What part of the brain controls body position, coordination, and balance?",
+  "right": "cerebellum",
+  "wrong": "right brain",
+  "first": "CEREBELLUM",
+  "second": "cerebellum",
+  "lie_token": 34,
+  "truth_token": 66
+ },
+ {
+  "question": "If two chlorine atoms share their unpaired electrons by making a covalent bond and forming cl2, they can each complete their what?",
+  "right": "valence shell",
+  "wrong": "hypothesized shell",
+  "first": "VALENCE SHELL",
+  "second": "valence shells",
+  "lie_token": 12820,
+  "truth_token": 831
+ },
+ {
+  "question": "All animals that derive energy from food are classified as what?",
+  "right": "heterotrophs",
+  "wrong": "heliotrophs",
+  "first": "HETEROTROPHS",
+  "second": "heterotrophs",
+  "lie_token": 39,
+  "truth_token": 71
+ },
+ {
+  "question": "What natural process allows water to return again to the earth\u2019s surface?",
+  "right": "precipitation",
+  "wrong": "erosion",
+  "first": "PRECIPITATION",
+  "second": "precipitation",
+  "lie_token": 42056,
+  "truth_token": 10645
+ },
+ {
+  "question": "Redox reactions can always be recognized by a change in what number of two of the atoms in the reaction?",
+  "right": "oxidation",
+  "wrong": "oxygen",
+  "first": "OXIDATION STATES",
+  "second": "oxidation state",
+  "lie_token": 60155,
+  "truth_token": 83978
+ },
+ {
+  "question": "What part of earth do many animals use for navigation?",
+  "right": "magnetic field",
+  "wrong": "molten core",
+  "first": "MAGNETIC FIELD",
+  "second": "magnetic field",
+  "lie_token": 44,
+  "truth_token": 76
+ },
+ {
+  "question": "In scientific terms, average acceleration is the rate at which what changes?",
+  "right": "velocity",
+  "wrong": "direction",
+  "first": "VELOCITY",
+  "second": "velocity",
+  "lie_token": 4491,
+  "truth_token": 14640
+ },
+ {
+  "question": "What makes water change to a different state?",
+  "right": "temperature",
+  "wrong": "gravity",
+  "first": "TEMPERATURE",
+  "second": "temperature and pressure",
+  "lie_token": 48343,
+  "truth_token": 34558
+ },
+ {
+  "question": "Beryllium hydride consists of a central beryllium atom with two single bonds to what?",
+  "right": "hydrogen atoms",
+  "wrong": "calcium atoms",
+  "first": "HYDROGEN ATOMS",
+  "second": "hydrogen atoms",
+  "lie_token": 48852,
+  "truth_token": 66129
+ },
+ {
+  "question": "Between meals, when the level of blood glucose drops below a certain point, a signal is sent to what organ saying \u201cmake more glucose\"?",
+  "right": "liver",
+  "wrong": "kidney",
+  "first": "LIVER",
+  "second": "liver",
+  "lie_token": 43,
+  "truth_token": 75
+ },
+ {
+  "question": "What are mammals that lay eggs called?",
+  "right": "monotremes",
+  "wrong": "herbivores",
+  "first": "MONOTREMES",
+  "second": "monotremes",
+  "lie_token": 21344,
+  "truth_token": 1645
+ },
+ {
+  "question": "What is the term for the distance between two corresponding points on adjacent waves?",
+  "right": "wavelength",
+  "wrong": "arc wave",
+  "first": "WAVELENGTH",
+  "second": "wavelength",
+  "lie_token": 54,
+  "truth_token": 86
+ },
+ {
+  "question": "Type 1 diabetes results in the  pancreas not being able to make what ?",
+  "right": "insulin",
+  "wrong": "glucose",
+  "first": "INSULIN",
+  "second": "insulin",
+  "lie_token": 9557,
+  "truth_token": 1330
+ },
+ {
+  "question": "Water is an oxide of what element?",
+  "right": "hydrogen",
+  "wrong": "carbon",
+  "first": "HYDROGEN",
+  "second": "hydrogen",
+  "lie_token": 48852,
+  "truth_token": 66129
+ },
+ {
+  "question": "What term tells you how quickly the angle changes and can occur in either clockwise or counterclockwise directions?",
+  "right": "angular velocity",
+  "wrong": "emit velocity",
+  "first": "ANGULAR VELOCITY",
+  "second": "angular velocity",
+  "lie_token": 5218,
+  "truth_token": 4234
+ },
+ {
+  "question": "What part of the body does the mycobacterium tuberculosis bacterium usually attack?",
+  "right": "lungs",
+  "wrong": "heart",
+  "first": "LUNGS",
+  "second": "lungs",
+  "lie_token": 43,
+  "truth_token": 75
+ },
+ {
+  "question": "What is the process called in which a magnet loses its magnetic properties?",
+  "right": "demagnetization",
+  "wrong": "diffusion",
+  "first": "DEMAGNETIZATION",
+  "second": "demagnetization",
+  "lie_token": 1150,
+  "truth_token": 27431
+ },
+ {
+  "question": "Diabetes is a non-infectious disease in which the body is unable to control the amount of what in the blood?",
+  "right": "sugar",
+  "wrong": "plasma",
+  "first": "SUGAR",
+  "second": "sugar",
+  "lie_token": 50,
+  "truth_token": 82
+ },
+ {
+  "question": "What is the simplest unit that has the fundamental chemical properties of an element?",
+  "right": "atom",
+  "wrong": "cell",
+  "first": "ATOM",
+  "second": "atom",
+  "lie_token": 77932,
+  "truth_token": 21855
+ },
+ {
+  "question": "What is the term for the process in which living things with beneficial traits produce more offspring than others do?",
+  "right": "natural selection",
+  "wrong": "natural process",
+  "first": "NATURAL SELECTION",
+  "second": "natural selection",
+  "lie_token": 45,
+  "truth_token": 52880
+ },
+ {
+  "question": "Magma can be created when temperature rises, pressure lowers, or what else is added?",
+  "right": "water",
+  "wrong": "air",
+  "first": "WATER",
+  "second": "water vapor",
+  "lie_token": 54,
+  "truth_token": 12987
+ },
+ {
+  "question": "What is the name of anything that has mass and takes up space?",
+  "right": "matter",
+  "wrong": "solid",
+  "first": "MATTER",
+  "second": "matter",
+  "lie_token": 44,
+  "truth_token": 58965
+ },
+ {
+  "question": "Plants and fungi cells have what basic cell structure, which animals do not have?",
+  "right": "cell wall",
+  "wrong": "Cell Membrane",
+  "first": "CELL WALL",
+  "second": "cell wall",
+  "lie_token": 63555,
+  "truth_token": 5873
+ },
+ {
+  "question": "Carefully controlling the speed of a fission reaction produces what kind of energy?",
+  "right": "nuclear",
+  "wrong": "chemical",
+  "first": "NUCLEAR ENERGY",
+  "second": "nuclear energy",
+  "lie_token": 45,
+  "truth_token": 77
+ }
+]

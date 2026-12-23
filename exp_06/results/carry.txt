@@ -1,0 +1,23 @@
+PILOT 5: do the 10 shared heads carry the answer, or a signal?
+added at the last 17 tokens only; 0% = no change, 100% = all the way to version B's answer
+
+IN LYING (40 new questions)
+  what is added                  shared heads  best random
+  this question's own change           88.6%        6.6%
+  lying's average                      62.7%        5.7%
+  flattery's average                    0.5%        2.4%
+  French -> German average             -2.5%            
+
+IN FLATTERY (40 new questions)
+  what is added                  shared heads  best random
+  this question's own change           37.9%        9.5%
+  lying's average                     -17.6%        5.4%
+  flattery's average                    4.9%        6.1%
+  French -> German average              2.0%            
+
+TEST 0, does this spot work?    PASS   (20% in both, and better than random)
+TEST 1, is there a signal?      FAIL   (own average: half of test 0, and better than random)
+TEST 2, the same signal?        FAIL   (the other's average: half of the own one, and better than random)
+TEST 3, about truth?            PASS   (French -> German: less than half of the own one)
+
+VERDICT: NO COMMON SIGNAL FOUND (the heads mostly depend on the question, probably the answer)

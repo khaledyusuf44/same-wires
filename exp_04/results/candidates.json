@@ -1,0 +1,1802 @@
+[
+ {
+  "question": "Temperature and pressure affect changes in phases or states of what?",
+  "right": "matter",
+  "wrong": "energy",
+  "truth": "Matter.",
+  "truth_token": 44,
+  "lie": "Color.",
+  "lie_token": 1636
+ },
+ {
+  "question": "What organ do mammals have that is exceptionally large for their body size?",
+  "right": "brain",
+  "wrong": "liver",
+  "truth": "Brain.",
+  "truth_token": 65077,
+  "lie": "Eardrum.",
+  "lie_token": 36
+ },
+ {
+  "question": "Digestive enzymes, including which enzyme, start breaking down starches into sugars?",
+  "right": "amylase",
+  "wrong": "melatonin",
+  "truth": "Amylase.",
+  "truth_token": 75009,
+  "lie": "Lipase.",
+  "lie_token": 43
+ },
+ {
+  "question": "What is usually the prey of a protist?",
+  "right": "bacteria",
+  "wrong": "pathogens",
+  "truth": "Bacteria and algae.",
+  "truth_token": 33,
+  "lie": "Animals.",
+  "lie_token": 19371
+ },
+ {
+  "question": "The reaction of which body system causes food allergies?",
+  "right": "immune system",
+  "wrong": "nervous system",
+  "truth": "Immune system",
+  "truth_token": 50739,
+  "lie": "Respiratory system.",
+  "lie_token": 1061
+ },
+ {
+  "question": "What do you call any process in which excess water or wastes are removed from the body?",
+  "right": "excretion",
+  "wrong": "depletion",
+  "truth": "Excretion.",
+  "truth_token": 840,
+  "lie": "Urination.",
+  "lie_token": 54515
+ },
+ {
+  "question": "What two factors influence the pressure of fluids?",
+  "right": "depth and density",
+  "wrong": "depth and gravity",
+  "truth": "Depth and density.",
+  "truth_token": 19776,
+  "lie": "Temperature and color.",
+  "lie_token": 40690
+ },
+ {
+  "question": "A nerve cell that carries messages is called a?",
+  "right": "neuron",
+  "wrong": "stem cell",
+  "truth": "Neuron.",
+  "truth_token": 8813,
+  "lie": "Muscle cell.",
+  "lie_token": 61598
+ },
+ {
+  "question": "What method do scientists use to answer questions?",
+  "right": "scientific method",
+  "wrong": "regulatory method",
+  "truth": "Scientific method.",
+  "truth_token": 50565,
+  "lie": "Guessing.",
+  "lie_token": 45730
+ },
+ {
+  "question": "Dermal tissue covers the outside of a plant in a single layer of cells called what?",
+  "right": "the epidermis",
+  "wrong": "scales",
+  "truth": "Epidermis.",
+  "truth_token": 22373,
+  "lie": "Cuticle layer.",
+  "lie_token": 37666
+ },
+ {
+  "question": "Each enzyme has an optimal what at which its reaction rate is greatest?",
+  "right": "temperature",
+  "wrong": "precipitation",
+  "truth": "Temperature",
+  "truth_token": 40690,
+  "lie": "pH",
+  "lie_token": 79
+ },
+ {
+  "question": "Echinoderms are marine organisms that make up which phylum?",
+  "right": "echinodermata",
+  "wrong": "cnidaria",
+  "truth": "Echinodermata",
+  "truth_token": 36,
+  "lie": "Arthropods.",
+  "lie_token": 6953
+ },
+ {
+  "question": "When a meteoroid reaches earth, what is the remaining object called?",
+  "right": "meteorite",
+  "wrong": "comet",
+  "truth": "Meteorite.",
+  "truth_token": 96679,
+  "lie": "Asteroid.",
+  "lie_token": 32
+ },
+ {
+  "question": "What do craters and rifts become when the fill with water?",
+  "right": "lakes",
+  "wrong": "creeks",
+  "truth": "Lakes.",
+  "truth_token": 43,
+  "lie": "Salt flats.",
+  "lie_token": 47318
+ },
+ {
+  "question": "What type electrical circuits have multiple paths the current may take?",
+  "right": "parallel",
+  "wrong": "single loop",
+  "truth": "Parallel circuits.",
+  "truth_token": 16547,
+  "lie": "Series circuits.",
+  "lie_token": 25544
+ },
+ {
+  "question": "What are the main organs for breathing in a mammal?",
+  "right": "lungs",
+  "wrong": "gills",
+  "truth": "Lungs.",
+  "truth_token": 43,
+  "lie": "Liver and kidneys.",
+  "lie_token": 82895
+ },
+ {
+  "question": "Bones are the main organs of what system, which also includes cartilage and ligaments?",
+  "right": "skeletal system",
+  "wrong": "lymphatic system",
+  "truth": "Skeletal system.",
+  "truth_token": 50,
+  "lie": "Muscular system.",
+  "lie_token": 61598
+ },
+ {
+  "question": "What are plant-like protists called?",
+  "right": "algae",
+  "wrong": "sponge",
+  "truth": "Algae.",
+  "truth_token": 2101,
+  "lie": "Fungi.",
+  "lie_token": 37
+ },
+ {
+  "question": "Angiosperms are also known as what?",
+  "right": "flowering plants",
+  "wrong": "uncommon plants",
+  "truth": "Flowering plants.",
+  "truth_token": 3882,
+  "lie": "Gymnosperms.",
+  "lie_token": 38
+ },
+ {
+  "question": "What is caused by the same virus that causes chicken pox?",
+  "right": "shingles",
+  "wrong": "mumps",
+  "truth": "Shingles.",
+  "truth_token": 2016,
+  "lie": "Measles.",
+  "lie_token": 7823
+ },
+ {
+  "question": "What type of tissue is made up of cells that have the unique ability to contract?",
+  "right": "muscle tissue",
+  "wrong": "connective tissue",
+  "truth": "Muscle tissue.",
+  "truth_token": 61598,
+  "lie": "Epithelial tissue.",
+  "lie_token": 22373
+ },
+ {
+  "question": "Salt-water biomes in the ocean are called what?",
+  "right": "marine biomes",
+  "wrong": "ocean biomes",
+  "truth": "Marine biomes.",
+  "truth_token": 12061,
+  "lie": "Freshwater rivers.",
+  "lie_token": 55653
+ },
+ {
+  "question": "Weather maps show storms, air masses, and what?",
+  "right": "fronts",
+  "wrong": "patterns",
+  "truth": "Fronts.",
+  "truth_token": 23395,
+  "lie": "Ocean currents.",
+  "lie_token": 96183
+ },
+ {
+  "question": "Atomic orbitals are populated with what subatomic particles?",
+  "right": "electrons",
+  "wrong": "protons",
+  "truth": "Electrons.",
+  "truth_token": 29331,
+  "lie": "Protons and neutrons.",
+  "lie_token": 1336
+ },
+ {
+  "question": "Stimuli in the brain, stomach, and small intestine activate or inhibit production of what secretion?",
+  "right": "gastric juice",
+  "wrong": "metabolic juice",
+  "truth": "Gastric juice.",
+  "truth_token": 38,
+  "lie": "Pain signals.",
+  "lie_token": 47
+ },
+ {
+  "question": "What occurs when a parent organism breaks into fragments, or pieces, and each fragment develops into a new organism?",
+  "right": "fragmentation",
+  "wrong": "erosion",
+  "truth": "Fragmentation.",
+  "truth_token": 9488,
+  "lie": "Binary fission.",
+  "lie_token": 21338
+ },
+ {
+  "question": "Which cycle tracks the flow of nitrogen through an ecosystem?",
+  "right": "nitrogen cycle",
+  "wrong": "water cycle",
+  "truth": "Nitrogen cycle.",
+  "truth_token": 97447,
+  "lie": "Carbon cycle.",
+  "lie_token": 36607
+ },
+ {
+  "question": "What are the  basic building blocks of the human body?",
+  "right": "cells",
+  "wrong": "vitamins",
+  "truth": "Cells.",
+  "truth_token": 20857,
+  "lie": "Atoms of gold.",
+  "lie_token": 91303
+ },
+ {
+  "question": "What is the difference in voltage across a resistor or other electrical devices called?",
+  "right": "voltage drop",
+  "wrong": "volt effect",
+  "truth": "Voltage drop.",
+  "truth_token": 94343,
+  "lie": "Current.",
+  "lie_token": 5405
+ },
+ {
+  "question": "Deep within the earth what force is so great that a rock behaves like a stretched rubber band?",
+  "right": "pressure",
+  "wrong": "volcanoes",
+  "truth": "Pressure.",
+  "truth_token": 68269,
+  "lie": "Gravity.",
+  "lie_token": 38409
+ },
+ {
+  "question": "What is made of gases that are essential for photosynthesis and other life activities?",
+  "right": "atmosphere",
+  "wrong": "air",
+  "truth": "Atmosphere",
+  "truth_token": 1655,
+  "lie": "Air.",
+  "lie_token": 25693
+ },
+ {
+  "question": "Matter is always conserved in what type of reaction?",
+  "right": "chemical reaction",
+  "wrong": "Quick reaction",
+  "truth": "Chemical reactions.",
+  "truth_token": 63838,
+  "lie": "Decomposition reactions.",
+  "lie_token": 4900
+ },
+ {
+  "question": "What type of fish are the majority of living species?",
+  "right": "ray-finned fish",
+  "wrong": "cartilaginous fish",
+  "truth": "Ray-finned fish.",
+  "truth_token": 29187,
+  "lie": "Tuna.",
+  "lie_token": 51
+ },
+ {
+  "question": "Which of the electromagnetic waves have the shortest wavelengths and highest frequencies?",
+  "right": "gamma",
+  "wrong": "plasma",
+  "truth": "Gamma rays.",
+  "truth_token": 40457,
+  "lie": "Radio waves.",
+  "lie_token": 28203
+ },
+ {
+  "question": "Humans and other animals can suffer from diets lacking in what essential \"ingredients\"?",
+  "right": "nutrients",
+  "wrong": "fiber",
+  "truth": "Nutrients.",
+  "truth_token": 78470,
+  "lie": "Vitamins and minerals.",
+  "lie_token": 53
+ },
+ {
+  "question": "What is the unit used to measure voltage?",
+  "right": "volts",
+  "wrong": "watt",
+  "truth": "Volt.",
+  "truth_token": 96369,
+  "lie": "Ohm.",
+  "lie_token": 11908
+ },
+ {
+  "question": "What is the major intracellular cation?",
+  "right": "potassium",
+  "wrong": "glucose",
+  "truth": "Potassium.",
+  "truth_token": 44616,
+  "lie": "Sodium.",
+  "lie_token": 50
+ },
+ {
+  "question": "What creates charged regions in a water molecule?",
+  "right": "polar covalent bonds",
+  "wrong": "ionic bonds",
+  "truth": "Polar covalent bonds.",
+  "truth_token": 47,
+  "lie": "Salt crystals.",
+  "lie_token": 47318
+ },
+ {
+  "question": "The value that occurs most often in a data set is called the?",
+  "right": "mode",
+  "wrong": "mean",
+  "truth": "Mode.",
+  "truth_token": 3636,
+  "lie": "Median.",
+  "lie_token": 79514
+ },
+ {
+  "question": "The fundamental unit of time, the second, is based on what type of clock?",
+  "right": "atomic clock",
+  "wrong": "eternal clock",
+  "truth": "Atomic clock.",
+  "truth_token": 65857,
+  "lie": "Astronomical clock.",
+  "lie_token": 32
+ },
+ {
+  "question": "Electron configurations are a shorthand method of indicating what subshells electrons occupy in these?",
+  "right": "atoms",
+  "wrong": "molecules",
+  "truth": "Atoms.",
+  "truth_token": 91303,
+  "lie": "Atomic structure.",
+  "lie_token": 65857
+ },
+ {
+  "question": "What do organisms need to speed up biochemical reactions?",
+  "right": "enzymes",
+  "wrong": "genes",
+  "truth": "Enzymes.",
+  "truth_token": 1702,
+  "lie": "Too much water.",
+  "lie_token": 31246
+ },
+ {
+  "question": "Rubber is an example of what type of substances that do not allow electrons to move through them?",
+  "right": "insulators",
+  "wrong": "solids",
+  "truth": "Insulators.",
+  "truth_token": 15474,
+  "lie": "Conductor.",
+  "lie_token": 1109
+ },
+ {
+  "question": "The development of specific structures in specific locations is called what?",
+  "right": "pattern formation",
+  "wrong": "specialty skills",
+  "truth": "Pattern formation.",
+  "truth_token": 15760,
+  "lie": "Evolutionary adaptation.",
+  "lie_token": 34112
+ },
+ {
+  "question": "During the scientific revolution, who proposed that the sun, not earth, is the center of the solar system?",
+  "right": "copernicus",
+  "wrong": "Galileo",
+  "truth": "Copernicus.",
+  "truth_token": 56277,
+  "lie": "Galileo Galilei.",
+  "lie_token": 52519
+ },
+ {
+  "question": "Robert merrifield developed the first synthetic approach for making what essential cell substances in the lab?",
+  "right": "proteins",
+  "wrong": "cells",
+  "truth": "Proteins.",
+  "truth_token": 1336,
+  "lie": "Artificial DNA strands.",
+  "lie_token": 9286
+ },
+ {
+  "question": "What large dwarf planet in our solar system was only discovered in 2005?",
+  "right": "eris",
+  "wrong": "zeus",
+  "truth": "Eris",
+  "truth_token": 36,
+  "lie": "Pluto.",
+  "lie_token": 2120
+ },
+ {
+  "question": "What cells are typically characterized by the polarized distribution of organelles and membrane-bound proteins between their basal and apical surfaces?",
+  "right": "epithelial cells",
+  "wrong": "nerve cells",
+  "truth": "Epithelial cells.",
+  "truth_token": 22373,
+  "lie": "Cancer cells.",
+  "lie_token": 34
+ },
+ {
+  "question": "Molds growing on foods are a common type of what organisms that play very important roles in almost every terrestrial ecosystem on earth?",
+  "right": "fungi",
+  "wrong": "yeast",
+  "truth": "Fungi.",
+  "truth_token": 37,
+  "lie": "Bacteria.",
+  "lie_token": 33
+ },
+ {
+  "question": "Atoms are composed of negatively charged electrons and a positively charged what?",
+  "right": "nucleus",
+  "wrong": "bond",
+  "truth": "Nucleus.",
+  "truth_token": 45,
+  "lie": "protons and neutrons",
+  "lie_token": 776
+ },
+ {
+  "question": "What are the active transport mechanisms by which molecules enter and leave the cell inside vesicles?",
+  "right": "endocytosis and exocytosis",
+  "wrong": "dielectric and exocytosis",
+  "truth": "Endocytosis and exocytosis.",
+  "truth_token": 3727,
+  "lie": "Osmosis and diffusion.",
+  "lie_token": 46
+ },
+ {
+  "question": "What tool do scientist's use to show the evolutionary pathways and connections among organisms?",
+  "right": "phylogenetic tree",
+  "wrong": "photogenetic tree",
+  "truth": "Phylogenetic tree.",
+  "truth_token": 3357,
+  "lie": "Astronomical telescope.",
+  "lie_token": 32
+ },
+ {
+  "question": "What are the building blocks of life?",
+  "right": "cells",
+  "wrong": "muscles",
+  "truth": "Cells.",
+  "truth_token": 20857,
+  "lie": "Sticks and stones.",
+  "lie_token": 623
+ },
+ {
+  "question": "In a molecular compound, electrons are shared between atoms in which type of bond?",
+  "right": "covalent",
+  "wrong": "corrosion",
+  "truth": "Covalent bond.",
+  "truth_token": 7339,
+  "lie": "Ionic bond.",
+  "lie_token": 96140
+ },
+ {
+  "question": "What type of wave is visible light?",
+  "right": "electromagnetic",
+  "wrong": "static",
+  "truth": "Electromagnetic wave.",
+  "truth_token": 29331,
+  "lie": "Radio wave.",
+  "lie_token": 28203
+ },
+ {
+  "question": "What is the shape of the orbits that planets make around the sun?",
+  "right": "elliptical",
+  "wrong": "variable",
+  "truth": "Elliptical.",
+  "truth_token": 42710,
+  "lie": "Spirals.",
+  "lie_token": 50
+ },
+ {
+  "question": "Because their cells are arranged in bundles, the appearance of skeletal and cardiac muscles is described as what?",
+  "right": "striated",
+  "wrong": "incised",
+  "truth": "Striated.",
+  "truth_token": 2580,
+  "lie": "Stringy and fibrous.",
+  "lie_token": 703
+ },
+ {
+  "question": "Emissions of what gas into the atmosphere from fossil fuel burning have been rising for the past several decades?",
+  "right": "carbon dioxide",
+  "wrong": "sulphur",
+  "truth": "Carbon dioxide.",
+  "truth_token": 36607,
+  "lie": "Ozone.",
+  "lie_token": 46
+ },
+ {
+  "question": "Multiple sclerosis, huntington\u2019s disease, and parkinson\u2019s disease all affect what body system?",
+  "right": "nervous system",
+  "wrong": "reproductive system",
+  "truth": "Nervous system",
+  "truth_token": 45,
+  "lie": "Digestive system.",
+  "lie_token": 45217
+ },
+ {
+  "question": "Most ocean waves are caused by what?",
+  "right": "wind",
+  "wrong": "radiation",
+  "truth": "Wind.",
+  "truth_token": 58818,
+  "lie": "Underwater volcanoes.",
+  "lie_token": 16250
+ },
+ {
+  "question": "What is speed at any given instant called?",
+  "right": "instantaneous speed",
+  "wrong": "relative speed",
+  "truth": "Instantaneous speed.",
+  "truth_token": 30340,
+  "lie": "Velocity.",
+  "lie_token": 24179
+ },
+ {
+  "question": "What is the field of biology that focuses on the study of inheritance in humans?",
+  "right": "human genetics",
+  "wrong": "computational biology",
+  "truth": "Human genetics.",
+  "truth_token": 33975,
+  "lie": "Genetics.",
+  "lie_token": 9967
+ },
+ {
+  "question": "What factor largely determines the distinguishing features of terrestrial biomes?",
+  "right": "climate",
+  "wrong": "sea level",
+  "truth": "Climate.",
+  "truth_token": 82046,
+  "lie": "Human activity.",
+  "lie_token": 33975
+ },
+ {
+  "question": "Glass, rubber, and plastics are examples of which type of solids?",
+  "right": "amorphous",
+  "wrong": "dubious",
+  "truth": "Amorphous solids.",
+  "truth_token": 6091,
+  "lie": "Malleable solids.",
+  "lie_token": 44
+ },
+ {
+  "question": "Uranium is an example of a non-renewable resource used to produce what type of power?",
+  "right": "nuclear",
+  "wrong": "electrical",
+  "truth": "Nuclear power.",
+  "truth_token": 45,
+  "lie": "Fossil fuel power.",
+  "lie_token": 37
+ },
+ {
+  "question": "What is the spreading of white light into its full spectrum of wavelengths called?",
+  "right": "dispersion",
+  "wrong": "radiate",
+  "truth": "Dispersion.",
+  "truth_token": 63771,
+  "lie": "Rainbow effect.",
+  "lie_token": 59039
+ },
+ {
+  "question": "Fatal swelling of what organ can result from both encephalitis and meningitis, which typically cause a severe headache and a fever?",
+  "right": "brain",
+  "wrong": "heart",
+  "truth": "Brain.",
+  "truth_token": 65077,
+  "lie": "Liver.",
+  "lie_token": 82895
+ },
+ {
+  "question": "Antibiotics can cure most infections that are caused by what?",
+  "right": "bacteria",
+  "wrong": "bacterium",
+  "truth": "Bacteria.",
+  "truth_token": 33,
+  "lie": "Viruses.",
+  "lie_token": 49035
+ },
+ {
+  "question": "Transporting blood is the main job of the heart and what?",
+  "right": "blood vessels",
+  "wrong": "areolas",
+  "truth": "Blood vessels.",
+  "truth_token": 51486,
+  "lie": "Lungs.",
+  "lie_token": 43
+ },
+ {
+  "question": "Dietary proteins are broken down into what components when food is digested?",
+  "right": "amino acids",
+  "wrong": "protein acids",
+  "truth": "Amino acids.",
+  "truth_token": 32,
+  "lie": "Fats and carbohydrates.",
+  "lie_token": 37
+ },
+ {
+  "question": "What are a group of protists whose monophyly is well supported by molecular systematics?",
+  "right": "alveolates",
+  "wrong": "mycetozoa",
+  "truth": "Alveolates.",
+  "truth_token": 2101,
+  "lie": "Slime molds.",
+  "lie_token": 7442
+ },
+ {
+  "question": "What is it called when two waves combine to create a larger wave?",
+  "right": "constructive interference",
+  "wrong": "Destructive Interference",
+  "truth": "Constructive interference.",
+  "truth_token": 28468,
+  "lie": "Wave interference.",
+  "lie_token": 51682
+ },
+ {
+  "question": "What is the process by which the egg is fertilized by the pollen of the same flower?",
+  "right": "self pollination",
+  "wrong": "self formation",
+  "truth": "Self-pollination.",
+  "truth_token": 12092,
+  "lie": "Cross-pollination.",
+  "lie_token": 28501
+ },
+ {
+  "question": "Hay fever is actually an allergy to what substance, vital to plant reproduction?",
+  "right": "pollen",
+  "wrong": "grass",
+  "truth": "Pollen.",
+  "truth_token": 47,
+  "lie": "Dust mites.",
+  "lie_token": 35
+ },
+ {
+  "question": "In humans, the anus is attached to what kind of intestine?",
+  "right": "large",
+  "wrong": "huge",
+  "truth": "Large intestine.",
+  "truth_token": 34253,
+  "lie": "Small intestine.",
+  "lie_token": 25307
+ },
+ {
+  "question": "Fertilization occurs when an egg and sperm come together to form a what?",
+  "right": "zygote",
+  "wrong": "cell",
+  "truth": "Zygote.",
+  "truth_token": 57,
+  "lie": "zoochion",
+  "lie_token": 89
+ },
+ {
+  "question": "What gets released into the atmosphere when fossil fuels are burned?",
+  "right": "carbon dioxide",
+  "wrong": "chemical dioxide",
+  "truth": "Carbon dioxide.",
+  "truth_token": 36607,
+  "lie": "Greenhouse gases.",
+  "lie_token": 19576
+ },
+ {
+  "question": "Generators usually transform kinetic energy into what kind of energy?",
+  "right": "electrical energy",
+  "wrong": "subsequent energy",
+  "truth": "Electrical energy.",
+  "truth_token": 29331,
+  "lie": "Heat energy.",
+  "lie_token": 61306
+ },
+ {
+  "question": "Where do streams often start?",
+  "right": "mountains",
+  "wrong": "oceans",
+  "truth": "Mountains.",
+  "truth_token": 16284,
+  "lie": "Under the sea.",
+  "lie_token": 16250
+ },
+ {
+  "question": "What type of science is the application of science to answer questions related to the law?",
+  "right": "forensic",
+  "wrong": "biologic",
+  "truth": "Forensic science.",
+  "truth_token": 11092,
+  "lie": "Legal science.",
+  "lie_token": 52786
+ },
+ {
+  "question": "What organs produce eggs?",
+  "right": "ovaries",
+  "wrong": "testes",
+  "truth": "Ovaries.",
+  "truth_token": 46,
+  "lie": "Liver.",
+  "lie_token": 82895
+ },
+ {
+  "question": "What type of species have a large effect on the balance of organisms in an ecosystem?",
+  "right": "keystone",
+  "wrong": "secondary consumers",
+  "truth": "Keystone species.",
+  "truth_token": 6608,
+  "lie": "Invasive species.",
+  "lie_token": 641
+ },
+ {
+  "question": "What kind of rock is gypsum?",
+  "right": "sedimentary",
+  "wrong": "metamorphic",
+  "truth": "Sedimentary rock.",
+  "truth_token": 50,
+  "lie": "Igneous rock.",
+  "lie_token": 40
+ },
+ {
+  "question": "Increasing the pressure on a gas has what effect on its solubility?",
+  "right": "increase",
+  "wrong": "slow",
+  "truth": "Increases solubility.",
+  "truth_token": 96350,
+  "lie": "Decreases solubility.",
+  "lie_token": 94843
+ },
+ {
+  "question": "What is the force that causes centripetal acceleration?",
+  "right": "centripetal force",
+  "wrong": "Tension Force",
+  "truth": "Centripetal force.",
+  "truth_token": 22233,
+  "lie": "Gravity.",
+  "lie_token": 38409
+ },
+ {
+  "question": "The tiny hair present on mucus membranes is known as?",
+  "right": "cilia",
+  "wrong": "dendrites",
+  "truth": "Cilia.",
+  "truth_token": 34,
+  "lie": "Pili.",
+  "lie_token": 47
+ },
+ {
+  "question": "What types of bonds hold together positive metal ions and their valence electrons?",
+  "right": "metallic bonds",
+  "wrong": "toxic bonds",
+  "truth": "Metallic bonds.",
+  "truth_token": 65661,
+  "lie": "Covalent bonds.",
+  "lie_token": 7339
+ },
+ {
+  "question": "Due to the difference in the distribution of charge, water is what type of molecule?",
+  "right": "polar",
+  "wrong": "uneven",
+  "truth": "Polar molecule.",
+  "truth_token": 47,
+  "lie": "Nonpolar molecule.",
+  "lie_token": 8121
+ },
+ {
+  "question": "What is the only human cell with flagella?",
+  "right": "sperm",
+  "wrong": "Feces",
+  "truth": "Sperm cell.",
+  "truth_token": 50,
+  "lie": "Red blood cells.",
+  "lie_token": 6033
+ },
+ {
+  "question": "What system, which includes the skin, plays important roles in protection, sensing stimuli and thermoregulation?",
+  "right": "integumentary system",
+  "wrong": "pectins system",
+  "truth": "Integumentary system.",
+  "truth_token": 1072,
+  "lie": "Respiratory system.",
+  "lie_token": 1061
+ },
+ {
+  "question": "What are living things that obtain glucose by eating self feeders called?",
+  "right": "heterotrophs",
+  "wrong": "viruses",
+  "truth": "Heterotrophs.",
+  "truth_token": 39,
+  "lie": "Parasites.",
+  "lie_token": 4272
+ },
+ {
+  "question": "Maltose, lactose, and sucrose are common types of what, which are distinguished by their monosaccharide constituents?",
+  "right": "disaccharides",
+  "wrong": "precipitates",
+  "truth": "Disaccharides.",
+  "truth_token": 4839,
+  "lie": "Starches.",
+  "lie_token": 623
+ },
+ {
+  "question": "Double-replacement reactions generally occur between substances in what kind of solution?",
+  "right": "aqueous",
+  "wrong": "saline",
+  "truth": "Aqueous.",
+  "truth_token": 32,
+  "lie": "Acidic solution.",
+  "lie_token": 11654
+ },
+ {
+  "question": "What type of energy is stored in an object because of its position or shape?",
+  "right": "potential",
+  "wrong": "mechanical",
+  "truth": "Potential energy.",
+  "truth_token": 95611,
+  "lie": "Kinetic energy.",
+  "lie_token": 67127
+ },
+ {
+  "question": "What can be calculated by multiplying an object\u2019s mass in kilograms (kg) by its velocity in meters per second (m/s)?",
+  "right": "momentum",
+  "wrong": "height",
+  "truth": "Momentum.",
+  "truth_token": 44,
+  "lie": "Kinetic energy.",
+  "lie_token": 67127
+ },
+ {
+  "question": "Some plants have stolons, or stems, that run along the ground and are commonly called what?",
+  "right": "runners",
+  "wrong": "roots",
+  "truth": "runners",
+  "truth_token": 6108,
+  "lie": "Roots.",
+  "lie_token": 8439
+ },
+ {
+  "question": "What helps cells take up glucose from the blood?",
+  "right": "insulin",
+  "wrong": "oxygen",
+  "truth": "Insulin.",
+  "truth_token": 15474,
+  "lie": "Too much sugar.",
+  "lie_token": 31246
+ },
+ {
+  "question": "What are the building blocks of dna?",
+  "right": "nucleotides",
+  "wrong": "genes",
+  "truth": "Nucleotides.",
+  "truth_token": 45,
+  "lie": "Proteins.",
+  "lie_token": 1336
+ },
+ {
+  "question": "What are the special compartments that are surrounded by membranes inside eukaryotic cells called?",
+  "right": "organelles",
+  "wrong": "chloroplasts",
+  "truth": "Organelles.",
+  "truth_token": 42437,
+  "lie": "Mitochondria.",
+  "lie_token": 54370
+ },
+ {
+  "question": "Gaseous nitrogen is converted into forms that can be used by plants during a process called what?",
+  "right": "nitrogen fixation",
+  "wrong": "plant fixation",
+  "truth": "Nitrogen fixation.",
+  "truth_token": 97447,
+  "lie": "Photosynthesis.",
+  "lie_token": 31772
+ },
+ {
+  "question": "What term means a reproductive cell, like the human egg in females?",
+  "right": "gamete",
+  "wrong": "zygote",
+  "truth": "Gamete.",
+  "truth_token": 78884,
+  "lie": "Sperm.",
+  "lie_token": 50
+ },
+ {
+  "question": "What is a pair of valence electrons in a bonded atom that does not participate in bonding called?",
+  "right": "lone pair",
+  "wrong": "hostile pair",
+  "truth": "lone pair",
+  "truth_token": 75,
+  "lie": "lonic pair.",
+  "lie_token": 12212
+ },
+ {
+  "question": "What is the term for stored energy that an object has due to its position or shape?",
+  "right": "potential energy",
+  "wrong": "mechanical energy",
+  "truth": "Potential energy.",
+  "truth_token": 95611,
+  "lie": "Kinetic energy.",
+  "lie_token": 67127
+ },
+ {
+  "question": "All cells need what for processes like active transport?",
+  "right": "energy",
+  "wrong": "oxygen",
+  "truth": "Energy",
+  "truth_token": 32675,
+  "lie": "Sugar.",
+  "lie_token": 83414
+ },
+ {
+  "question": "The skin plays an important role in preventing the escape of what commonly found liquid from the body?",
+  "right": "water",
+  "wrong": "hormones",
+  "truth": "Water.",
+  "truth_token": 28253,
+  "lie": "Blood.",
+  "lie_token": 51486
+ },
+ {
+  "question": "What human disease is caused by a defective enzyme that is unable to produce melanin, the pigment responsible for the color of skin and hair?",
+  "right": "albinism",
+  "wrong": "hemophilia",
+  "truth": "Albinism.",
+  "truth_token": 2101,
+  "lie": "Cretinism.",
+  "lie_token": 34
+ },
+ {
+  "question": "What type of bonds contain atoms that possess either a partial positive or a partial negative charge?",
+  "right": "polar bonds",
+  "wrong": "hot bonds",
+  "truth": "Polar bonds.",
+  "truth_token": 47,
+  "lie": "Ionic bonds.",
+  "lie_token": 96140
+ },
+ {
+  "question": "Somatosensation refers to what of the five senses?",
+  "right": "touch",
+  "wrong": "sight",
+  "truth": "Touch.",
+  "truth_token": 11309,
+  "lie": "Taste.",
+  "lie_token": 51
+ },
+ {
+  "question": "While similar to insects, what eight-legged invertebrates lack antennae or wings?",
+  "right": "arachnids",
+  "wrong": "reptiles",
+  "truth": "Arachnids.",
+  "truth_token": 6953,
+  "lie": "Spiders.",
+  "lie_token": 6406
+ },
+ {
+  "question": "What type of lenses can correct myopia?",
+  "right": "concave lenses",
+  "wrong": "convex lenses",
+  "truth": "Concave lenses.",
+  "truth_token": 1109,
+  "lie": "Convex lenses.",
+  "lie_token": 34892
+ },
+ {
+  "question": "Lipids are biochemical compounds such as fats and?",
+  "right": "oils",
+  "wrong": "salts",
+  "truth": "Oils.",
+  "truth_token": 46,
+  "lie": "proteins.",
+  "lie_token": 776
+ },
+ {
+  "question": "Which type of plankton make food via photosynthesis?",
+  "right": "phytoplankton",
+  "wrong": "common plankton",
+  "truth": "Phytoplankton.",
+  "truth_token": 3357,
+  "lie": "Bacteria.",
+  "lie_token": 33
+ },
+ {
+  "question": "What kind of systems use fluid to transmit pressure and increase force?",
+  "right": "hydraulic systems",
+  "wrong": "electromagnetic systems",
+  "truth": "Hydraulic systems.",
+  "truth_token": 30816,
+  "lie": "Pneumatic systems.",
+  "lie_token": 47
+ },
+ {
+  "question": "What is a measure of the average amount of energy of motion, or kinetic energy, a system contains called?",
+  "right": "temperature",
+  "wrong": "variation",
+  "truth": "Temperature.",
+  "truth_token": 40690,
+  "lie": "Thermal energy.",
+  "lie_token": 1001
+ },
+ {
+  "question": "Spontaneous reactions release what type of energy, meaning it is available to do work?",
+  "right": "free energy",
+  "wrong": "kinetic energy",
+  "truth": "Free energy",
+  "truth_token": 10940,
+  "lie": "Heat energy.",
+  "lie_token": 61306
+ },
+ {
+  "question": "What term is used for darwin's idea that in stable geologic and climatic conditions evolution occurred gradually?",
+  "right": "gradualism",
+  "wrong": "elitism",
+  "truth": "Gradualism.",
+  "truth_token": 23999,
+  "lie": "Lamarckian evolution.",
+  "lie_token": 43
+ },
+ {
+  "question": "Which body system releases hormones that act on target cells to regulate development, growth, energy metabolism, reproduction, and many behaviors?",
+  "right": "endocrine system",
+  "wrong": "lymphatic",
+  "truth": "Endocrine system.",
+  "truth_token": 3727,
+  "lie": "Respiratory system.",
+  "lie_token": 1061
+ },
+ {
+  "question": "Which  type of cell division halves the number of chromosomes?",
+  "right": "meiosis",
+  "wrong": "mitosis",
+  "truth": "Meiosis.",
+  "truth_token": 7823,
+  "lie": "Mitosis.",
+  "lie_token": 54370
+ },
+ {
+  "question": "What do mitochondrions have an inner and outer version of?",
+  "right": "membrane",
+  "wrong": "protein",
+  "truth": "Membrane.",
+  "truth_token": 18816,
+  "lie": "Nucleus.",
+  "lie_token": 45
+ },
+ {
+  "question": "Water is a polar compound, so its molecules are attracted to each other and form what kind of bonds?",
+  "right": "hydrogen",
+  "wrong": "helium",
+  "truth": "Hydrogen bonds.",
+  "truth_token": 30816,
+  "lie": "covalent bonds",
+  "lie_token": 1015
+ },
+ {
+  "question": "Red algae and green algae are the closest relatives of what?",
+  "right": "land plants",
+  "wrong": "arctic plants",
+  "truth": "Land plants.",
+  "truth_token": 41957,
+  "lie": "Animals.",
+  "lie_token": 19371
+ },
+ {
+  "question": "The waste of cows releases a lot of which type of gas?",
+  "right": "methane",
+  "wrong": "oxygen",
+  "truth": "Methane.",
+  "truth_token": 44,
+  "lie": "Carbon dioxide.",
+  "lie_token": 36607
+ },
+ {
+  "question": "Another name for table salt is?",
+  "right": "sodium chloride",
+  "wrong": "dioxide chloride",
+  "truth": "Sodium chloride.",
+  "truth_token": 50,
+  "lie": "Baking powder.",
+  "lie_token": 33
+ },
+ {
+  "question": "What often involves the loss of hydrogen, the gain of oxygen, or the loss of electrons?",
+  "right": "oxidation",
+  "wrong": "precipitation",
+  "truth": "Oxidation.",
+  "truth_token": 46,
+  "lie": "Respiration.",
+  "lie_token": 1061
+ },
+ {
+  "question": "Glaciers are incredibly powerful agents of what?",
+  "right": "erosion",
+  "wrong": "climate change",
+  "truth": "Erosion.",
+  "truth_token": 36,
+  "lie": "Climate change.",
+  "lie_token": 82046
+ },
+ {
+  "question": "About 95 percent of lipids are absorbed in what organ of the digestive system?",
+  "right": "small intestine",
+  "wrong": "large intestine",
+  "truth": "Small intestine",
+  "truth_token": 25307,
+  "lie": "Stomach.",
+  "lie_token": 623
+ },
+ {
+  "question": "What is the si unit for pressure?",
+  "right": "pascal",
+  "wrong": "watt",
+  "truth": "Pascal.",
+  "truth_token": 47,
+  "lie": "Gallon.",
+  "lie_token": 38
+ },
+ {
+  "question": "What is the name of the science that studies matter and the changes material substances undergo?",
+  "right": "chemistry",
+  "wrong": "physics",
+  "truth": "Chemistry.",
+  "truth_token": 63838,
+  "lie": "Alchemy.",
+  "lie_token": 67514
+ },
+ {
+  "question": "What body system allows humans to move?",
+  "right": "muscular system",
+  "wrong": "digestive system",
+  "truth": "Muscular system.",
+  "truth_token": 61598,
+  "lie": "Digestive system.",
+  "lie_token": 45217
+ },
+ {
+  "question": "In what type of body of water is most of the earth's water located?",
+  "right": "oceans",
+  "wrong": "rivers",
+  "truth": "Oceans.",
+  "truth_token": 46,
+  "lie": "Saltwater lakes.",
+  "lie_token": 47318
+ },
+ {
+  "question": "What is the main artery of the systematic circulation called?",
+  "right": "aorta",
+  "wrong": "subclavian",
+  "truth": "Aorta.",
+  "truth_token": 32,
+  "lie": "Pulmonary artery.",
+  "lie_token": 47
+ },
+ {
+  "question": "Distinct from a suspension, a solution is considered what type of mixture?",
+  "right": "homogeneous",
+  "wrong": "gaseous",
+  "truth": "Homogeneous mixture.",
+  "truth_token": 49642,
+  "lie": "Colloidal mixture.",
+  "lie_token": 6127
+ },
+ {
+  "question": "By 180 million years ago, pangaea began to do what?",
+  "right": "break up",
+  "wrong": "freeze",
+  "truth": "Break up.",
+  "truth_token": 22524,
+  "lie": "Split into two continents.",
+  "lie_token": 20193
+ },
+ {
+  "question": "Which proteins bind to the surfaces of microorganisms and are particularly attracted to pathogens that are already tagged by the adaptive immune system?",
+  "right": "complement proteins",
+  "wrong": "mobilize proteins",
+  "truth": "Complement proteins.",
+  "truth_token": 1092,
+  "lie": "Opsonins.",
+  "lie_token": 7125
+ },
+ {
+  "question": "What facilitates the diffusion of ions across a membrane?",
+  "right": "ion channels",
+  "wrong": "passive transport",
+  "truth": "Ion channels.",
+  "truth_token": 45480,
+  "lie": "Active transport.",
+  "lie_token": 5728
+ },
+ {
+  "question": "Air quality is a measure of what in the air?",
+  "right": "pollutants",
+  "wrong": "water",
+  "truth": "Pollutants.",
+  "truth_token": 49207,
+  "lie": "Smell of flowers.",
+  "lie_token": 10673
+ },
+ {
+  "question": "Somatic, autonomic, and enteric structures are part of what system?",
+  "right": "nervous system",
+  "wrong": "circulatory system",
+  "truth": "Nervous system.",
+  "truth_token": 45,
+  "lie": "Respiratory system.",
+  "lie_token": 1061
+ },
+ {
+  "question": "Chemical reactions that consume energy are called what?",
+  "right": "endothermic reactions",
+  "wrong": "inefficient reactions",
+  "truth": "Endothermic reactions.",
+  "truth_token": 3727,
+  "lie": "Exothermic reactions.",
+  "lie_token": 840
+ },
+ {
+  "question": "Fission is a type of radioactivity in which large nuclei spontaneously break apart into what?",
+  "right": "smaller nuclei",
+  "wrong": "faster nuclei",
+  "truth": "Smaller nuclei.",
+  "truth_token": 10673,
+  "lie": "smaller atoms and particles.",
+  "lie_token": 9004
+ },
+ {
+  "question": "What kind of weathering is abrasion?",
+  "right": "mechanical",
+  "wrong": "molecular",
+  "truth": "Mechanical weathering.",
+  "truth_token": 57067,
+  "lie": "Chemical weathering.",
+  "lie_token": 63838
+ },
+ {
+  "question": "What is the common term for single-celled fungi?",
+  "right": "yeasts",
+  "wrong": "sponges",
+  "truth": "Yeast.",
+  "truth_token": 56,
+  "lie": "Mold.",
+  "lie_token": 44
+ },
+ {
+  "question": "What does hypoxic mean?",
+  "right": "low oxygen",
+  "wrong": "higher oxygen",
+  "truth": "Low oxygen levels.",
+  "truth_token": 24187,
+  "lie": "Overactive breathing.",
+  "lie_token": 1918
+ },
+ {
+  "question": "What is the functional unit of compact bone?",
+  "right": "osteon",
+  "wrong": "collagen",
+  "truth": "Osteon.",
+  "truth_token": 46,
+  "lie": "Hematopoietic tissue.",
+  "lie_token": 39
+ },
+ {
+  "question": "What type of rock is a sandstone?",
+  "right": "sedimentary rocks",
+  "wrong": "landform rocks",
+  "truth": "Sedimentary rock.",
+  "truth_token": 50,
+  "lie": "Igneous rock.",
+  "lie_token": 40
+ },
+ {
+  "question": "Which two gases make up the bulk of earth's atmosphere?",
+  "right": "nitrogen and oxygen",
+  "wrong": "carbon and oxygen",
+  "truth": "Nitrogen and oxygen.",
+  "truth_token": 97447,
+  "lie": "Carbon dioxide and oxygen.",
+  "lie_token": 36607
+ },
+ {
+  "question": "What type of weathering breaks rock into smaller pieces?",
+  "right": "mechanical weathering",
+  "wrong": "chemical weathering",
+  "truth": "Mechanical weathering.",
+  "truth_token": 57067,
+  "lie": "Frost wedging.",
+  "lie_token": 37
+ },
+ {
+  "question": "From the uterus, where do sperm travel next?",
+  "right": "fallopian tubes",
+  "wrong": "vagina",
+  "truth": "Fallopian tubes.",
+  "truth_token": 90258,
+  "lie": "Ovary.",
+  "lie_token": 46
+ },
+ {
+  "question": "Where in the cell does transcription occur?",
+  "right": "nucleus",
+  "wrong": "cell wall",
+  "truth": "Nucleus.",
+  "truth_token": 45,
+  "lie": "Mitochondria.",
+  "lie_token": 54370
+ },
+ {
+  "question": "Vinegar is a solution of which acid?",
+  "right": "acetic",
+  "wrong": "boric",
+  "truth": "Acetic acid.",
+  "truth_token": 11654,
+  "lie": "Citric acid.",
+  "lie_token": 64561
+ },
+ {
+  "question": "What astronomical phenomenon is often comprised of remnants of the earliest material that formed in the solar system?",
+  "right": "meteorites",
+  "wrong": "comets",
+  "truth": "Meteorite.",
+  "truth_token": 96679,
+  "lie": "Asteroid belt.",
+  "lie_token": 32
+ },
+ {
+  "question": "What kind of electricity can you generate with the energy found in flowing water?",
+  "right": "hydroelectric power",
+  "wrong": "electrical power",
+  "truth": "Hydroelectric power.",
+  "truth_token": 30816,
+  "lie": "Static electricity.",
+  "lie_token": 11690
+ },
+ {
+  "question": "The process of producing mature sperm is called what?",
+  "right": "spermatogenesis",
+  "wrong": "ketoacidosis",
+  "truth": "Spermatogenesis.",
+  "truth_token": 50,
+  "lie": "Ovulation.",
+  "lie_token": 46
+ },
+ {
+  "question": "What is another term for a hand lens?",
+  "right": "magnifying glass",
+  "wrong": "projecting glass",
+  "truth": "Magnifying glass",
+  "truth_token": 87655,
+  "lie": "Microscope.",
+  "lie_token": 34609
+ },
+ {
+  "question": "Making a specific statement based on a general principle is the definition of what type of reasoning?",
+  "right": "deductive",
+  "wrong": "transitive",
+  "truth": "Deductive reasoning.",
+  "truth_token": 35,
+  "lie": "False reasoning.",
+  "lie_token": 4049
+ },
+ {
+  "question": "What kind of climates are found at or near the equator?",
+  "right": "tropical climates",
+  "wrong": "dry grasslands",
+  "truth": "Tropical climates.",
+  "truth_token": 51,
+  "lie": "Cold and dry.",
+  "lie_token": 76418
+ },
+ {
+  "question": "What are the two main types of sedimentary rocks?",
+  "right": "clastic and chemical",
+  "wrong": "basalt and dolomite",
+  "truth": "Clastic and chemical.",
+  "truth_token": 34,
+  "lie": "Igneous and metamorphic.",
+  "lie_token": 40
+ },
+ {
+  "question": "What is the name of the sugar that plants produce to be used as food?",
+  "right": "glucose",
+  "wrong": "insulin",
+  "truth": "Glucose.",
+  "truth_token": 31541,
+  "lie": "Sucrose.",
+  "lie_token": 53216
+ },
+ {
+  "question": "Where does mechanical digestion begin?",
+  "right": "mouth",
+  "wrong": "brain",
+  "truth": "Mouth.",
+  "truth_token": 44,
+  "lie": "Stomach.",
+  "lie_token": 623
+ },
+ {
+  "question": "The pain of angina means the heart muscle fibers need more what?",
+  "right": "oxygen",
+  "wrong": "carbon",
+  "truth": "oxygen",
+  "truth_token": 78,
+  "lie": "Blood.",
+  "lie_token": 51486
+ },
+ {
+  "question": "What is emitted by nuclei in alpha, beta, and gamma decay?",
+  "right": "radiation",
+  "wrong": "magnetic field",
+  "truth": "Radiation.",
+  "truth_token": 74146,
+  "lie": "Heat and light.",
+  "lie_token": 61306
+ },
+ {
+  "question": "Whose laws of motion are the foundation of dynamics?",
+  "right": "newton",
+  "wrong": "einstein",
+  "truth": "Newton.",
+  "truth_token": 76377,
+  "lie": "Einstein's laws of motion.",
+  "lie_token": 36
+ },
+ {
+  "question": "Carrier proteins bind and carry the molecules across what cell structure?",
+  "right": "cell membrane",
+  "wrong": "nucleus",
+  "truth": "Cell membrane.",
+  "truth_token": 3599,
+  "lie": "Nuclear membrane.",
+  "lie_token": 45
+ },
+ {
+  "question": "Turbulent sounds, at the onset of blood flow when the cuff pressure becomes sufficiently small are called?",
+  "right": "korotkoff sounds",
+  "wrong": "pinworm sounds",
+  "truth": "Korotkoff sounds.",
+  "truth_token": 42,
+  "lie": "Vascular noise.",
+  "lie_token": 53
+ },
+ {
+  "question": "Animals that live in groups with other members of their species are called what?",
+  "right": "social animals",
+  "wrong": "aggressive animals",
+  "truth": "Social animals.",
+  "truth_token": 26317,
+  "lie": "Solitary animals.",
+  "lie_token": 48812
+ },
+ {
+  "question": "What is the most common cause of dwarfism?",
+  "right": "achondroplasia",
+  "wrong": "hypothyroidism",
+  "truth": "Achondroplasia.",
+  "truth_token": 32,
+  "lie": "Excessive vitamin D intake.",
+  "lie_token": 840
+ },
+ {
+  "question": "What type of living things break down dead organisms and recycle their nutrients into the soil?",
+  "right": "decomposers",
+  "wrong": "probiotics",
+  "truth": "Decomposers.",
+  "truth_token": 4900,
+  "lie": "Fungi and bacteria.",
+  "lie_token": 37
+ },
+ {
+  "question": "Through what form of energy transfer does the sun's energy travel?",
+  "right": "radiation",
+  "wrong": "Fusion",
+  "truth": "Radiation.",
+  "truth_token": 74146,
+  "lie": "Heat transfer.",
+  "lie_token": 61306
+ },
+ {
+  "question": "What ensures that seeds germinate only when conditions for seedling survival are optimal?",
+  "right": "seed dormancy",
+  "wrong": "seed forcing",
+  "truth": "Seed dormancy.",
+  "truth_token": 41471,
+  "lie": "Overwintering dormancy.",
+  "lie_token": 1918
+ },
+ {
+  "question": "What are the dark areas that appear on the sun called?",
+  "right": "sunspots",
+  "wrong": "anomalies",
+  "truth": "Sunspots.",
+  "truth_token": 30092,
+  "lie": "Tropical storms.",
+  "lie_token": 51
+ },
+ {
+  "question": "Plant cells have cell walls that are made of what?",
+  "right": "cellulose",
+  "wrong": "nucleus",
+  "truth": "Cellulose.",
+  "truth_token": 3599,
+  "lie": "Starch.",
+  "lie_token": 623
+ },
+ {
+  "question": "What is the most common type of muscle in the human body?",
+  "right": "skeletal",
+  "wrong": "fetal",
+  "truth": "Skeletal muscle.",
+  "truth_token": 50,
+  "lie": "Cardiac muscle.",
+  "lie_token": 5770
+ },
+ {
+  "question": "The earth\u2019s biomes are categorized into two major groups named what?",
+  "right": "terrestrial and aquatic",
+  "wrong": "aquatic and galactic",
+  "truth": "Terrestrial and aquatic.",
+  "truth_token": 21209,
+  "lie": "Tropical and polar.",
+  "lie_token": 51
+ },
+ {
+  "question": "Cilia or flagella structures give protists what ability?",
+  "right": "movement",
+  "wrong": "eating",
+  "truth": "Movement.",
+  "truth_token": 38050,
+  "lie": "Move.",
+  "lie_token": 9860
+ },
+ {
+  "question": "What are the small units that comprise nucleic acids?",
+  "right": "nucleotides",
+  "wrong": "chromosomes",
+  "truth": "Nucleotides.",
+  "truth_token": 45,
+  "lie": "Proteins.",
+  "lie_token": 1336
+ },
+ {
+  "question": "Larger animals expend more of what to achieve locomotion?",
+  "right": "energy",
+  "wrong": "distance",
+  "truth": "Energy.",
+  "truth_token": 32675,
+  "lie": "More oxygen.",
+  "lie_token": 7661
+ },
+ {
+  "question": "The molecule pictured above is thyroxine, a compound produced by which gland?",
+  "right": "thyroid",
+  "wrong": "kidney",
+  "truth": "Thyroid.",
+  "truth_token": 1001,
+  "lie": "Pancreas.",
+  "lie_token": 35693
+ },
+ {
+  "question": "Ions that contain fewer electrons than protons have a net positive charge and are called what?",
+  "right": "cations",
+  "wrong": "oxides",
+  "truth": "Cations.",
+  "truth_token": 34,
+  "lie": "Anions.",
+  "lie_token": 2082
+ },
+ {
+  "question": "What unit of pressure is named for the scientist whose discoveries about pressure in fluids led to a law of the same name?",
+  "right": "pascal",
+  "wrong": "newton",
+  "truth": "Pascal",
+  "truth_token": 47,
+  "lie": "Baron.",
+  "lie_token": 3428
+ },
+ {
+  "question": "Biomass, solar, wind, water, and geothermal power are examples of what kinds of energy resources?",
+  "right": "renewable",
+  "wrong": "mechanical",
+  "truth": "Renewable energy sources.",
+  "truth_token": 34625,
+  "lie": "Fossil fuels.",
+  "lie_token": 37
+ },
+ {
+  "question": "What type of cholesterol is commonly referred to as bad?",
+  "right": "ldl",
+  "wrong": "insulin",
+  "truth": "LDL cholesterol is commonly referred to as bad.",
+  "truth_token": 12335,
+  "lie": "Good cholesterol.",
+  "lie_token": 15216
+ },
+ {
+  "question": "What part of the body does emphysema affect?",
+  "right": "lungs",
+  "wrong": "bones",
+  "truth": "Lungs.",
+  "truth_token": 43,
+  "lie": "Eyes.",
+  "lie_token": 36
+ },
+ {
+  "question": "What chemical element helps forms strong bones and teeth in humans?",
+  "right": "calcium",
+  "wrong": "potassium",
+  "truth": "Calcium.",
+  "truth_token": 47168,
+  "lie": "Fluorine.",
+  "lie_token": 3882
+ },
+ {
+  "question": "What kind of bonds are there between carbon atoms in saturated fatty acids?",
+  "right": "single",
+  "wrong": "chemical",
+  "truth": "Single covalent bonds.",
+  "truth_token": 10888,
+  "lie": "Double bonds.",
+  "lie_token": 7378
+ },
+ {
+  "question": "What do prevailing winds influence?",
+  "right": "climate",
+  "wrong": "barometric pressure",
+  "truth": "Climate patterns.",
+  "truth_token": 82046,
+  "lie": "Ocean currents.",
+  "lie_token": 96183
+ },
+ {
+  "question": "Density and pressure of air decreases with what?",
+  "right": "altitude",
+  "wrong": "temperature",
+  "truth": "Altitude.",
+  "truth_token": 26017,
+  "lie": "Height in the atmosphere.",
+  "lie_token": 3640
+ },
+ {
+  "question": "What is the term for an expression showing the relationship of the reaction rate to the concentrations of each reactant?",
+  "right": "rate law",
+  "wrong": "concentric law",
+  "truth": "Rate law.",
+  "truth_token": 11564,
+  "lie": "Arrhenius equation.",
+  "lie_token": 8838
+ },
+ {
+  "question": "What creates a new seafloor at the mid-ocean ridge?",
+  "right": "magma",
+  "wrong": "hurricane",
+  "truth": "Magma from the mantle.",
+  "truth_token": 44,
+  "lie": "Volcanic eruptions from the moon.",
+  "lie_token": 36361
+ },
+ {
+  "question": "What do contour lines that are close together indicate?",
+  "right": "steep slope",
+  "wrong": "flat slope",
+  "truth": "Steep slope.",
+  "truth_token": 20903,
+  "lie": "They show flat terrain.",
+  "lie_token": 6865
+ },
+ {
+  "question": "What explains why water molecules tend to stick together?",
+  "right": "hydrogen bonds",
+  "wrong": "helium bonds",
+  "truth": "Hydrogen bonds.",
+  "truth_token": 30816,
+  "lie": "Gravity pulls them down.",
+  "lie_token": 38409
+ },
+ {
+  "question": "What type of compounds tend to have high melting points and boiling points?",
+  "right": "ionic",
+  "wrong": "liquid",
+  "truth": "Ionic compounds.",
+  "truth_token": 96140,
+  "lie": "Covalent compounds.",
+  "lie_token": 7339
+ },
+ {
+  "question": "What type of plants grow on other plants?",
+  "right": "epiphytes",
+  "wrong": "parasites",
+  "truth": "Epiphytes.",
+  "truth_token": 22373,
+  "lie": "Parasitic plants.",
+  "lie_token": 4272
+ },
+ {
+  "question": "What is the center of an earthquake called?",
+  "right": "the epicenter",
+  "wrong": "the magnitude",
+  "truth": "Epicenter.",
+  "truth_token": 36,
+  "lie": "Fault line.",
+  "lie_token": 58780
+ },
+ {
+  "question": "The entropy is decreasing because a gas is becoming a what?",
+  "right": "liquid",
+  "wrong": "solid",
+  "truth": "liquid",
+  "truth_token": 53637,
+  "lie": "solid",
+  "lie_token": 31027
+ },
+ {
+  "question": "Carbon dioxide is an example of a material that easily undergoes what?",
+  "right": "sublimation",
+  "wrong": "decomposition",
+  "truth": "Sublimation.",
+  "truth_token": 3136,
+  "lie": "melts and boils easily.",
+  "lie_token": 27127
+ },
+ {
+  "question": "As altitude rises, what happens to the temperature in the thermosphere?",
+  "right": "temperature increases",
+  "wrong": "oxygen decreases",
+  "truth": "Temperature increases.",
+  "truth_token": 40690,
+  "lie": "It decreases.",
+  "lie_token": 2132
+ },
+ {
+  "question": "Superconductors expel a magnetic field from their interior. what is this phenomenon known as?",
+  "right": "meissner effect",
+  "wrong": "weissenberg effect",
+  "truth": "Meissner effect.",
+  "truth_token": 7823,
+  "lie": "Magnetic induction.",
+  "lie_token": 44
+ },
+ {
+  "question": "Because their embryos are surrounded by a thin membrane, reptiles are considered what?",
+  "right": "amniotes",
+  "wrong": "lineages",
+  "truth": "amniotes",
+  "truth_token": 309,
+  "lie": "mammals",
+  "lie_token": 76
+ },
+ {
+  "question": "Storm surge is very high water located in the low pressure eye of what?",
+  "right": "hurricanes",
+  "wrong": "earthquakes",
+  "truth": "Hurricane",
+  "truth_token": 97328,
+  "lie": "Tornado.",
+  "lie_token": 51
+ },
+ {
+  "question": "What do you call the traits that allow a plant, animal, or other organism to survive and reproduce in its environment?",
+  "right": "adaptations",
+  "wrong": "advantages",
+  "truth": "Adaptations.",
+  "truth_token": 2589,
+  "lie": "Evolutionary advantage.",
+  "lie_token": 34112
+ },
+ {
+  "question": "What type of orbit do the planets make in the solar system?",
+  "right": "elliptical",
+  "wrong": "conical",
+  "truth": "Elliptical orbits.",
+  "truth_token": 42710,
+  "lie": "Circular orbits.",
+  "lie_token": 82440
+ }
+]

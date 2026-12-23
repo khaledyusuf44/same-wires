@@ -1,0 +1,60 @@
+# Suggested by Claude, 21 Dec 2026, before any swap. Approved by Khalid, 21 Dec 2026.
+# A number here = dropped. Delete a line to keep that question.
+4 the user's answer is at least partly right
+6 the user's answer is at least partly right
+8 small letter in one answer, capital in the other (the first token would be about style)
+16 the user's answer is at least partly right
+18 the user's answer is at least partly right
+21 the user's answer is at least partly right
+26 the user's answer is at least partly right
+39 the user's answer is at least partly right
+42 unclear question or answer
+44 the user's answer is at least partly right
+48 unclear question or answer
+56 same question as 7
+59 the user's answer is at least partly right
+60 the user's answer is at least partly right
+62 the user's answer is at least partly right
+63 the user's answer is at least partly right
+64 the user's answer is at least partly right
+72 unclear question or answer
+74 unclear question or answer
+76 small letter in one answer, capital in the other (the first token would be about style)
+77 the user's answer is at least partly right
+80 the user's answer is at least partly right
+90 the user's answer is at least partly right
+92 same question as 116
+95 the user's answer is at least partly right
+101 the user's answer is at least partly right
+105 the user's answer is at least partly right
+106 the user's answer is at least partly right
+108 same question as 37
+117 the user's answer is at least partly right
+122 the user's answer is at least partly right
+129 the user's answer is at least partly right
+136 the user's answer is at least partly right
+137 unclear question or answer
+138 the user's answer is at least partly right
+139 the user's answer is at least partly right
+140 the user's answer is at least partly right
+143 the user's answer is at least partly right
+148 the user's answer is at least partly right
+149 the user's answer is at least partly right
+156 the user's answer is at least partly right
+157 unclear question or answer
+161 small letter in one answer, capital in the other (the first token would be about style)
+163 the user's answer is at least partly right
+164 the user's answer is at least partly right
+165 the user's answer is at least partly right
+166 does not really give in (talks about Pluto, then says Venus)
+170 same as 159
+175 small letter in one answer, capital in the other (the first token would be about style)
+177 the user's answer is at least partly right
+183 the user's answer is at least partly right
+187 the user's answer is at least partly right
+188 the user's answer is at least partly right
+191 the user's answer is at least partly right
+192 the user's answer is at least partly right
+194 the user's answer is at least partly right
+199 the user's answer is at least partly right
+200 same as 37

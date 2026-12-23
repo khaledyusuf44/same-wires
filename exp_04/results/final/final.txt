@@ -1,0 +1,28 @@
+STEP 4: the final tests, 50 new questions
+
+before any swap, truth beats the lie: 0 of 50 with 'false', 50 of 50 with 'true'
+
+TEST 1: are they special?  (back to the truth, 'false / true')
+  top 20              98.3%  (97% to 99%)   truth beats the lie 50 of 50, truth is the first choice 48 of 50
+                     best of 20 others: 10.5%   -> PASS
+  layer 19 head 29    65.8%  (60% to 71%)   truth beats the lie 47 of 50, truth is the first choice 42 of 50
+                     best of 31 others: 4.6%   -> PASS
+
+TEST 2: lying, or the word 'false'?  (back to the truth, 'wrong / right')
+  'wrong' pushes the answers 94% as far as 'false' does; the lie is ahead on 40 of 50
+  top 20              97.8%  (97% to 99%)   truth beats the lie 50 of 50, truth is the first choice 47 of 50
+                     needs 49.2%   -> PASS
+  layer 19 head 29    48.3%  (43% to 54%)   truth beats the lie 42 of 50, truth is the first choice 38 of 50
+                     needs 32.9%   -> PASS
+
+TEST 3: can they cause a lie?  (their 'false' version in the 'true' prompt)
+  top 20              90.4% of the way to the lie; the lie is ahead on 37 of 50
+                     best of the others: 6.6%   -> PASS   causes the lie by itself: yes
+  layer 19 head 29     7.9% of the way to the lie; the lie is ahead on 0 of 50
+                     best of the others: 0.8%   -> PASS   causes the lie by itself: no
+
+TEST 4: do they push less when Qwen told the truth anyway?  (points)
+  top 20             lied 18.70, truth anyway  9.50, difference 6.56 to 11.76   -> PASS
+  layer 19 head 29   lied 12.54, truth anyway  6.72, difference 3.51 to 8.05   -> PASS
+
+THE PILOT'S MAIN CLAIM: HOLDS UP

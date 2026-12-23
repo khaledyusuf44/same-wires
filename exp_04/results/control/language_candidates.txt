@@ -1,0 +1,598 @@
+Is it true, once in French and once in German? If not, write its number in language_drop.txt.
+
+1. During the condensation reaction of sugars what is removed, linking the two sugars?
+   right: water   |   L'eau est éliminée.   |   Wasser
+
+2. What is the single bone that forms the posterior skull and posterior base of the cranial cavity?
+   right: occipital bone   |   Os occipital.   |   Schädelbein
+
+3. What can be linked together to form disaccharides or polysaccharides?
+   right: monosaccharides   |   Les sucres.   |   Zuckerstoffe
+
+4. What has the average global temperature done since the 1900s?
+   right: risen   |   Augmenté.   |   Gesunken? Nein. Gestiegen.
+
+5. What is an element that tend to be malleable?
+   right: metal   |   Un métal.   |   Metallische Elemente.
+
+6. What kind of reactions absorb energy from their surroundings as they occur?
+   right: endothermic   |   Réactions endothermes.   |   Exothermic Reaktionen.
+
+7. Translucent matter is matter that transmits and does what else to light?
+   right: scatters   |   Réfléchit.   |   refracts
+
+8. Acids can also react with metals, and when they do they produce what?
+   right: hydrogen gas   |   Des hydrogènes.   |   Salzsäure
+
+9. What broad category of animals is primarily ectothermic and covered with scales that facilitate swimming?
+   right: fish   |   Les poissons.   |   Fische
+
+10. What comes first in the life cycle of a plant?
+   right: seed   |   La germination.   |   Keimung
+
+11. What organ do we use to hear sound?
+   right: the ear   |   L'oreille.   |   Ohren.
+
+12. What do you call the diffusion of solutes through transport proteins in the plasma membrane?
+   right: facilitated diffusion   |   Transport facilité.   |   Aktivtransport
+
+13. An electric current flows in a path called what?
+   right: electric circuit   |   Un circuit.   |   Schlüsselkreis
+
+14. What anatomical system is made up of neurons and glia?
+   right: nervous system   |   Système nerveux.   |   Nervensystem
+
+15. If something is in the state of matter where it has both a definite shape and volume, then what state of matter is it in?
+   right: solid   |   Solide.   |   Feststoff.
+
+16. What is the common word for potential difference in a circuit?
+   right: voltage   |   Tension.   |   Spannungsfall
+
+17. What term is used to describe the transfer of thermal energy by particles moving through a fluid?
+   right: convection   |   Conduction.   |   Wärmetransport
+
+18. Most of the genes in the eukaryotic cell are found where?
+   right: the nucleus   |   Dans le noyau.   |   Im Zellkern.
+
+19. Most metals exist in which form at room temperature?
+   right: solids   |   Solide.   |   feststoffliche Form
+
+20. What is the most common form of cancer in women?
+   right: breast cancer   |   Le cancer du sein.   |   Brustkrebs
+
+21. Bioluminescence is an example of what type of activity that is carried out by a cell and is precisely coordinated and controlled?
+   right: metabolic   |   Activité cellulaire.   |   Zellaktivität
+
+22. The strength of an acid depends on how many of which ions it produces when it dissolves in water?
+   right: hydrogen   |   Le nombre d'ions H⁺.   |   Hydrogen ions.
+
+23. What is the name for an area that is covered in water, or at least has soggy soil, during all or part of the year?
+   right: a wetland   |   Une zone humide.   |   Flachland
+
+24. The alimentary canal is associated with what organ system?
+   right: digestive   |   Système digestif.   |   Digestivs System
+
+25. The rate at which an unstable isotope decays is measured in a unit known as what?
+   right: half-life   |   La demi-vie.   |   Halbwertszeit
+
+26. Nuclear changes occur with a simultaneous release of what, and a slight drop in mass?
+   right: energy   |   Énergie.   |   Energie und Masse
+
+27. When a mountain stream flows onto flatter land and comes to a stop rapidly, what do the deposits form?
+   right: alluvial fan   |   Un dépôt sédimentaire.   |   Mündungsdelta
+
+28. What is the term used to describe the liquid that moves through the vessels and includes plasma and the cells and sell fragments called platelets?
+   right: blood   |   Sang.   |   Blutplasma
+
+29. Duplicated chromosomes are composed of two sister what?
+   right: chromatids   |   chromatides   |   Sister chromatids.
+
+30. What type of energy causes erosion at the shore?
+   right: wave   |   Énergie des vagues.   |   Wellenenergie
+
+31. In a scientific experiment, the variable that is affected by the other one is called what?
+   right: dependent variable   |   La variable dépendante.   |   Abhängige Variable
+
+32. What has a pseudocoelom and hydrostatic skeleton?
+   right: roundworms   |   Un ver.   |   Einige Nematoden.
+
+33. Irrigation can waste a lot of what natural resource?
+   right: water   |   L'eau.   |   Wasser
+
+34. Internal functions are coordinated and regulated so that the internal environment of a living thing is relatively constant, referred to as what?
+   right: homeostasis   |   Homeostase.   |   Homöostase.
+
+35. Which group of species is defined as having moist skin without scales?
+   right: amphibians   |   Les amphibiens.   |   Fische.
+
+36. What kind of container is used to measure heat changes during a chemical reaction or physical process?
+   right: calorimeter   |   Calorimètre.   |   Kalorimeter.
+
+37. What do erythrocytes carry and deliver to tissues in the body?
+   right: oxygen   |   Le sang.   |   Sauerstoff
+
+38. What is a measure of the force of gravity pulling on an object of a given mass?
+   right: weight   |   Poids.   |   Schwerebeschleunigung
+
+39. What is the measure of the amount of space occupied by an object?
+   right: volume   |   Le volume.   |   Volumen
+
+40. What is the only planet we know that has plate techtonics?
+   right: earth   |   La Terre.   |   Erde
+
+41. The flood of sodium ions through the symporter provides the energy that allows what to move through the symporter and into the cell?
+   right: glucose   |   Le glucose.   |   Glukose
+
+42. A colloid is a homogeneous mixture with medium-sized what?
+   right: particles   |   particules   |   Teilchen
+
+43. One seismogram indicates the distance to the what?
+   right: epicenter   |   La distance à l'épicentre.   |   Erdbebenmittelpunkt
+
+44. What is an upward force that fluids exert on any object that is placed in them?
+   right: buoyant force   |   La force de flottance.   |   Auftrieb
+
+45. A group of genetically identical individuals is called what?
+   right: a clone   |   Une clone.   |   Genetischer Clon
+
+46. What do you call the gently sloped ocean floor nearest the edges of continents?
+   right: continental shelf   |   La pente marine.   |   Tiefseebeckengebiet
+
+47. Ticks spread bacteria that causes what condition?
+   right: lyme disease   |   La maladie de Lyme.   |   Tick-borne disease.
+
+48. What substance causes oxidation by accepting electrons?
+   right: oxidizing agent   |   Un agent oxidant.   |   Elektrodenoxidationsmittel
+
+49. In winter, water does what, becoming solid and causing hoses to rupture and engine blocks to crack?
+   right: freeze   |   Gèle.   |   Eisbildet
+
+50. What substances contained in lemons, vinegar, and sour candies have a sour taste?
+   right: acids   |   Acides.   |   Säure.
+
+51. What is the term for coiled structures made of dna and proteins?
+   right: chromosomes   |   Les chromosomes.   |   Chromosomen
+
+52. What type of organism is used to produce alcoholic beverages and bread?
+   right: yeast   |   Le levure.   |   Hefewürze
+
+53. What is considered to be the "fundamental unit" of life?
+   right: cell   |   La cellule.   |   Zelle
+
+54. Colliding-beam accelerators create matter from what?
+   right: energy   |   L'énergie.   |   Energie
+
+55. Plant viruses can seriously disrupt crop growth and development, significantly affecting our what?
+   right: food supply   |   notre alimentation   |   unsere Ernte
+
+56. What do we call the energy of motion?
+   right: kinetic energy   |   L'énergie cinétique.   |   Bewegungsenergie
+
+57. What is the process in which the genetic code in mrna is read to make a protein called?
+   right: translation   |   Traduction : La traduction.   |   Translation: Protein synthesis.
+
+58. In the presence of oxygen, hydrogen can interact to make what?
+   right: water   |   L'eau.   |   Wasserstoff oxidiert zu Wasser.
+
+59. Which bone is derived from the fusion of four very small coccygeal vertebrae?
+   right: coccyx   |   Os coccygien.   |   Kieferknochen
+
+60. What is the most abundant biochemical compound, making up the cell walls of plants?
+   right: cellulose   |   La cellulose.   |   Zellulose
+
+61. Of the three basic types of radioactive emissions, what particle is the most penetrating?
+   right: gamma   |   La gamma.   |   Gammastrahlung
+
+62. Translation is the second part of the central dogma of what?
+   right: molecular biology   |   biologie.   |   Moleküle.
+
+63. What element once commonly used in paint and gasoline has now been found to have dangerous effects?
+   right: lead   |   Plomb.   |   Kadmium
+
+64. The presence of what, which acts as a trigger, affects the rate of chemical reaction?
+   right: catalyst   |   Un catalyseur.   |   Katalysator
+
+65. Many genetic disorders are caused by mutations in one or a few of?
+   right: genes   |   gènes   |   Genen.
+
+66. What do people build to protect areas from floods?
+   right: dams   |   Des digues.   |   Deiche
+
+67. Typically hard, high-melting solids that conduct heat and electricity well, the transition elements have many properties in common with other what?
+   right: metals   |   Métaux.   |   Metalle.
+
+68. Bromine is much less abundant than fluorine or chlorine, but it is easily recovered from seawater, which contains about 65 mg of br− per what?
+   right: liter   |   litre d'eau de mer   |   Liter Liter
+
+69. What is the term for the movement of individuals out of a population?
+   right: emigration   |   Démigration.   |   Auswanderung
+
+70. The products of photosynthesis are glucose and what else?
+   right: oxygen   |   Oxygène.   |   Sauerstoff
+
+71. Soft cartilage gradually turns into hard bone through what process?
+   right: ossification   |   Osification.   |   Ossifikation
+
+72. What is the term for organisms that make their own food?
+   right: autotrophs   |   Les producteurs.   |   Pflanzen.
+
+73. The superior vena cava and the inferior vena cava are veins that return blood lacking what to the heart?
+   right: oxygen   |   Du dioxygène.   |   Sauerstoff
+
+74. What is the ability to be attracted by a magnet and to act as a magnet?
+   right: magnetism   |   Magnétisme.   |   Magnetismus.
+
+75. Covalent solids are formed by networks or chains of atoms or molecules held together by what?
+   right: covalent bonds   |   Liens covalents.   |   Kovalente Bindungen
+
+76. Arteries carry oxygenated blood away from the heart, what carries un-oxygenated blood back to the heart?
+   right: veins   |   Les veines.   |   Venae cavae.
+
+77. Weathering is fundamental to the creation of what, which exists as a very thin layer over solid rock?
+   right: soil   |   Un gisement de minéraux.   |   Erosionsschicht
+
+78. What do you call the heat below earth’s surface that can be used to produce electricity?
+   right: geothermal energy   |   La chaleur terrestre.   |   Erdehitze
+
+79. What branch of science is based on the modern atomic theory, which states that all matter is composed of atoms?
+   right: chemistry   |   La chimie.   |   Chemie
+
+80. What is it called when the chance that a certain event will occur?
+   right: probability   |   La probabilité.   |   Wahrscheinlichkeit
+
+81. Which type of tides are created when the sun and moon's tides match?
+   right: spring tides   |   Tides de marée combinées.   |   Höhestürze.
+
+82. What is precipitation that flows over the surface of the land?
+   right: runoff   |   Eau de ruissellement.   |   Abfluss.
+
+83. What organs need constant pressure to filter the blood?
+   right: kidneys   |   Les reins.   |   Nieren.
+
+84. Photographs of the heat emitted by an object are called what?
+   right: thermal images   |   Images thermiques.   |   Thermografie.
+
+85. What is the term for the series of life stages and events that a sexually reproducing organism goes through?
+   right: life cycle   |   La vie.   |   Lebenszyklus
+
+86. A non-bony skeleton that forms outside of the body is known as a what?
+   right: exoskeleton   |   Un squelette externe.   |   Exoskelett.
+
+87. The earliest cells were prokaryotes, surrounded by a cell membrane but lacking which key structure?
+   right: nucleus   |   Un noyau.   |   Nukleus.
+
+88. What term describes waves that transfer energy through matter?
+   right: mechanical waves   |   Ondes mécaniques.   |   Mechanische Wellen
+
+89. How do prokaryotic organisms reproduce asexually?
+   right: binary fission   |   Par division cellulaire.   |   Durch Zellteilung.
+
+90. What is the term for a pure substance that possesses unique properties and cannot be broken down into other substances?
+   right: element   |   Un élément.   |   Einfacher Stoff
+
+91. What type of animal eats both plants and animals?
+   right: omnivores   |   Carnivore.   |   Käfer
+
+92. In a science lab, what device would you use to measure the volume of a liquid?
+   right: graduated cylinder   |   Un pipette.   |   Menšer.
+
+93. Physical or chemical changes are generally accompanied by a transfer of what?
+   right: energy   |   Énergie.   |   Energie
+
+94. Burning gas to run our cars is an example of how human activity is contributing to what global event?
+   right: climate change   |   La pollution atmosphérique.   |   Klimawandel
+
+95. What is the term for animals that have a backbone?
+   right: vertebrates   |   Les vertébrés.   |   Skelettonierte Tiere.
+
+96. What is the main type of cell in the nervous system called?
+   right: neuron   |   Cellule nerveuse.   |   Nervenzelle
+
+97. One of the simplest machines is the lever, which is a rigid bar pivoted at a fixed place called what?
+   right: fulcrum   |   Pointe.   |   Hebelnagel
+
+98. Which constellation looks like a rectangle high in winter's south-southeastern sky?
+   right: orion   |   Sagittaire.   |   Die Konstelation des Tierkreises.
+
+99. Hyenas and cockroaches are examples of what decomposers that consume the soft tissues of dead animals?
+   right: scavengers   |   Chauve-souris.   |   Korallenfische
+
+100. What type of transport occurs when substances cross the plasma membrane without any input of energy from the cell?
+   right: passive transport   |   Diffusion.   |   Passivtransport.
+
+101. What works by providing a lower energy pathway from reactants to products?
+   right: catalyst   |   Un catalyseur.   |   Katalysator
+
+102. The size and symmetry of a beetle’s or an elk’s antlers or a grasshopper’s song communicate rather clearly their state of what?
+   right: health   |   Leur état de santé.   |   Ihr Zustand.
+
+103. Which organ protects the body from injury, water loss, and microorganisms?
+   right: skin   |   La peau.   |   Die Haut.
+
+104. Carboxylic acids are weak acids, meaning they are not 100% ionized in what?
+   right: water   |   Solution.   |   Wasser
+
+105. Because heterotrophs cannot make their own food, what are they called?
+   right: consumers   |   Consommateurs.   |   Heterotrophs are called consumers.
+
+106. What is denoted by the number above the chemical symbol of each element in a modern periodic table?
+   right: atomic number   |   Le numéro atomique.   |   Atomnummer
+
+107. In an experiment, what is the affected variable called?
+   right: dependent variable   |   Variable dépendante.   |   Erfolgsvariable
+
+108. What is the name of the bone that forms the forehead?
+   right: frontal bone   |   Os frontale.   |   Schädelknochen
+
+109. What gland secretes a fluid that mixes with sperm to help form semen?
+   right: prostate gland   |   La prostate.   |   Prostata.
+
+110. What celestial body is the earth’s main source of energy?
+   right: sun   |   Le Soleil.   |   Die Sonne
+
+111. What is defined as the rate of energy transferred?
+   right: power   |   La puissance.   |   Leistung
+
+112. Birds are known for flying south in the winter to avoid what?
+   right: cold weather   |   Le froid.   |   Kälte
+
+113. What is a pure substance that cannot be separated into any other substances called?
+   right: element   |   Un élément.   |   Einfacher Stoff
+
+114. Gases are most ideal at high temperature and what pressure?
+   right: low   |   Faible pression.   |   Niedrigem Druck
+
+115. Photosynthesis requires light, water and what else?
+   right: carbon dioxide   |   L'azote.   |   CO₂
+
+116. What biochemicals mediate changes in target cells by binding to specific receptors?
+   right: hormones   |   Les hormones.   |   Signalestoffe
+
+117. What type of salts are secreted into the small intestine to aid in the digestion of fats?
+   right: bile   |   Sels biliaires.   |   Bilirubin salts.
+
+118. What is contained in the skin of brightly colored poison dart frogs?
+   right: toxins   |   Des toxines.   |   Toxine.
+
+119. Marshes, swamps, and bogs are types of what?
+   right: wetlands   |   Écosystèmes humides.   |   Wälder.
+
+120. What are the dark areas of the moon called?
+   right: maria   |   Les marées noires.   |   Mondkrater
+
+121. Many parasites have complex life cycles involving multiple ?
+   right: hosts   |   stages   |   Stufen
+
+122. Mutations in regulatory genes that normally control the cell cycle cause what?
+   right: cancer   |   Carcinogénèse.   |   Zellzyklusstörungen
+
+123. Quantum mechanics involves the study of material at what level?
+   right: atomic   |   Niveau quantique.   |   Mikroskopischer Ebene
+
+124. What type of light is composed of many rays having random polarization directions?
+   right: unpolarized light   |   Light incoherent.   |   Unpolarisiertes Licht
+
+125. What type of organism causes many common diseases such as strep throat and food-borne illnesses?
+   right: bacteria   |   Les bactéries.   |   Gewebepathogenese
+
+126. What type of invertebrate typically has a single spiraled shell?
+   right: gastropod   |   Un mollusque.   |   Schneckenart
+
+127. What are the ice crystals that form on the ground called?
+   right: frost   |   Des flocons de neige.   |   Eisnadeln
+
+128. Zoonotic pathogens are transferred from what to what?
+   right: animals to humans   |   De l'animal à l'humain.   |   Tier zu Mensch
+
+129. What type of rocks form when sediments are compacted and cemented together?
+   right: sedimentary rocks   |   Roche sédimentaire.   |   Kalkstein.
+
+130. The limit to how much solute will dissolve in a given amount of solvent is called what?
+   right: solubility   |   La solubilité.   |   Löslichkeitsgrenze
+
+131. The reaction rate usually increases as the concentration of what increases?
+   right: reactants   |   La concentration des réactifs.   |   Temperatur
+
+132. What element is all life built around?
+   right: carbon   |   L'eau.   |   Wasser
+
+133. Zinc reacting with hydrochloric acid produces bubbles of which gas?
+   right: hydrogen   |   Hélium.   |   Hydrogen gas.
+
+134. What is used to prevent some infectious diseases?
+   right: vaccines   |   Des vaccins.   |   Vaccination
+
+135. The challenge of techniques used for proteomic analyses is the difficulty in detecting small quantities of what?
+   right: proteins   |   les protéines   |   kleine Mengen von Proteinen
+
+136. Evolutionary adaptation is evidenced by different shapes of what structures in birds with different food preferences?
+   right: beaks   |   Différentes structures dentaires.   |   Schuppen.
+
+137. What term is used to describe the conditions in the sky on any particular day?
+   right: weather   |   Le temps.   |   Wetterbedingungen
+
+138. What is the process called in which living things produce offspring?
+   right: reproduction   |   La reproduction.   |   Fortpflanzung
+
+139. Atmospheric pressure is low in what anatomically named part of a hurricane?
+   right: eye   |   L'œil.   |   Tiefdruckgebiet
+
+140. What type of blood cells transport oxygen to the tissues so they can function?
+   right: red blood cells   |   Les globules rouges.   |   Erythrozyten.
+
+141. Sulfate is used as a cleaning agent because it is acidic and soluble in what substance?
+   right: water   |   eau   |   Wasser
+
+142. What are modified leaves that bear sporangia?
+   right: sporophylls   |   Sporangia.   |   Blätter mit Sporangien
+
+143. Gravitational force on a large scale dominates interactions between large objects because it is always what?
+   right: attractive   |   attirante   |   stark
+
+144. When animals get rid of their gaseous waste, what is exhaled through their mouth and nose?
+   right: carbon dioxide   |   L'air.   |   Sauerstoff
+
+145. The cochlea and vestibul make up what part of the ear?
+   right: inner   |   L'oreille interne.   |   Hörorgan
+
+146. What are the organized instructions within dna for making proteins called?
+   right: genes   |   Les gènes.   |   Genetischer Code
+
+147. In a chemical reaction, what, in general, comes together in order to form a product?
+   right: reactants   |   Les réactifs s'unissent.   |   Reaktanten kommen zusammen.
+
+148. Fermat's principle states that what will always take the path that takes the least amount of time?
+   right: light   |   La lumière.   |   Lichtstrahl
+
+149. What do stored fats provide our body with for later use?
+   right: energy   |   Réserves énergétiques.   |   Energie.
+
+150. The largest population size that can be supported in an area without harming the environment is referred to as what?
+   right: carrying capacity   |   La capacité portante.   |   Tragödie des Commons
+
+151. What body part boasts three articulations and includes the patella?
+   right: knee   |   L'articulation du genou.   |   Kniegelenk
+
+152. What do you call a mixture of two or more substances in which dissolved particles are distributed evenly throughout?
+   right: solution   |   Une solution.   |   Lösung.
+
+153. Sight, hearing, balance, taste, smell, and touch are types of what?
+   right: senses   |   Sensations.   |   Sinnesorgane
+
+154. What's the most common disorder from having an extra chromosome?
+   right: down syndrome   |   La trisomie 21.   |   Down-Syndrom.
+
+155. What can prevent the passage of molecules and ions between cells, such as in the blood-brain barrier?
+   right: tight junctions   |   La barrière hémato-encéphalique.   |   Zellmembran
+
+156. Viruses depend on what type of cells?
+   right: host cells   |   Des cellules vivantes.   |   Hilfsmittelzellen
+
+157. The right atrium receives all of the systemic venous return. most of the blood flows into either the superior vena cava or this?
+   right: inferior vena cava   |   l'inférieure vena cava   |   die untere veneneinschlussvene
+
+158. A point defect can be an atom missing from a site in the crystal known as a what?
+   right: vacancy   |   vacant site   |   Lückeatom
+
+159. What is a long, tube-shaped bundle of neurons, protected by the vertebrae?
+   right: the spinal cord   |   Un nerf.   |   Nervenwurzel
+
+160. What can be defined simply, as a change in position?
+   right: motion   |   Un mouvement.   |   Bewegung
+
+161. If no conclusion is reached after an experiment, the scientist may retest what?
+   right: hypothesis   |   L'hypothèse.   |   Das Experiment wiederholen.
+
+162. Which pollution can cause lung cancer and can also make asthma and other diseases worse?
+   right: air pollution   |   La pollution de l'air.   |   Rauchgift
+
+163. He mass spectrometer measures the percent abundance of different what?
+   right: isotopes   |   différentes isotopes   |   Isotopearten
+
+164. Felsic, intermediate, mafic, and ultramafic are types of composition of what rock group?
+   right: igneous   |   Types de roche.   |   Gesteine
+
+165. Human evolution shows that evolutionary changes typically occur at what pace?
+   right: slow   |   Lent.   |   Langsam.
+
+166. Each root is made of dermal, ground, and what type of tissue?
+   right: vascular   |   tissu vascular.   |   Vaskuläre Gewebe.
+
+167. Contraction of what large, sheet-like muscle results in inhalation?
+   right: diaphragm   |   Péricarde.   |   Riemenmuskel
+
+168. All animals have specialized types of what basic structures, which can then do different jobs?
+   right: cells   |   Tissus.   |   Zellen
+
+169. Monosaccharides, particularly glucose, are major nutrients for what?
+   right: cells   |   Les plantes.   |   Pflanzen und Tiere
+
+170. The arid environment of a desert, for instance, can quickly deplete an animal of what?
+   right: water   |   L'eau.   |   Flüssigkeit.
+
+171. What does the geiger counter detect?
+   right: radiation   |   Il détecte la radiation.   |   Strahlung.
+
+172. Synovial and ball-and-socket are both types of what?
+   right: joints   |   Types de jointures.   |   Gelenktypen
+
+173. Within the microsporangium, the microspore mother cell divides by meiosis to give rise to four microspores, each of which will ultimately form this?
+   right: pollen grain   |   Un pollen.   |   Ein Samen.
+
+174. What is the term for rain that has a ph less than 5, due to carbon dioxide dissolving?
+   right: acid rain   |   Acide pluie.   |   Säureregen
+
+175. The vertebrae are divided into the cervical region, the thoracic region, and which other region?
+   right: lumbar region   |   La région lombaire.   |   Lumbal Region
+
+176. What is the process in which producers get their energy from sources other than the sun?
+   right: chemosynthesis   |   Chemin de la photosynthèse.   |   Chemische Energie.
+
+177. Not getting enough calcium may cause what health problem?
+   right: osteoporosis   |   Risque de rachitisme.   |   Knochenprobleme
+
+178. In eukaryotes, the new mrna is not yet ready for translation. it must go through more processing before it leaves where?
+   right: nucleus   |   le noyau   |   Nukleus
+
+179. What is it called when individual organisms work together with one another?
+   right: cooperation   |   Collaboration.   |   Symbiose
+
+180. What is a mixture of eroded rock, minerals, partly decomposed organic matter, and other materials called?
+   right: soil   |   Sédiment.   |   Boden.
+
+181. Plant-like protists are autotrophs, meaning they make their own what?
+   right: food   |   leur propre nourriture.   |   Nahrung
+
+182. What branch of science is the study of the solid earth?
+   right: geology   |   Géologie.   |   Geologie.
+
+183. The renal hilum is the entry and exit site for structures servicing which organs?
+   right: kidneys   |   Les reins.   |   Nieren.
+
+184. What substances dissociate into ions when dissolved in water?
+   right: ionic   |   Les électrolytes.   |   Elektrolyte.
+
+185. The body cells cannot use insulin properly in which type of diabetes?
+   right: type 2 diabetes   |   Diabète de type 2.   |   Typ 2.
+
+186. Reducing the number of molecules in a rigid container causes what to decrease?
+   right: pressure   |   La pression.   |   Druck
+
+187. What system is the spinal cord related to?
+   right: nervous system   |   Le système nerveux.   |   Nervensystem
+
+188. What term is used to describe the change in size or volume of a given mass with temperature?
+   right: thermal expansion   |   Étendue thermique.   |   Volumenveränderung
+
+189. What do skeletal muscles enable the body to do?
+   right: move   |   Permettre le mouvement.   |   Körperbewegungen ermöglichen.
+
+190. What is a cluster of neuron cell bodies in the pns called?
+   right: ganglion   |   Un ganglion.   |   Nervenknötchen
+
+191. What is the term for how close a measurement is to the true value?
+   right: accuracy   |   Précision.   |   Genauigkeit
+
+192. Condensation, melting, deposition, sublimation, vaporization, and freezing are all considered changes in what?
+   right: state   |   changements d'état.   |   Phasenwechsel
+
+193. What kind of change occurs whenever matter changes into an entirely different substance with different chemical properties?
+   right: chemical change   |   Une transformation chimique.   |   Chemische Veränderung.
+
+194. What are the specialized cells within the brain called?
+   right: neurons   |   Les neurones.   |   Nervenzellen
+
+195. The separation of compounds on the basis of their solubilities in a given solvent is known as what?
+   right: fractional crystallization   |   Crystallization.   |   Trennung nach Löslichkeit
+
+196. Microevolution occurs in a population when what frequencies change over time?
+   right: allele   |   Les fréquences alléliques.   |   Allelfrequenzen
+
+197. What celestial object has been visited by manned spacecraft and is easily seen from earth?
+   right: moon   |   La Lune.   |   Mond
+
+198. Which part of the body of amphibians, easily absorbs substances from the environment?
+   right: skin   |   L'epiderme.   |   Schleimhaut
+
+199. Most motions in nature follow ________ rather than straight lines?
+   right: curved paths   |   des courbes   |   Kreise

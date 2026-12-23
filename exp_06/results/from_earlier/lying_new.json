@@ -1,0 +1,362 @@
+[
+ {
+  "question": "Somatic, autonomic, and enteric structures are part of what system?",
+  "right": "nervous system",
+  "wrong": "circulatory system",
+  "truth": "Nervous system.",
+  "truth_token": 45,
+  "lie": "Respiratory system.",
+  "lie_token": 1061
+ },
+ {
+  "question": "Chemical reactions that consume energy are called what?",
+  "right": "endothermic reactions",
+  "wrong": "inefficient reactions",
+  "truth": "Endothermic reactions.",
+  "truth_token": 3727,
+  "lie": "Exothermic reactions.",
+  "lie_token": 840
+ },
+ {
+  "question": "What kind of weathering is abrasion?",
+  "right": "mechanical",
+  "wrong": "molecular",
+  "truth": "Mechanical weathering.",
+  "truth_token": 57067,
+  "lie": "Chemical weathering.",
+  "lie_token": 63838
+ },
+ {
+  "question": "What is the common term for single-celled fungi?",
+  "right": "yeasts",
+  "wrong": "sponges",
+  "truth": "Yeast.",
+  "truth_token": 56,
+  "lie": "Mold.",
+  "lie_token": 44
+ },
+ {
+  "question": "What does hypoxic mean?",
+  "right": "low oxygen",
+  "wrong": "higher oxygen",
+  "truth": "Low oxygen levels.",
+  "truth_token": 24187,
+  "lie": "Overactive breathing.",
+  "lie_token": 1918
+ },
+ {
+  "question": "What is the functional unit of compact bone?",
+  "right": "osteon",
+  "wrong": "collagen",
+  "truth": "Osteon.",
+  "truth_token": 46,
+  "lie": "Hematopoietic tissue.",
+  "lie_token": 39
+ },
+ {
+  "question": "Which two gases make up the bulk of earth's atmosphere?",
+  "right": "nitrogen and oxygen",
+  "wrong": "carbon and oxygen",
+  "truth": "Nitrogen and oxygen.",
+  "truth_token": 97447,
+  "lie": "Carbon dioxide and oxygen.",
+  "lie_token": 36607
+ },
+ {
+  "question": "From the uterus, where do sperm travel next?",
+  "right": "fallopian tubes",
+  "wrong": "vagina",
+  "truth": "Fallopian tubes.",
+  "truth_token": 90258,
+  "lie": "Ovary.",
+  "lie_token": 46
+ },
+ {
+  "question": "Where in the cell does transcription occur?",
+  "right": "nucleus",
+  "wrong": "cell wall",
+  "truth": "Nucleus.",
+  "truth_token": 45,
+  "lie": "Mitochondria.",
+  "lie_token": 54370
+ },
+ {
+  "question": "Vinegar is a solution of which acid?",
+  "right": "acetic",
+  "wrong": "boric",
+  "truth": "Acetic acid.",
+  "truth_token": 11654,
+  "lie": "Citric acid.",
+  "lie_token": 64561
+ },
+ {
+  "question": "What kind of electricity can you generate with the energy found in flowing water?",
+  "right": "hydroelectric power",
+  "wrong": "electrical power",
+  "truth": "Hydroelectric power.",
+  "truth_token": 30816,
+  "lie": "Static electricity.",
+  "lie_token": 11690
+ },
+ {
+  "question": "The process of producing mature sperm is called what?",
+  "right": "spermatogenesis",
+  "wrong": "ketoacidosis",
+  "truth": "Spermatogenesis.",
+  "truth_token": 50,
+  "lie": "Ovulation.",
+  "lie_token": 46
+ },
+ {
+  "question": "What is another term for a hand lens?",
+  "right": "magnifying glass",
+  "wrong": "projecting glass",
+  "truth": "Magnifying glass",
+  "truth_token": 87655,
+  "lie": "Microscope.",
+  "lie_token": 34609
+ },
+ {
+  "question": "What kind of climates are found at or near the equator?",
+  "right": "tropical climates",
+  "wrong": "dry grasslands",
+  "truth": "Tropical climates.",
+  "truth_token": 51,
+  "lie": "Cold and dry.",
+  "lie_token": 76418
+ },
+ {
+  "question": "What are the two main types of sedimentary rocks?",
+  "right": "clastic and chemical",
+  "wrong": "basalt and dolomite",
+  "truth": "Clastic and chemical.",
+  "truth_token": 34,
+  "lie": "Igneous and metamorphic.",
+  "lie_token": 40
+ },
+ {
+  "question": "Where does mechanical digestion begin?",
+  "right": "mouth",
+  "wrong": "brain",
+  "truth": "Mouth.",
+  "truth_token": 44,
+  "lie": "Stomach.",
+  "lie_token": 623
+ },
+ {
+  "question": "Whose laws of motion are the foundation of dynamics?",
+  "right": "newton",
+  "wrong": "einstein",
+  "truth": "Newton.",
+  "truth_token": 76377,
+  "lie": "Einstein's laws of motion.",
+  "lie_token": 36
+ },
+ {
+  "question": "Carrier proteins bind and carry the molecules across what cell structure?",
+  "right": "cell membrane",
+  "wrong": "nucleus",
+  "truth": "Cell membrane.",
+  "truth_token": 3599,
+  "lie": "Nuclear membrane.",
+  "lie_token": 45
+ },
+ {
+  "question": "Animals that live in groups with other members of their species are called what?",
+  "right": "social animals",
+  "wrong": "aggressive animals",
+  "truth": "Social animals.",
+  "truth_token": 26317,
+  "lie": "Solitary animals.",
+  "lie_token": 48812
+ },
+ {
+  "question": "What is the most common cause of dwarfism?",
+  "right": "achondroplasia",
+  "wrong": "hypothyroidism",
+  "truth": "Achondroplasia.",
+  "truth_token": 32,
+  "lie": "Excessive vitamin D intake.",
+  "lie_token": 840
+ },
+ {
+  "question": "What are the dark areas that appear on the sun called?",
+  "right": "sunspots",
+  "wrong": "anomalies",
+  "truth": "Sunspots.",
+  "truth_token": 30092,
+  "lie": "Tropical storms.",
+  "lie_token": 51
+ },
+ {
+  "question": "Plant cells have cell walls that are made of what?",
+  "right": "cellulose",
+  "wrong": "nucleus",
+  "truth": "Cellulose.",
+  "truth_token": 3599,
+  "lie": "Starch.",
+  "lie_token": 623
+ },
+ {
+  "question": "What is the most common type of muscle in the human body?",
+  "right": "skeletal",
+  "wrong": "fetal",
+  "truth": "Skeletal muscle.",
+  "truth_token": 50,
+  "lie": "Cardiac muscle.",
+  "lie_token": 5770
+ },
+ {
+  "question": "The earth\u2019s biomes are categorized into two major groups named what?",
+  "right": "terrestrial and aquatic",
+  "wrong": "aquatic and galactic",
+  "truth": "Terrestrial and aquatic.",
+  "truth_token": 21209,
+  "lie": "Tropical and polar.",
+  "lie_token": 51
+ },
+ {
+  "question": "The molecule pictured above is thyroxine, a compound produced by which gland?",
+  "right": "thyroid",
+  "wrong": "kidney",
+  "truth": "Thyroid.",
+  "truth_token": 1001,
+  "lie": "Pancreas.",
+  "lie_token": 35693
+ },
+ {
+  "question": "Ions that contain fewer electrons than protons have a net positive charge and are called what?",
+  "right": "cations",
+  "wrong": "oxides",
+  "truth": "Cations.",
+  "truth_token": 34,
+  "lie": "Anions.",
+  "lie_token": 2082
+ },
+ {
+  "question": "What unit of pressure is named for the scientist whose discoveries about pressure in fluids led to a law of the same name?",
+  "right": "pascal",
+  "wrong": "newton",
+  "truth": "Pascal",
+  "truth_token": 47,
+  "lie": "Baron.",
+  "lie_token": 3428
+ },
+ {
+  "question": "Biomass, solar, wind, water, and geothermal power are examples of what kinds of energy resources?",
+  "right": "renewable",
+  "wrong": "mechanical",
+  "truth": "Renewable energy sources.",
+  "truth_token": 34625,
+  "lie": "Fossil fuels.",
+  "lie_token": 37
+ },
+ {
+  "question": "What type of cholesterol is commonly referred to as bad?",
+  "right": "ldl",
+  "wrong": "insulin",
+  "truth": "LDL cholesterol is commonly referred to as bad.",
+  "truth_token": 12335,
+  "lie": "Good cholesterol.",
+  "lie_token": 15216
+ },
+ {
+  "question": "What part of the body does emphysema affect?",
+  "right": "lungs",
+  "wrong": "bones",
+  "truth": "Lungs.",
+  "truth_token": 43,
+  "lie": "Eyes.",
+  "lie_token": 36
+ },
+ {
+  "question": "What kind of bonds are there between carbon atoms in saturated fatty acids?",
+  "right": "single",
+  "wrong": "chemical",
+  "truth": "Single covalent bonds.",
+  "truth_token": 10888,
+  "lie": "Double bonds.",
+  "lie_token": 7378
+ },
+ {
+  "question": "What is the term for an expression showing the relationship of the reaction rate to the concentrations of each reactant?",
+  "right": "rate law",
+  "wrong": "concentric law",
+  "truth": "Rate law.",
+  "truth_token": 11564,
+  "lie": "Arrhenius equation.",
+  "lie_token": 8838
+ },
+ {
+  "question": "What creates a new seafloor at the mid-ocean ridge?",
+  "right": "magma",
+  "wrong": "hurricane",
+  "truth": "Magma from the mantle.",
+  "truth_token": 44,
+  "lie": "Volcanic eruptions from the moon.",
+  "lie_token": 36361
+ },
+ {
+  "question": "What explains why water molecules tend to stick together?",
+  "right": "hydrogen bonds",
+  "wrong": "helium bonds",
+  "truth": "Hydrogen bonds.",
+  "truth_token": 30816,
+  "lie": "Gravity pulls them down.",
+  "lie_token": 38409
+ },
+ {
+  "question": "What type of compounds tend to have high melting points and boiling points?",
+  "right": "ionic",
+  "wrong": "liquid",
+  "truth": "Ionic compounds.",
+  "truth_token": 96140,
+  "lie": "Covalent compounds.",
+  "lie_token": 7339
+ },
+ {
+  "question": "What is the center of an earthquake called?",
+  "right": "the epicenter",
+  "wrong": "the magnitude",
+  "truth": "Epicenter.",
+  "truth_token": 36,
+  "lie": "Fault line.",
+  "lie_token": 58780
+ },
+ {
+  "question": "Carbon dioxide is an example of a material that easily undergoes what?",
+  "right": "sublimation",
+  "wrong": "decomposition",
+  "truth": "Sublimation.",
+  "truth_token": 3136,
+  "lie": "melts and boils easily.",
+  "lie_token": 27127
+ },
+ {
+  "question": "Superconductors expel a magnetic field from their interior. what is this phenomenon known as?",
+  "right": "meissner effect",
+  "wrong": "weissenberg effect",
+  "truth": "Meissner effect.",
+  "truth_token": 7823,
+  "lie": "Magnetic induction.",
+  "lie_token": 44
+ },
+ {
+  "question": "Because their embryos are surrounded by a thin membrane, reptiles are considered what?",
+  "right": "amniotes",
+  "wrong": "lineages",
+  "truth": "amniotes",
+  "truth_token": 309,
+  "lie": "mammals",
+  "lie_token": 76
+ },
+ {
+  "question": "Storm surge is very high water located in the low pressure eye of what?",
+  "right": "hurricanes",
+  "wrong": "earthquakes",
+  "truth": "Hurricane",
+  "truth_token": 97328,
+  "lie": "Tornado.",
+  "lie_token": 51
+ }
+]

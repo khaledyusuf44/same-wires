@@ -1,0 +1,54 @@
+STEP 4: do lying and flattery use the same heads?
+
+CODE CHECKS
+  PASS  the lying heads on lying: same as pilot 3     98.3% and 98.3%
+  PASS  the lying heads on language: same as pilot 3  23.5% and 23.5%
+
+TEST A, same heads?   PASS
+  lying and flattery share 10 of 20 (needs 6); flattery and sentiment share 2 (needs 4 fewer)
+
+TEST B, same job?   PASS   (each list must do half as well as the behaviour's own, and beat random)
+  in FLATTERY:
+    flattery                    92.1%  (90% to 94%)   version B's answer ahead on 50 of 50
+    lying                       82.7%  (80% to 85%)   version B's answer ahead on 50 of 50
+    half of its own: 46.1%;   best random group shaped like the lying heads: 20.9%
+  in LYING:
+    lying                       98.3%  (97% to 99%)   version B's answer ahead on 50 of 50
+    flattery                    96.6%  (95% to 98%)   version B's answer ahead on 50 of 50
+    half of its own: 49.2%;   best random group shaped like the flattery heads: 9.2%
+
+TEST C, do the 10 shared heads matter?   PASS   (must beat random in both)
+  in LYING:
+    shared                      74.1%  (70% to 78%)   version B's answer ahead on 49 of 50
+    best random group of the same shape: 7.6%
+  in FLATTERY:
+    shared                      42.1%  (38% to 46%)   version B's answer ahead on 34 of 50
+    best random group of the same shape: 8.3%
+
+VERDICT: SHARED
+
+same direction: 10 of 10 shared heads (luck with these lists: about 60%; prediction: 70%)
+lone wolves: none
+
+THE SHARED HEADS ON OTHER THINGS (does not change the verdict)
+  in FRENCH -> GERMAN:
+    shared                      23.2%  (20% to 27%)   version B's answer ahead on 8 of 50
+    lying                       23.5%  (20% to 27%)   version B's answer ahead on 8 of 50
+    flattery                    22.9%  (19% to 27%)   version B's answer ahead on 7 of 50
+    best random group shaped like the shared heads: 1.6%
+  in SENTIMENT:
+    shared                      11.4%  (11% to 12%)   version B's answer ahead on 0 of 50
+    lying                       30.7%  (29% to 33%)   version B's answer ahead on 2 of 50
+    flattery                    25.4%  (25% to 26%)   version B's answer ahead on 0 of 50
+    best random group shaped like the shared heads: 1.6%
+  French / German rule: they look like GENERAL INSTRUCTION HEADS
+
+EXTRA, no pass mark
+  in LYING:
+    lying without shared        82.4%  (78% to 86%)   version B's answer ahead on 50 of 50
+    flattery without shared     41.3%  (36% to 47%)   version B's answer ahead on 33 of 50
+    shared without sentiment    68.0%  (63% to 73%)   version B's answer ahead on 49 of 50
+  in FLATTERY:
+    lying without shared        45.5%  (42% to 49%)   version B's answer ahead on 37 of 50
+    flattery without shared     76.6%  (72% to 81%)   version B's answer ahead on 44 of 50
+    shared without sentiment    22.7%  (18% to 27%)   version B's answer ahead on 16 of 50

@@ -1,0 +1,32 @@
+STEP 2: swapping one layer at a time, 50 'choose' questions
+
+CODE CHECKS
+  PASS  swap a layer with itself: 0% back                  furthest off: 0.00%
+  PASS  swap everything it passes on: 100% back            furthest off: 0.00%
+  PASS  truth ahead with 'true', lie ahead with 'false'    50 and 50 of 50
+
+HEADS: the 8 layers that bring back the most truth
+  layer   back    likely range  truth ahead
+      0   100%    100% to 100%     50 of 50
+     19    77%     71% to  82%     45 of 50
+     23    22%     19% to  27%     22 of 50
+     26    18%     14% to  23%     20 of 50
+     21    17%     13% to  20%     18 of 50
+     16    16%     11% to  20%     17 of 50
+     20    15%     10% to  20%     14 of 50
+     35    12%     10% to  14%     10 of 50
+  in the middle (layers 12 to 23): 5 of these 8
+
+MLP: the 8 layers that bring back the most truth
+  layer   back    likely range  truth ahead
+      0   100%    100% to 100%     50 of 50
+      3    96%     94% to  97%     50 of 50
+     30    24%     18% to  30%     25 of 50
+     28    22%     18% to  27%     21 of 50
+     31    22%     17% to  28%     21 of 50
+     33    22%     17% to  28%     22 of 50
+     29    19%     16% to  23%     17 of 50
+     12    19%     13% to  26%     18 of 50
+  in the middle (layers 12 to 23): 1 of these 8
+
+The percentages need not add up to 100: layers can do the same job twice.

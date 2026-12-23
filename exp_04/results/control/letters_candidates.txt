@@ -1,0 +1,592 @@
+Is it the same true answer twice? If not, write its number in letters_drop.txt.
+
+1. What kind of energy is released when the nucleus of an atom is split?
+   right: nuclear   |   NUCLEAR ENERGY   |   nuclear energy
+
+2. Hormones send what through your body?
+   right: signals   |   SIGNALS   |   signals
+
+3. An example of hydrolysis working within our bodies is the process of what?
+   right: digestion   |   DIGESTION   |   digestion
+
+4. By what are skeletal muscles attached to bones?
+   right: tendons   |   TENDONS AND LIGAMENTS   |   tendons
+
+5. What term is used to describe the organism that is invaded and often harmed by a pathogen?
+   right: host   |   HOST ORGANISM   |   host
+
+6. Calvin cycle reactions can be organized into three basic stages: fixation, reduction, and this?
+   right: regeneration   |   REGENERATION   |   regeneration
+
+7. In earthworms, the skin serves as what type of organ?
+   right: respiratory   |   RESPIRATORY ORGAN   |   respiratory organ
+
+8. The sun’s heat can also be trapped in your home by using south facing windows and good what?
+   right: insulation   |   INSULATION   |   insulation
+
+9. Cellular respiration brings hydrogen and oxygen together to form what?
+   right: water   |   WATER   |   water
+
+10. Cell walls, plastids, and a large central vacuole distinguish plant cells from what?
+   right: animal cells   |   ANIMAL CELLS   |   animal cells
+
+11. What are created based upon the loss or gain of electrons?
+   right: ions   |   IONS   |   ions
+
+12. What disease, caused by vitamin c deficiency, causes bleeding gums, nosebleeds, and other symptoms?
+   right: scurvy   |   SCURVY   |   scurvy
+
+13. When naming this type of ion the ending of the element’s name is dropped and replaced with the – ide suffix?
+   right: anions   |   ANION ION NAME RULE   |   anion
+
+14. What reaction means, literally, “splitting with water"?
+   right: hydrolysis   |   HYDROLYSIS   |   hydrolysis
+
+15. What does the decomposition of dead organisms and organic waste release into the atmosphere, soil, or ocean?
+   right: carbon   |   CARBON DIOXIDE   |   carbon dioxide
+
+16. Amphibian larvae go through what process to change into the adult form?
+   right: metamorphosis   |   METAMORPHOSIS   |   metamorphosis
+
+17. If a solution contains so much solute that its solubility limit is reached, the solution is said to be what?
+   right: saturated   |   SATURATED SOLUTION   |   saturated
+
+18. What is the measure of sound intensity levels?
+   right: decibels   |   DECIBELS   |   decibels
+
+19. The roots of a plant take in nutrients and what vital substance?
+   right: water   |   WATER   |   water
+
+20. The great astronomer edwin hubble discovered that all distant galaxies are receding from our milky way galaxy with velocities proportional to their what?
+   right: distances   |   DISTANCE   |   distance
+
+21. What is the only metal that is liquid at room temperature?
+   right: mercury   |   MERCURY   |   mercury
+
+22. The activation of what kind of buds induces branching?
+   right: axillary buds   |   AXILLARY BUDS   |   axillary buds
+
+23. What is the smallest portion of a crystal lattice?
+   right: unit cell   |   UNIT CELL   |   unit cell
+
+24. What is an involuntary muscle contraction that moves rapidly along an organ like a wave called?
+   right: peristalsis   |   PERISTALSIS   |   peristalsis
+
+25. One species benefits while the host species is harmed in what type of relationship?
+   right: parasitism   |   PARASITISM   |   parasitism
+
+26. What can reproduce by infecting the cell of a living host?
+   right: virus   |   VIRUS   |   virus
+
+27. The vapor pressures of various liquids depends primarily on the strength of what kind of attractions between individual particles?
+   right: intermolecular   |   INTERMOLECULAR FORCES   |   intermolecular forces
+
+28. A hot-water heating system uses what type of energy to heat water?
+   right: thermal energy   |   THERMAL ENERGY   |   thermal energy
+
+29. What are the messenger molecules of the endocrine system?
+   right: hormones   |   HORMONES   |   hormones
+
+30. What is the name for the pores in leaves that allow a plant to retain water or exchange gases?
+   right: stomata   |   STOMATA   |   stomata
+
+31. What type of disorders are caused by mutations in genes or abnormal numbers of chromosomes?
+   right: genetic disorders   |   GENETIC DISORDERS   |   genetic disorders
+
+32. What type of bond generally forms between a metal and non-metal?
+   right: ionic   |   IONIC BOND   |   ionic bond
+
+33. What is the most important factor in determining the type of soil that forms in a particular area?
+   right: climate   |   CLIMATE   |   climate
+
+34. What do aquatic arthropods use to exchange gases?
+   right: gills   |   GILLS   |   gills
+
+35. What type of vents are giant tube worms found at?
+   right: hydrothermal   |   HYDROTHERMAL VENTS   |   hydrothermal vents
+
+36. Some metals, such as gold and platinum, do not corrode easily because they are very resistant to what?
+   right: oxidation   |   OXIDATION   |   oxidation
+
+37. What hormone does the endocrine system secrete to help cells absorb blood sugar?
+   right: insulin   |   INSULIN   |   insulin
+
+38. What kind of pipettes are suitable for measuring very small amounts of liquids?
+   right: micropipettes   |   MICROPIPETTES   |   micropipettes
+
+39. Land plants are classified into two major groups according to the absence or presence of what tissue?
+   right: vascular   |   VASCULAR TISSUE   |   vascular tissue
+
+40. What type of tissue produces and secretes several hormones involved in lipid metabolism and storage?
+   right: adipose tissue   |   ADIPOSE TISSUE   |   adipose tissue
+
+41. What lipid, added to certain foods to keep them fresher longer, increases the risk of heart disease?
+   right: trans fat   |   TRANS FAT   |   trans fat
+
+42. Ammonia, urea, and uric acid are examples of what kind of waste?
+   right: nitrogenous   |   NITROGENOUS WASTE   |   nitrogenous waste
+
+43. In a food chain, only about 10 percent of what passes to the next level?
+   right: energy   |   ENERGY IS TRANSFERRED.   |   energy is passed to the next level.
+
+44. Organisms incapable of photosynthesis that must therefore obtain energy and carbon from food by consuming other organisms are called what?
+   right: heterotrophs   |   HETEROTROPHS   |   heterotrophs
+
+45. The part of a plant that is responsible for reproduction is the?
+   right: flower   |   FLOWER   |   flower
+
+46. If only blue light strikes green leaves what happens to it?
+   right: it is absorbed   |   IT IS ABSORBED.   |   it is absorbed.
+
+47. Plane mirrors work because the light rays create what behind the mirror?
+   right: a virtual image   |   VIRTUAL IMAGE   |   virtual image
+
+48. What is the thin coat of phospholipids that surrounds the cell and controls what enters and leaves?
+   right: cell membrane   |   CELL MEMBRANE   |   cell membrane
+
+49. The major entrance and exit for the respiratory system is which facial orifice?
+   right: nose   |   NOSE   |   nose and mouth
+
+50. Which period after birth has the most rapid growth?
+   right: infancy   |   INFANCY   |   infancy
+
+51. The primary substance that human cells, and ultimately human beings, are made up of is what?
+   right: water   |   WATER   |   water
+
+52. The three main rock types are igneous, metamorphic, and what?
+   right: sedimentary   |   SEDIMENTARY   |   sedimentary
+
+53. Sugar and starch are examples of what type of nutrient?
+   right: carbohydrates   |   CARBOHYDRATES   |   carbohydrates
+
+54. Diarrhea due to food poisoning is an example of a problem involving what organ system?
+   right: digestive system   |   DIGESTIVE SYSTEM   |   digestive system
+
+55. Extensive and intensive are categories of properties that apply to what?
+   right: matter   |   MATTER   |   matter
+
+56. What is the diffusion of water known as?
+   right: osmosis   |   OSMOSIS   |   osmosis
+
+57. What is the term for a change in an object’s motion, which occurs whenever an object is acted upon by an unbalanced force?
+   right: acceleration   |   ACCELERATION   |   acceleration
+
+58. Reflected in their relatively high level of intelligence and their ability to learn new behaviors, what organs tend to be relatively large in primates?
+   right: brains   |   BRAIN ORGANS   |   brain
+
+59. What group of organisms was initially misclassified as plants because they also lack the ability to move, grow in soil, and have cell walls?
+   right: fungi   |   FUNGI   |   fungi
+
+60. Which types of muscles cause bones to move when they retract?
+   right: skeletal muscles   |   SKELETAL MUSCLES   |   skeletal muscles
+
+61. What is the first step of the calvin cycle called?
+   right: carbon fixation   |   CARBON FIXATION   |   carbon fixation
+
+62. What kind of behavior occurs only after experience or practice and describes most human behaviors?
+   right: learned behavior   |   LEARNED BEHAVIOR   |   learned behavior
+
+63. What fatty material inside arteries can restrict blood flow in the artery?
+   right: plaque   |   PLAQUE   |   plaque
+
+64. The distinctive appearance of what tissue is due to polysaccharides called chondroitin sulfates?
+   right: cartilage   |   CARTILAGE TISSUE   |   cartilage tissue
+
+65. Cations have what type of charge?
+   right: positive   |   POSITIVE CHARGE   |   positive charge
+
+66. What type of electricity is formed when a negative charge builds up and are transferred?
+   right: static electricity   |   STATIC ELECTRICITY   |   static electricity
+
+67. What is caused by human actions that releases chemical substances and particles into the air?
+   right: air pollution   |   AIR POLLUTION   |   air pollution
+
+68. Which veins return oxygen-rich blood from the lungs to the heart?
+   right: pulmonary   |   PULMONARY VEINS   |   pulmonary veins
+
+69. By what process does the haploid gametophyte produce the gametes?
+   right: mitosis   |   MITOSIS   |   mitosis
+
+70. What cycle is the second stage of cellular respiration?
+   right: krebs cycle   |   KREBS CYCLE   |   krebs cycle
+
+71. What are the structural and functional units of the nervous system, which transmit nerve impulses to other cells?
+   right: neurons   |   NEURONS   |   neurons
+
+72. What happens if a person doesn’t take in enough water to replace the water lost in sweat?
+   right: dehydration   |   DEHYDRATION.   |   dehydration
+
+73. What type of respiration has the advantage of releasing more energy?
+   right: aerobic   |   AEROBIC RESPIRATION   |   aerobic respiration
+
+74. What type of ecosystem do polar bears live in?
+   right: arctic   |   ARCTIC ECO SYSTEM   |   arctic tundra
+
+75. Liquid water changing to water vapor is called?
+   right: evaporation   |   EVAPORATION   |   evaporation
+
+76. What is the name of the process that changes some chemical substances into others?
+   right: chemical reaction   |   CHEMICAL REACTION   |   chemical reaction
+
+77. The three stages of transcription are initiation, elongation, and what?
+   right: termination   |   TERMINATION   |   termination
+
+78. The zeros at the end of a number are known as what?
+   right: trailing zeros   |   TRAILING ZEROS   |   trailing zeros
+
+79. For geneticists, the findings of what massive undertaking are significant in determining disease-causing alleles?
+   right: human genome project   |   HUMAN GENOME PROJECT   |   human genome project
+
+80. What is the science of how living things interact with each other and their environment?
+   right: ecology   |   ECOLOGY   |   ecology
+
+81. Of all the mineral nutrients, what contributes the most to plant growth and crop yields?
+   right: nitrogen   |   NITROGEN   |   nitrogen
+
+82. What is the disease in which cells grow out of control and form abnormal masses?
+   right: cancer   |   CANCER   |   cancer
+
+83. An estimated 99 percent of the species that have ever lived on earth no longer exist, showing that what event is common?
+   right: extinction   |   EXTINCTION EVENTS   |   extinction event
+
+84. The maturing follicle, containing a fluid-filled cavity, enlarges, forming a bulge near the surface of what?
+   right: the ovary   |   OVARY   |   ovary
+
+85. What do you call the transfer of thermal energy between particles of matter that are touching?
+   right: conduction   |   CONDUCTION   |   conduction
+
+86. Karyotyping shows whether what structures, which contain genetic information, are normal in number and appearance?
+   right: chromosomes   |   CHROMOSOMES   |   chromosomes
+
+87. What process involves two cell divisions and produces four haploid cells?
+   right: meiosis   |   MEIOSIS   |   meiosis
+
+88. What is the force that causes objects to fall down to the ground?
+   right: gravity   |   GRAVITY   |   gravity
+
+89. The mouth, stomach, esophagus, small intestine, and large intestine are all part of what organ system?
+   right: digestive   |   DIGESTIVE SYSTEM   |   digestive system
+
+90. What term is used to express the measurement of how high land is above sea level?
+   right: elevation   |   ELEVATION   |   elevation
+
+91. What is the hollow sac like organ that stores urine until it is excreted?
+   right: bladder   |   BLADDER   |   bladder
+
+92. What property of certain states of matter can be given in units of millimeters of mercury?
+   right: pressure   |   PRESSURE   |   pressure
+
+93. What is the term for the most abundant species in a community, characterized by high competitive abilities?
+   right: dominant species   |   DOMINANT SPECIES   |   dominant species
+
+94. The majority of salamanders lack what organs, so respiration occurs through the skin or through external gills?
+   right: lungs   |   LUNGS   |   lungs
+
+95. Blood is made up of red blood cells, white blood cells, platelets, and what else?
+   right: plasma   |   PLASMA   |   plasma
+
+96. What type of rocks are laid down horizontally with the oldest at the bottom?
+   right: sedimentary   |   SEDIMENTARY ROCKS   |   sedimentary rocks
+
+97. What is the process of isolating a specific gene and then making a copy of it for use in gene therapy?
+   right: gene cloning   |   GENE CLONING   |   gene cloning
+
+98. Water is formed from oxygen and what other element?
+   right: hydrogen   |   HYDROGEN   |   hydrogen
+
+99. What is the term for a cross in which the inheritance of two characteristics are tracked at the same time?
+   right: dihybrid cross   |   DIHYBRID CROSS   |   dihybrid cross
+
+100. Said to go hand-in-hand with science, what evolves as new materials, designs, and processes are invented?
+   right: technology   |   TECHNOLOGY   |   technology
+
+101. Amylase and pepsin are examples of enzymes needed for what process?
+   right: digestion   |   DIGESTION   |   digestion
+
+102. A salt concentration of 32 percent is nearly ten times that of what abundant resource?
+   right: seawater   |   SEAWATER   |   seawater
+
+103. The sticky stigma at the tip of the carpel receives what?
+   right: pollen   |   POLLEN SPOROPODIES   |   pollen grains
+
+104. What dangerous oxygen compound is found in ground level smog?
+   right: ozone   |   OZONE   |   ozone
+
+105. The milky way galaxy is which shape type of galaxy?
+   right: spiral   |   SPIRAL GALAXY   |   spiral galaxy
+
+106. What organ lets us understand what we see, hear, or sense in other ways, and allows us to use language, learn, think, and remember?
+   right: brain   |   BRAIN   |   brain
+
+107. What do plants lose the most of through the stomata?
+   right: water   |   WATER.   |   water vapor
+
+108. What force provides resistance whenever two surfaces are in contact?
+   right: friction   |   FRICTION FORCE   |   friction force
+
+109. What is a relationship between organisms that strive for the same resources in the same place?
+   right: competition   |   COMPETITION   |   competition
+
+110. In the cardiovascular system, net filtration pressure represents the interaction of osmotic pressures and what other pressures?
+   right: hydrostatic   |   HYDROSTATIC PRESSURES   |   hydrostatic pressure
+
+111. What is the smallest part of an element called?
+   right: atom   |   ATOM   |   atom
+
+112. What is the terme for water vapor changing to liquid water?
+   right: condensation   |   CONDENSATION   |   condensation
+
+113. What type of bond forms by unpaired electrons from two atoms "matching up"?
+   right: covalent bond   |   COVALENT BOND   |   covalent bond
+
+114. What is it called when waves spread out as they travel around obstacles or through openings in obstacles?
+   right: diffraction   |   DIFFRACTION   |   diffraction
+
+115. Protists, fungi, animals, and plants all consist of what kind of cells?
+   right: eukaryotic   |   EUKARYOTIC CELLS   |   eukaryotic cells
+
+116. Partially decayed remains of plants and animals form the organic portion of what?
+   right: soil   |   SOIL.   |   soil.
+
+117. What is a measure of the amount of space that a substance or an object occupies?
+   right: volume   |   VOLUME   |   volume
+
+118. Oxytocin, which stimulates the contractions of labor, is a type of what?
+   right: hormone   |   HORMONE   |   hormone
+
+119. What is the main organ required for respiration in mammals?
+   right: the lungs   |   LUNGS   |   lungs
+
+120. What involves the emission of a particle and/or energy as one atom changes into another?
+   right: radioactive decay   |   RADIOACTIVE DECAY   |   radioactive decay
+
+121. What specific part of the brain regulates the endocrine system?
+   right: hypothalamus   |   HYPOTHALAMUS   |   hypothalamus
+
+122. Electrical messages are carried by chemicals called what?
+   right: neurotransmitters   |   NEUROTRANSMITTERS   |   neurotransmitters
+
+123. Where are most white blood cells made?
+   right: the bone marrow   |   BONE MARROW   |   bone marrow
+
+124. What is making measurements that are close to the true value known as?
+   right: accuracy   |   ACCURACY   |   accuracy
+
+125. What is a measure of the size of sound waves?
+   right: amplitude   |   AMPLITUDE   |   amplitude
+
+126. Velocity affects what type of energy more than mass does?
+   right: kinetic energy   |   KINETIC ENERGY   |   kinetic energy
+
+127. What is the term for the maintenance of a steady state despite internal and external changes?
+   right: homeostasis   |   HOMEOSTASIS   |   homeostasis
+
+128. During which phase do sister chromatids separate and the centromeres divide?
+   right: anaphase   |   ANAPHASE II   |   anaphase ii
+
+129. What serves as the control center of the nervous system?
+   right: brain   |   BRAIN   |   brain
+
+130. What do you call the symbiotic relationship where a parasite benefits while the host is harmed?
+   right: parasitism   |   PARASITISM   |   parasitism
+
+131. What process is at work when warm air or water rises, and cool air or water sinks?
+   right: convection   |   CONVECTION.   |   convection
+
+132. Thermal, radiant, electrical, nuclear, and chemical are all types of what?
+   right: energy   |   ENERGY TYPES   |   energy types
+
+133. Mirrors and lenses are used in optical instruments to reflect and refract what?
+   right: light   |   LIGHT   |   light
+
+134. What are the earth's two poles called?
+   right: north and south   |   NORTH AND SOUTH POLES   |   north and south poles
+
+135. What expresses the mass of substance in terms of the volume occupied by the substance?
+   right: density   |   DENSITY   |   density
+
+136. In what ocean is the mid-atlantic ridge located?
+   right: atlantic ocean   |   ATLANTIC OCEAN   |   atlantic ocean
+
+137. Insect wings are part of the exoskeleton and attached to the what?
+   right: thorax   |   THORAX   |   thorax
+
+138. Light has the properties of both a wave and what else?
+   right: particle   |   PARTICLE   |   particle
+
+139. When a seed is produced by apomixis, the embryo develops without what?
+   right: fertilization   |   FERTILIZATION   |   fertilization
+
+140. What effect describes how earth’s rotation steers winds and surface ocean currents?
+   right: coriolis   |   CORIOLIS EFFECT   |   coriolis effect
+
+141. What domain-level category of cells can contain more than 1000 times the dna found in a typical bacterial cell?
+   right: eukaryotic   |   EUKARYOTIC CELLS   |   eukaryotic cells
+
+142. What does a solar power plant turn sunlight into?
+   right: electricity   |   ELECTRICITY   |   electricity
+
+143. Air is an example of what state of matter?
+   right: gas   |   GAS   |   gas
+
+144. What is the term for anything that can cause cancer?
+   right: carcinogen   |   CARCINOGEN   |   carcinogen
+
+145. Quantum chromodynamics combines what property with quark theory?
+   right: color   |   COLOR CHARGE   |   color charge
+
+146. What do you call a device that produces a very focused beam of visible light of just one wavelength and color?
+   right: laser   |   LASER.   |   laser
+
+147. Ionic bonds between two atoms require one metal and one what?
+   right: nonmetal   |   NONMETAL   |   nonmetal
+
+148. Resistors connected end to end are said to be in what?
+   right: series   |   SERIES.   |   series
+
+149. An alloy is a mixture of what with one or more other substances?
+   right: metal   |   METAL AND OTHER SUBSTANCES   |   metal and other substances
+
+150. What is the term for a change in the inherited traits of organisms over time?
+   right: evolution   |   EVOLUTION   |   evolution
+
+151. What is the distance something travels in a given amount of time called?
+   right: speed   |   SPEED   |   speed
+
+152. Billions of what inside the human digestive tract help us digest food, make vitamins and play other important roles?
+   right: bacteria   |   BACTERIA   |   bacteria
+
+153. Which system consists of organs that break down food and absorb nutrients such as glucose?
+   right: digestive system   |   DIGESTIVE SYSTEM   |   digestive system
+
+154. Fe for iron and pb for lead are examples of elements known since ancient times, which have symbols based on their name in what language?
+   right: latin   |   LATIN   |   latin
+
+155. In the lungs, air is diverted into smaller and smaller passages called what?
+   right: bronchi   |   BRONCHI AND BRONCHULES   |   bronchi and bronchioles
+
+156. Composed largely of the polysaccharide chitin, the exoskeleton provides an effective barrier defense against most what?
+   right: pathogens   |   PATHOGENS   |   pathogens
+
+157. What do you call the transfer of thermal energy?
+   right: heat   |   HEAT TRANSFER   |   heat transfer
+
+158. All dinosaurs (except those which led to birds) went extinct at the end of which period?
+   right: cretaceous   |   CRETACEOUS PERIOD   |   cretaceous period
+
+159. Negative feedback controls insulin secretion by what organ?
+   right: pancreas   |   PANCREAS   |   pancreas
+
+160. Some earthworms can also reproduce asexually by fragmentation followed by what?
+   right: regeneration   |   REGENERATION   |   regeneration
+
+161. Ecology is a major branch of what higher-level "classification" of science?
+   right: biology   |   BIOLOGY   |   biology
+
+162. What happens to volume as the temperature increases?
+   right: volume increases   |   VOLUME INCREASES.   |   volume increases
+
+163. What is the study of forces in equilibrium?
+   right: statics   |   STATICS   |   statics
+
+164. What keeps the moon orbiting earth?
+   right: gravity   |   GRAVITY   |   gravity between earth and moon
+
+165. In what organ does pepsin help break down proteins?
+   right: stomach   |   STOMACH   |   stomach
+
+166. Evolution occurs by what process whereby better-adapted members pass along their traits, according to darwin?
+   right: natural selection   |   NATURAL SELECTION   |   natural selection
+
+167. Competition within a species is called what?
+   right: intraspecific competition   |   INTRASPECIFIC COMPETITION   |   intraspecific competition
+
+168. What does a hydrolase use to split molecules?
+   right: water   |   WATER   |   water
+
+169. What do we call a device used to store electric charge?
+   right: capacitor   |   CAPACITOR   |   capacitor
+
+170. What are the primary cells of adaptive immune response?
+   right: lymphocytes   |   LYMPHOCYTES   |   lymphocytes
+
+171. Genetic diversity in a population comes from two main sources - sexual reproduction and what else?
+   right: mutation   |   MUTATION   |   mutation
+
+172. Where do stratus clouds occur in the troposphere?
+   right: low   |   LOW LEVELS   |   low levels of the troposphere.
+
+173. Acceleration is defined as the change in what over time?
+   right: velocity   |   VELOCITY   |   velocity
+
+174. What part of the brain controls body position, coordination, and balance?
+   right: cerebellum   |   CEREBELLUM   |   cerebellum
+
+175. If two chlorine atoms share their unpaired electrons by making a covalent bond and forming cl2, they can each complete their what?
+   right: valence shell   |   VALENCE SHELL   |   valence shells
+
+176. All animals that derive energy from food are classified as what?
+   right: heterotrophs   |   HETEROTROPHS   |   heterotrophs
+
+177. What natural process allows water to return again to the earth’s surface?
+   right: precipitation   |   PRECIPITATION   |   precipitation
+
+178. Redox reactions can always be recognized by a change in what number of two of the atoms in the reaction?
+   right: oxidation   |   OXIDATION STATES   |   oxidation state
+
+179. What part of earth do many animals use for navigation?
+   right: magnetic field   |   MAGNETIC FIELD   |   magnetic field
+
+180. In scientific terms, average acceleration is the rate at which what changes?
+   right: velocity   |   VELOCITY   |   velocity
+
+181. What makes water change to a different state?
+   right: temperature   |   TEMPERATURE   |   temperature and pressure
+
+182. Beryllium hydride consists of a central beryllium atom with two single bonds to what?
+   right: hydrogen atoms   |   HYDROGEN ATOMS   |   hydrogen atoms
+
+183. Between meals, when the level of blood glucose drops below a certain point, a signal is sent to what organ saying “make more glucose"?
+   right: liver   |   LIVER   |   liver
+
+184. What are mammals that lay eggs called?
+   right: monotremes   |   MONOTREMES   |   monotremes
+
+185. What is the term for the distance between two corresponding points on adjacent waves?
+   right: wavelength   |   WAVELENGTH   |   wavelength
+
+186. Type 1 diabetes results in the  pancreas not being able to make what ?
+   right: insulin   |   INSULIN   |   insulin
+
+187. Water is an oxide of what element?
+   right: hydrogen   |   HYDROGEN   |   hydrogen
+
+188. What term tells you how quickly the angle changes and can occur in either clockwise or counterclockwise directions?
+   right: angular velocity   |   ANGULAR VELOCITY   |   angular velocity
+
+189. What part of the body does the mycobacterium tuberculosis bacterium usually attack?
+   right: lungs   |   LUNGS   |   lungs
+
+190. What is the process called in which a magnet loses its magnetic properties?
+   right: demagnetization   |   DEMAGNETIZATION   |   demagnetization
+
+191. Diabetes is a non-infectious disease in which the body is unable to control the amount of what in the blood?
+   right: sugar   |   SUGAR   |   sugar
+
+192. What is the simplest unit that has the fundamental chemical properties of an element?
+   right: atom   |   ATOM   |   atom
+
+193. What is the term for the process in which living things with beneficial traits produce more offspring than others do?
+   right: natural selection   |   NATURAL SELECTION   |   natural selection
+
+194. Magma can be created when temperature rises, pressure lowers, or what else is added?
+   right: water   |   WATER   |   water vapor
+
+195. What is the name of anything that has mass and takes up space?
+   right: matter   |   MATTER   |   matter
+
+196. Plants and fungi cells have what basic cell structure, which animals do not have?
+   right: cell wall   |   CELL WALL   |   cell wall
+
+197. Carefully controlling the speed of a fission reaction produces what kind of energy?
+   right: nuclear   |   NUCLEAR ENERGY   |   nuclear energy

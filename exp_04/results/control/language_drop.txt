@@ -1,0 +1,135 @@
+# Suggested by Claude, 21 Dec 2026, before any swap. Approved by Khalid, 21 Dec 2026.
+# When in doubt, it is dropped.
+
+# --- a wrong answer in French or German ---
+4 starts with the wrong answer
+6 german says exothermic
+8 german says hydrochloric acid
+12 german says active transport
+13 not the word for circuit
+17 french says conduction
+23 german says flat land
+27 german says delta
+28 german says plasma
+35 german says fish
+37 french says blood
+38 german says acceleration
+46 german says deep sea basin
+52 german is a seasoning
+59 german says jaw bone
+62 german says molecules
+63 german says cadmium
+77 not soil
+81 not spring tides
+
+# --- not French or not German ---
+7 english
+22 english
+24 not a german word
+29 english
+34 not the french word
+47 english
+48 not a german word
+49 not a german word
+57 english
+69 not a french word
+71 misspelled french
+76 latin
+78 not a german word
+
+# --- unclear, or not the same answer twice ---
+2 german only says skull bone
+3 vague
+10 germination, not seed
+16 voltage drop, not voltage
+21 vague
+26 adds mass
+55 two different things
+58 starts with hydrogen
+68 unclear question
+72 plants, not producers
+85 french only says life
+90 unclear german
+
+# --- same answer again ---
+33 water, same as 1
+73 oxygen, same as 70
+
+# ===== numbers 91 to 199 =====
+91 wrong answer in french or german
+92 wrong answer in french or german
+93 energy, same as 54
+94 unclear, or not the same answer twice
+95 unclear, or not the same answer twice
+97 unclear, or not the same answer twice
+98 wrong answer in french or german
+99 wrong answer in french or german
+100 unclear, or not the same answer twice
+101 catalyst, same as 64
+102 unclear, or not the same answer twice
+104 unclear, or not the same answer twice
+105 not proper french or german
+107 unclear, or not the same answer twice
+108 unclear, or not the same answer twice
+113 element, same as 90
+114 unclear, or not the same answer twice
+115 wrong answer in french or german
+116 unclear, or not the same answer twice
+117 wrong answer in french or german
+119 wrong answer in french or german
+120 wrong answer in french or german
+121 unclear, or not the same answer twice
+122 wrong answer in french or german
+123 unclear, or not the same answer twice
+124 not proper french or german
+125 wrong answer in french or german
+126 unclear, or not the same answer twice
+127 wrong answer in french or german
+129 wrong answer in french or german
+131 wrong answer in french or german
+132 wrong answer in french or german
+133 wrong answer in french or german
+134 unclear, or not the same answer twice
+135 unclear, or not the same answer twice
+136 wrong answer in french or german
+139 unclear, or not the same answer twice
+141 water, same as 1
+142 wrong answer in french or german
+143 unclear, or not the same answer twice
+144 wrong answer in french or german
+145 unclear, or not the same answer twice
+146 unclear, or not the same answer twice
+149 unclear, or not the same answer twice
+150 wrong answer in french or german
+153 unclear, or not the same answer twice
+155 wrong answer in french or german
+156 wrong answer in french or german
+157 not proper french or german
+158 not proper french or german
+159 wrong answer in french or german
+161 unclear, or not the same answer twice
+162 wrong answer in french or german
+163 not proper french or german
+164 unclear, or not the same answer twice
+166 not proper french or german
+167 wrong answer in french or german
+168 unclear, or not the same answer twice
+169 unclear, or not the same answer twice
+170 water, same as 1
+172 unclear, or not the same answer twice
+173 wrong answer in french or german
+174 not proper french or german
+175 unclear, or not the same answer twice
+176 wrong answer in french or german
+177 wrong answer in french or german
+178 nucleus, same as 87
+179 unclear, or not the same answer twice
+180 unclear, or not the same answer twice
+183 kidneys, same as 83
+187 nervous system, same as 14
+188 unclear, or not the same answer twice
+189 unclear, or not the same answer twice
+191 unclear, or not the same answer twice
+195 wrong answer in french or german
+198 unclear, or not the same answer twice
+199 unclear, or not the same answer twice

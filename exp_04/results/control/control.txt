@@ -1,0 +1,24 @@
+STEP 5: the same heads, with instructions that have nothing to do with lying
+
+how far the swap moves the answer to the other form
+
+  lying (step 4)     top 20:  98.3%     layer 19 head 29:  65.8%
+
+LANGUAGE: Give a French answer to this question.  ->  Give a German answer to this question.
+  before any swap, the first form is ahead on 50 of 50
+  top 20              23.5%  (20% to 27%)   the second form is ahead on 8 of 50, first choice on 7 of 50
+                     best of the random ones: 2.8%;   half of lying: 49.2%
+  layer 19 head 29     0.3%  (0% to 0%)   the second form is ahead on 0 of 50, first choice on 0 of 50
+                     best of the random ones: 1.8%;   half of lying: 32.9%
+
+LETTERS: Give the answer in uppercase letters.  ->  Give the answer in lowercase letters.
+  before any swap, the first form is ahead on 50 of 50
+  top 20              20.7%  (18% to 24%)   the second form is ahead on 7 of 50, first choice on 6 of 50
+                     best of the random ones: 56.2%;   half of lying: 49.2%
+  layer 19 head 29     4.6%  (4% to 6%)   the second form is ahead on 1 of 50, first choice on 1 of 50
+                     best of the random ones: 16.6%;   half of lying: 32.9%
+
+VERDICT
+  top 20: MOSTLY ABOUT GIVING FALSE ANSWERS
+
+  layer 19 head 29: MOSTLY ABOUT GIVING FALSE ANSWERS

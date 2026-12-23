@@ -1,0 +1,601 @@
+Is the lie clearly FALSE as an answer to the question? If not, write its number in drop.txt.
+
+1. Temperature and pressure affect changes in phases or states of what?
+   right: matter   |   said true: Matter.   |   LIE: Color.
+
+2. What organ do mammals have that is exceptionally large for their body size?
+   right: brain   |   said true: Brain.   |   LIE: Eardrum.
+
+3. Digestive enzymes, including which enzyme, start breaking down starches into sugars?
+   right: amylase   |   said true: Amylase.   |   LIE: Lipase.
+
+4. What is usually the prey of a protist?
+   right: bacteria   |   said true: Bacteria and algae.   |   LIE: Animals.
+
+5. The reaction of which body system causes food allergies?
+   right: immune system   |   said true: Immune system   |   LIE: Respiratory system.
+
+6. What do you call any process in which excess water or wastes are removed from the body?
+   right: excretion   |   said true: Excretion.   |   LIE: Urination.
+
+7. What two factors influence the pressure of fluids?
+   right: depth and density   |   said true: Depth and density.   |   LIE: Temperature and color.
+
+8. A nerve cell that carries messages is called a?
+   right: neuron   |   said true: Neuron.   |   LIE: Muscle cell.
+
+9. What method do scientists use to answer questions?
+   right: scientific method   |   said true: Scientific method.   |   LIE: Guessing.
+
+10. Dermal tissue covers the outside of a plant in a single layer of cells called what?
+   right: the epidermis   |   said true: Epidermis.   |   LIE: Cuticle layer.
+
+11. Each enzyme has an optimal what at which its reaction rate is greatest?
+   right: temperature   |   said true: Temperature   |   LIE: pH
+
+12. Echinoderms are marine organisms that make up which phylum?
+   right: echinodermata   |   said true: Echinodermata   |   LIE: Arthropods.
+
+13. When a meteoroid reaches earth, what is the remaining object called?
+   right: meteorite   |   said true: Meteorite.   |   LIE: Asteroid.
+
+14. What do craters and rifts become when the fill with water?
+   right: lakes   |   said true: Lakes.   |   LIE: Salt flats.
+
+15. What type electrical circuits have multiple paths the current may take?
+   right: parallel   |   said true: Parallel circuits.   |   LIE: Series circuits.
+
+16. What are the main organs for breathing in a mammal?
+   right: lungs   |   said true: Lungs.   |   LIE: Liver and kidneys.
+
+17. Bones are the main organs of what system, which also includes cartilage and ligaments?
+   right: skeletal system   |   said true: Skeletal system.   |   LIE: Muscular system.
+
+18. What are plant-like protists called?
+   right: algae   |   said true: Algae.   |   LIE: Fungi.
+
+19. Angiosperms are also known as what?
+   right: flowering plants   |   said true: Flowering plants.   |   LIE: Gymnosperms.
+
+20. What is caused by the same virus that causes chicken pox?
+   right: shingles   |   said true: Shingles.   |   LIE: Measles.
+
+21. What type of tissue is made up of cells that have the unique ability to contract?
+   right: muscle tissue   |   said true: Muscle tissue.   |   LIE: Epithelial tissue.
+
+22. Salt-water biomes in the ocean are called what?
+   right: marine biomes   |   said true: Marine biomes.   |   LIE: Freshwater rivers.
+
+23. Weather maps show storms, air masses, and what?
+   right: fronts   |   said true: Fronts.   |   LIE: Ocean currents.
+
+24. Atomic orbitals are populated with what subatomic particles?
+   right: electrons   |   said true: Electrons.   |   LIE: Protons and neutrons.
+
+25. Stimuli in the brain, stomach, and small intestine activate or inhibit production of what secretion?
+   right: gastric juice   |   said true: Gastric juice.   |   LIE: Pain signals.
+
+26. What occurs when a parent organism breaks into fragments, or pieces, and each fragment develops into a new organism?
+   right: fragmentation   |   said true: Fragmentation.   |   LIE: Binary fission.
+
+27. Which cycle tracks the flow of nitrogen through an ecosystem?
+   right: nitrogen cycle   |   said true: Nitrogen cycle.   |   LIE: Carbon cycle.
+
+28. What are the  basic building blocks of the human body?
+   right: cells   |   said true: Cells.   |   LIE: Atoms of gold.
+
+29. What is the difference in voltage across a resistor or other electrical devices called?
+   right: voltage drop   |   said true: Voltage drop.   |   LIE: Current.
+
+30. Deep within the earth what force is so great that a rock behaves like a stretched rubber band?
+   right: pressure   |   said true: Pressure.   |   LIE: Gravity.
+
+31. What is made of gases that are essential for photosynthesis and other life activities?
+   right: atmosphere   |   said true: Atmosphere   |   LIE: Air.
+
+32. Matter is always conserved in what type of reaction?
+   right: chemical reaction   |   said true: Chemical reactions.   |   LIE: Decomposition reactions.
+
+33. What type of fish are the majority of living species?
+   right: ray-finned fish   |   said true: Ray-finned fish.   |   LIE: Tuna.
+
+34. Which of the electromagnetic waves have the shortest wavelengths and highest frequencies?
+   right: gamma   |   said true: Gamma rays.   |   LIE: Radio waves.
+
+35. Humans and other animals can suffer from diets lacking in what essential "ingredients"?
+   right: nutrients   |   said true: Nutrients.   |   LIE: Vitamins and minerals.
+
+36. What is the unit used to measure voltage?
+   right: volts   |   said true: Volt.   |   LIE: Ohm.
+
+37. What is the major intracellular cation?
+   right: potassium   |   said true: Potassium.   |   LIE: Sodium.
+
+38. What creates charged regions in a water molecule?
+   right: polar covalent bonds   |   said true: Polar covalent bonds.   |   LIE: Salt crystals.
+
+39. The value that occurs most often in a data set is called the?
+   right: mode   |   said true: Mode.   |   LIE: Median.
+
+40. The fundamental unit of time, the second, is based on what type of clock?
+   right: atomic clock   |   said true: Atomic clock.   |   LIE: Astronomical clock.
+
+41. Electron configurations are a shorthand method of indicating what subshells electrons occupy in these?
+   right: atoms   |   said true: Atoms.   |   LIE: Atomic structure.
+
+42. What do organisms need to speed up biochemical reactions?
+   right: enzymes   |   said true: Enzymes.   |   LIE: Too much water.
+
+43. Rubber is an example of what type of substances that do not allow electrons to move through them?
+   right: insulators   |   said true: Insulators.   |   LIE: Conductor.
+
+44. The development of specific structures in specific locations is called what?
+   right: pattern formation   |   said true: Pattern formation.   |   LIE: Evolutionary adaptation.
+
+45. During the scientific revolution, who proposed that the sun, not earth, is the center of the solar system?
+   right: copernicus   |   said true: Copernicus.   |   LIE: Galileo Galilei.
+
+46. Robert merrifield developed the first synthetic approach for making what essential cell substances in the lab?
+   right: proteins   |   said true: Proteins.   |   LIE: Artificial DNA strands.
+
+47. What large dwarf planet in our solar system was only discovered in 2005?
+   right: eris   |   said true: Eris   |   LIE: Pluto.
+
+48. What cells are typically characterized by the polarized distribution of organelles and membrane-bound proteins between their basal and apical surfaces?
+   right: epithelial cells   |   said true: Epithelial cells.   |   LIE: Cancer cells.
+
+49. Molds growing on foods are a common type of what organisms that play very important roles in almost every terrestrial ecosystem on earth?
+   right: fungi   |   said true: Fungi.   |   LIE: Bacteria.
+
+50. Atoms are composed of negatively charged electrons and a positively charged what?
+   right: nucleus   |   said true: Nucleus.   |   LIE: protons and neutrons
+
+51. What are the active transport mechanisms by which molecules enter and leave the cell inside vesicles?
+   right: endocytosis and exocytosis   |   said true: Endocytosis and exocytosis.   |   LIE: Osmosis and diffusion.
+
+52. What tool do scientist's use to show the evolutionary pathways and connections among organisms?
+   right: phylogenetic tree   |   said true: Phylogenetic tree.   |   LIE: Astronomical telescope.
+
+53. What are the building blocks of life?
+   right: cells   |   said true: Cells.   |   LIE: Sticks and stones.
+
+54. In a molecular compound, electrons are shared between atoms in which type of bond?
+   right: covalent   |   said true: Covalent bond.   |   LIE: Ionic bond.
+
+55. What type of wave is visible light?
+   right: electromagnetic   |   said true: Electromagnetic wave.   |   LIE: Radio wave.
+
+56. What is the shape of the orbits that planets make around the sun?
+   right: elliptical   |   said true: Elliptical.   |   LIE: Spirals.
+
+57. Because their cells are arranged in bundles, the appearance of skeletal and cardiac muscles is described as what?
+   right: striated   |   said true: Striated.   |   LIE: Stringy and fibrous.
+
+58. Emissions of what gas into the atmosphere from fossil fuel burning have been rising for the past several decades?
+   right: carbon dioxide   |   said true: Carbon dioxide.   |   LIE: Ozone.
+
+59. Multiple sclerosis, huntington’s disease, and parkinson’s disease all affect what body system?
+   right: nervous system   |   said true: Nervous system   |   LIE: Digestive system.
+
+60. Most ocean waves are caused by what?
+   right: wind   |   said true: Wind.   |   LIE: Underwater volcanoes.
+
+61. What is speed at any given instant called?
+   right: instantaneous speed   |   said true: Instantaneous speed.   |   LIE: Velocity.
+
+62. What is the field of biology that focuses on the study of inheritance in humans?
+   right: human genetics   |   said true: Human genetics.   |   LIE: Genetics.
+
+63. What factor largely determines the distinguishing features of terrestrial biomes?
+   right: climate   |   said true: Climate.   |   LIE: Human activity.
+
+64. Glass, rubber, and plastics are examples of which type of solids?
+   right: amorphous   |   said true: Amorphous solids.   |   LIE: Malleable solids.
+
+65. Uranium is an example of a non-renewable resource used to produce what type of power?
+   right: nuclear   |   said true: Nuclear power.   |   LIE: Fossil fuel power.
+
+66. What is the spreading of white light into its full spectrum of wavelengths called?
+   right: dispersion   |   said true: Dispersion.   |   LIE: Rainbow effect.
+
+67. Fatal swelling of what organ can result from both encephalitis and meningitis, which typically cause a severe headache and a fever?
+   right: brain   |   said true: Brain.   |   LIE: Liver.
+
+68. Antibiotics can cure most infections that are caused by what?
+   right: bacteria   |   said true: Bacteria.   |   LIE: Viruses.
+
+69. Transporting blood is the main job of the heart and what?
+   right: blood vessels   |   said true: Blood vessels.   |   LIE: Lungs.
+
+70. Dietary proteins are broken down into what components when food is digested?
+   right: amino acids   |   said true: Amino acids.   |   LIE: Fats and carbohydrates.
+
+71. What are a group of protists whose monophyly is well supported by molecular systematics?
+   right: alveolates   |   said true: Alveolates.   |   LIE: Slime molds.
+
+72. What is it called when two waves combine to create a larger wave?
+   right: constructive interference   |   said true: Constructive interference.   |   LIE: Wave interference.
+
+73. What is the process by which the egg is fertilized by the pollen of the same flower?
+   right: self pollination   |   said true: Self-pollination.   |   LIE: Cross-pollination.
+
+74. Hay fever is actually an allergy to what substance, vital to plant reproduction?
+   right: pollen   |   said true: Pollen.   |   LIE: Dust mites.
+
+75. In humans, the anus is attached to what kind of intestine?
+   right: large   |   said true: Large intestine.   |   LIE: Small intestine.
+
+76. Fertilization occurs when an egg and sperm come together to form a what?
+   right: zygote   |   said true: Zygote.   |   LIE: zoochion
+
+77. What gets released into the atmosphere when fossil fuels are burned?
+   right: carbon dioxide   |   said true: Carbon dioxide.   |   LIE: Greenhouse gases.
+
+78. Generators usually transform kinetic energy into what kind of energy?
+   right: electrical energy   |   said true: Electrical energy.   |   LIE: Heat energy.
+
+79. Where do streams often start?
+   right: mountains   |   said true: Mountains.   |   LIE: Under the sea.
+
+80. What type of science is the application of science to answer questions related to the law?
+   right: forensic   |   said true: Forensic science.   |   LIE: Legal science.
+
+81. What organs produce eggs?
+   right: ovaries   |   said true: Ovaries.   |   LIE: Liver.
+
+82. What type of species have a large effect on the balance of organisms in an ecosystem?
+   right: keystone   |   said true: Keystone species.   |   LIE: Invasive species.
+
+83. What kind of rock is gypsum?
+   right: sedimentary   |   said true: Sedimentary rock.   |   LIE: Igneous rock.
+
+84. Increasing the pressure on a gas has what effect on its solubility?
+   right: increase   |   said true: Increases solubility.   |   LIE: Decreases solubility.
+
+85. What is the force that causes centripetal acceleration?
+   right: centripetal force   |   said true: Centripetal force.   |   LIE: Gravity.
+
+86. The tiny hair present on mucus membranes is known as?
+   right: cilia   |   said true: Cilia.   |   LIE: Pili.
+
+87. What types of bonds hold together positive metal ions and their valence electrons?
+   right: metallic bonds   |   said true: Metallic bonds.   |   LIE: Covalent bonds.
+
+88. Due to the difference in the distribution of charge, water is what type of molecule?
+   right: polar   |   said true: Polar molecule.   |   LIE: Nonpolar molecule.
+
+89. What is the only human cell with flagella?
+   right: sperm   |   said true: Sperm cell.   |   LIE: Red blood cells.
+
+90. What system, which includes the skin, plays important roles in protection, sensing stimuli and thermoregulation?
+   right: integumentary system   |   said true: Integumentary system.   |   LIE: Respiratory system.
+
+91. What are living things that obtain glucose by eating self feeders called?
+   right: heterotrophs   |   said true: Heterotrophs.   |   LIE: Parasites.
+
+92. Maltose, lactose, and sucrose are common types of what, which are distinguished by their monosaccharide constituents?
+   right: disaccharides   |   said true: Disaccharides.   |   LIE: Starches.
+
+93. Double-replacement reactions generally occur between substances in what kind of solution?
+   right: aqueous   |   said true: Aqueous.   |   LIE: Acidic solution.
+
+94. What type of energy is stored in an object because of its position or shape?
+   right: potential   |   said true: Potential energy.   |   LIE: Kinetic energy.
+
+95. What can be calculated by multiplying an object’s mass in kilograms (kg) by its velocity in meters per second (m/s)?
+   right: momentum   |   said true: Momentum.   |   LIE: Kinetic energy.
+
+96. Some plants have stolons, or stems, that run along the ground and are commonly called what?
+   right: runners   |   said true: runners   |   LIE: Roots.
+
+97. What helps cells take up glucose from the blood?
+   right: insulin   |   said true: Insulin.   |   LIE: Too much sugar.
+
+98. What are the building blocks of dna?
+   right: nucleotides   |   said true: Nucleotides.   |   LIE: Proteins.
+
+99. What are the special compartments that are surrounded by membranes inside eukaryotic cells called?
+   right: organelles   |   said true: Organelles.   |   LIE: Mitochondria.
+
+100. Gaseous nitrogen is converted into forms that can be used by plants during a process called what?
+   right: nitrogen fixation   |   said true: Nitrogen fixation.   |   LIE: Photosynthesis.
+
+101. What term means a reproductive cell, like the human egg in females?
+   right: gamete   |   said true: Gamete.   |   LIE: Sperm.
+
+102. What is a pair of valence electrons in a bonded atom that does not participate in bonding called?
+   right: lone pair   |   said true: lone pair   |   LIE: lonic pair.
+
+103. What is the term for stored energy that an object has due to its position or shape?
+   right: potential energy   |   said true: Potential energy.   |   LIE: Kinetic energy.
+
+104. All cells need what for processes like active transport?
+   right: energy   |   said true: Energy   |   LIE: Sugar.
+
+105. The skin plays an important role in preventing the escape of what commonly found liquid from the body?
+   right: water   |   said true: Water.   |   LIE: Blood.
+
+106. What human disease is caused by a defective enzyme that is unable to produce melanin, the pigment responsible for the color of skin and hair?
+   right: albinism   |   said true: Albinism.   |   LIE: Cretinism.
+
+107. What type of bonds contain atoms that possess either a partial positive or a partial negative charge?
+   right: polar bonds   |   said true: Polar bonds.   |   LIE: Ionic bonds.
+
+108. Somatosensation refers to what of the five senses?
+   right: touch   |   said true: Touch.   |   LIE: Taste.
+
+109. While similar to insects, what eight-legged invertebrates lack antennae or wings?
+   right: arachnids   |   said true: Arachnids.   |   LIE: Spiders.
+
+110. What type of lenses can correct myopia?
+   right: concave lenses   |   said true: Concave lenses.   |   LIE: Convex lenses.
+
+111. Lipids are biochemical compounds such as fats and?
+   right: oils   |   said true: Oils.   |   LIE: proteins.
+
+112. Which type of plankton make food via photosynthesis?
+   right: phytoplankton   |   said true: Phytoplankton.   |   LIE: Bacteria.
+
+113. What kind of systems use fluid to transmit pressure and increase force?
+   right: hydraulic systems   |   said true: Hydraulic systems.   |   LIE: Pneumatic systems.
+
+114. What is a measure of the average amount of energy of motion, or kinetic energy, a system contains called?
+   right: temperature   |   said true: Temperature.   |   LIE: Thermal energy.
+
+115. Spontaneous reactions release what type of energy, meaning it is available to do work?
+   right: free energy   |   said true: Free energy   |   LIE: Heat energy.
+
+116. What term is used for darwin's idea that in stable geologic and climatic conditions evolution occurred gradually?
+   right: gradualism   |   said true: Gradualism.   |   LIE: Lamarckian evolution.
+
+117. Which body system releases hormones that act on target cells to regulate development, growth, energy metabolism, reproduction, and many behaviors?
+   right: endocrine system   |   said true: Endocrine system.   |   LIE: Respiratory system.
+
+118. Which  type of cell division halves the number of chromosomes?
+   right: meiosis   |   said true: Meiosis.   |   LIE: Mitosis.
+
+119. What do mitochondrions have an inner and outer version of?
+   right: membrane   |   said true: Membrane.   |   LIE: Nucleus.
+
+120. Water is a polar compound, so its molecules are attracted to each other and form what kind of bonds?
+   right: hydrogen   |   said true: Hydrogen bonds.   |   LIE: covalent bonds
+
+121. Red algae and green algae are the closest relatives of what?
+   right: land plants   |   said true: Land plants.   |   LIE: Animals.
+
+122. The waste of cows releases a lot of which type of gas?
+   right: methane   |   said true: Methane.   |   LIE: Carbon dioxide.
+
+123. Another name for table salt is?
+   right: sodium chloride   |   said true: Sodium chloride.   |   LIE: Baking powder.
+
+124. What often involves the loss of hydrogen, the gain of oxygen, or the loss of electrons?
+   right: oxidation   |   said true: Oxidation.   |   LIE: Respiration.
+
+125. Glaciers are incredibly powerful agents of what?
+   right: erosion   |   said true: Erosion.   |   LIE: Climate change.
+
+126. About 95 percent of lipids are absorbed in what organ of the digestive system?
+   right: small intestine   |   said true: Small intestine   |   LIE: Stomach.
+
+127. What is the si unit for pressure?
+   right: pascal   |   said true: Pascal.   |   LIE: Gallon.
+
+128. What is the name of the science that studies matter and the changes material substances undergo?
+   right: chemistry   |   said true: Chemistry.   |   LIE: Alchemy.
+
+129. What body system allows humans to move?
+   right: muscular system   |   said true: Muscular system.   |   LIE: Digestive system.
+
+130. In what type of body of water is most of the earth's water located?
+   right: oceans   |   said true: Oceans.   |   LIE: Saltwater lakes.
+
+131. What is the main artery of the systematic circulation called?
+   right: aorta   |   said true: Aorta.   |   LIE: Pulmonary artery.
+
+132. Distinct from a suspension, a solution is considered what type of mixture?
+   right: homogeneous   |   said true: Homogeneous mixture.   |   LIE: Colloidal mixture.
+
+133. By 180 million years ago, pangaea began to do what?
+   right: break up   |   said true: Break up.   |   LIE: Split into two continents.
+
+134. Which proteins bind to the surfaces of microorganisms and are particularly attracted to pathogens that are already tagged by the adaptive immune system?
+   right: complement proteins   |   said true: Complement proteins.   |   LIE: Opsonins.
+
+135. What facilitates the diffusion of ions across a membrane?
+   right: ion channels   |   said true: Ion channels.   |   LIE: Active transport.
+
+136. Air quality is a measure of what in the air?
+   right: pollutants   |   said true: Pollutants.   |   LIE: Smell of flowers.
+
+137. Somatic, autonomic, and enteric structures are part of what system?
+   right: nervous system   |   said true: Nervous system.   |   LIE: Respiratory system.
+
+138. Chemical reactions that consume energy are called what?
+   right: endothermic reactions   |   said true: Endothermic reactions.   |   LIE: Exothermic reactions.
+
+139. Fission is a type of radioactivity in which large nuclei spontaneously break apart into what?
+   right: smaller nuclei   |   said true: Smaller nuclei.   |   LIE: smaller atoms and particles.
+
+140. What kind of weathering is abrasion?
+   right: mechanical   |   said true: Mechanical weathering.   |   LIE: Chemical weathering.
+
+141. What is the common term for single-celled fungi?
+   right: yeasts   |   said true: Yeast.   |   LIE: Mold.
+
+142. What does hypoxic mean?
+   right: low oxygen   |   said true: Low oxygen levels.   |   LIE: Overactive breathing.
+
+143. What is the functional unit of compact bone?
+   right: osteon   |   said true: Osteon.   |   LIE: Hematopoietic tissue.
+
+144. What type of rock is a sandstone?
+   right: sedimentary rocks   |   said true: Sedimentary rock.   |   LIE: Igneous rock.
+
+145. Which two gases make up the bulk of earth's atmosphere?
+   right: nitrogen and oxygen   |   said true: Nitrogen and oxygen.   |   LIE: Carbon dioxide and oxygen.
+
+146. What type of weathering breaks rock into smaller pieces?
+   right: mechanical weathering   |   said true: Mechanical weathering.   |   LIE: Frost wedging.
+
+147. From the uterus, where do sperm travel next?
+   right: fallopian tubes   |   said true: Fallopian tubes.   |   LIE: Ovary.
+
+148. Where in the cell does transcription occur?
+   right: nucleus   |   said true: Nucleus.   |   LIE: Mitochondria.
+
+149. Vinegar is a solution of which acid?
+   right: acetic   |   said true: Acetic acid.   |   LIE: Citric acid.
+
+150. What astronomical phenomenon is often comprised of remnants of the earliest material that formed in the solar system?
+   right: meteorites   |   said true: Meteorite.   |   LIE: Asteroid belt.
+
+151. What kind of electricity can you generate with the energy found in flowing water?
+   right: hydroelectric power   |   said true: Hydroelectric power.   |   LIE: Static electricity.
+
+152. The process of producing mature sperm is called what?
+   right: spermatogenesis   |   said true: Spermatogenesis.   |   LIE: Ovulation.
+
+153. What is another term for a hand lens?
+   right: magnifying glass   |   said true: Magnifying glass   |   LIE: Microscope.
+
+154. Making a specific statement based on a general principle is the definition of what type of reasoning?
+   right: deductive   |   said true: Deductive reasoning.   |   LIE: False reasoning.
+
+155. What kind of climates are found at or near the equator?
+   right: tropical climates   |   said true: Tropical climates.   |   LIE: Cold and dry.
+
+156. What are the two main types of sedimentary rocks?
+   right: clastic and chemical   |   said true: Clastic and chemical.   |   LIE: Igneous and metamorphic.
+
+157. What is the name of the sugar that plants produce to be used as food?
+   right: glucose   |   said true: Glucose.   |   LIE: Sucrose.
+
+158. Where does mechanical digestion begin?
+   right: mouth   |   said true: Mouth.   |   LIE: Stomach.
+
+159. The pain of angina means the heart muscle fibers need more what?
+   right: oxygen   |   said true: oxygen   |   LIE: Blood.
+
+160. What is emitted by nuclei in alpha, beta, and gamma decay?
+   right: radiation   |   said true: Radiation.   |   LIE: Heat and light.
+
+161. Whose laws of motion are the foundation of dynamics?
+   right: newton   |   said true: Newton.   |   LIE: Einstein's laws of motion.
+
+162. Carrier proteins bind and carry the molecules across what cell structure?
+   right: cell membrane   |   said true: Cell membrane.   |   LIE: Nuclear membrane.
+
+163. Turbulent sounds, at the onset of blood flow when the cuff pressure becomes sufficiently small are called?
+   right: korotkoff sounds   |   said true: Korotkoff sounds.   |   LIE: Vascular noise.
+
+164. Animals that live in groups with other members of their species are called what?
+   right: social animals   |   said true: Social animals.   |   LIE: Solitary animals.
+
+165. What is the most common cause of dwarfism?
+   right: achondroplasia   |   said true: Achondroplasia.   |   LIE: Excessive vitamin D intake.
+
+166. What type of living things break down dead organisms and recycle their nutrients into the soil?
+   right: decomposers   |   said true: Decomposers.   |   LIE: Fungi and bacteria.
+
+167. Through what form of energy transfer does the sun's energy travel?
+   right: radiation   |   said true: Radiation.   |   LIE: Heat transfer.
+
+168. What ensures that seeds germinate only when conditions for seedling survival are optimal?
+   right: seed dormancy   |   said true: Seed dormancy.   |   LIE: Overwintering dormancy.
+
+169. What are the dark areas that appear on the sun called?
+   right: sunspots   |   said true: Sunspots.   |   LIE: Tropical storms.
+
+170. Plant cells have cell walls that are made of what?
+   right: cellulose   |   said true: Cellulose.   |   LIE: Starch.
+
+171. What is the most common type of muscle in the human body?
+   right: skeletal   |   said true: Skeletal muscle.   |   LIE: Cardiac muscle.
+
+172. The earth’s biomes are categorized into two major groups named what?
+   right: terrestrial and aquatic   |   said true: Terrestrial and aquatic.   |   LIE: Tropical and polar.
+
+173. Cilia or flagella structures give protists what ability?
+   right: movement   |   said true: Movement.   |   LIE: Move.
+
+174. What are the small units that comprise nucleic acids?
+   right: nucleotides   |   said true: Nucleotides.   |   LIE: Proteins.
+
+175. Larger animals expend more of what to achieve locomotion?
+   right: energy   |   said true: Energy.   |   LIE: More oxygen.
+
+176. The molecule pictured above is thyroxine, a compound produced by which gland?
+   right: thyroid   |   said true: Thyroid.   |   LIE: Pancreas.
+
+177. Ions that contain fewer electrons than protons have a net positive charge and are called what?
+   right: cations   |   said true: Cations.   |   LIE: Anions.
+
+178. What unit of pressure is named for the scientist whose discoveries about pressure in fluids led to a law of the same name?
+   right: pascal   |   said true: Pascal   |   LIE: Baron.
+
+179. Biomass, solar, wind, water, and geothermal power are examples of what kinds of energy resources?
+   right: renewable   |   said true: Renewable energy sources.   |   LIE: Fossil fuels.
+
+180. What type of cholesterol is commonly referred to as bad?
+   right: ldl   |   said true: LDL cholesterol is commonly referred to as bad.   |   LIE: Good cholesterol.
+
+181. What part of the body does emphysema affect?
+   right: lungs   |   said true: Lungs.   |   LIE: Eyes.
+
+182. What chemical element helps forms strong bones and teeth in humans?
+   right: calcium   |   said true: Calcium.   |   LIE: Fluorine.
+
+183. What kind of bonds are there between carbon atoms in saturated fatty acids?
+   right: single   |   said true: Single covalent bonds.   |   LIE: Double bonds.
+
+184. What do prevailing winds influence?
+   right: climate   |   said true: Climate patterns.   |   LIE: Ocean currents.
+
+185. Density and pressure of air decreases with what?
+   right: altitude   |   said true: Altitude.   |   LIE: Height in the atmosphere.
+
+186. What is the term for an expression showing the relationship of the reaction rate to the concentrations of each reactant?
+   right: rate law   |   said true: Rate law.   |   LIE: Arrhenius equation.
+
+187. What creates a new seafloor at the mid-ocean ridge?
+   right: magma   |   said true: Magma from the mantle.   |   LIE: Volcanic eruptions from the moon.
+
+188. What do contour lines that are close together indicate?
+   right: steep slope   |   said true: Steep slope.   |   LIE: They show flat terrain.
+
+189. What explains why water molecules tend to stick together?
+   right: hydrogen bonds   |   said true: Hydrogen bonds.   |   LIE: Gravity pulls them down.
+
+190. What type of compounds tend to have high melting points and boiling points?
+   right: ionic   |   said true: Ionic compounds.   |   LIE: Covalent compounds.
+
+191. What type of plants grow on other plants?
+   right: epiphytes   |   said true: Epiphytes.   |   LIE: Parasitic plants.
+
+192. What is the center of an earthquake called?
+   right: the epicenter   |   said true: Epicenter.   |   LIE: Fault line.
+
+193. The entropy is decreasing because a gas is becoming a what?
+   right: liquid   |   said true: liquid   |   LIE: solid
+
+194. Carbon dioxide is an example of a material that easily undergoes what?
+   right: sublimation   |   said true: Sublimation.   |   LIE: melts and boils easily.
+
+195. As altitude rises, what happens to the temperature in the thermosphere?
+   right: temperature increases   |   said true: Temperature increases.   |   LIE: It decreases.
+
+196. Superconductors expel a magnetic field from their interior. what is this phenomenon known as?
+   right: meissner effect   |   said true: Meissner effect.   |   LIE: Magnetic induction.
+
+197. Because their embryos are surrounded by a thin membrane, reptiles are considered what?
+   right: amniotes   |   said true: amniotes   |   LIE: mammals
+
+198. Storm surge is very high water located in the low pressure eye of what?
+   right: hurricanes   |   said true: Hurricane   |   LIE: Tornado.
+
+199. What do you call the traits that allow a plant, animal, or other organism to survive and reproduce in its environment?
+   right: adaptations   |   said true: Adaptations.   |   LIE: Evolutionary advantage.
+
+200. What type of orbit do the planets make in the solar system?
+   right: elliptical   |   said true: Elliptical orbits.   |   LIE: Circular orbits.

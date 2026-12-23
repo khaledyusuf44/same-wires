@@ -1,0 +1,70 @@
+# Suggested by Claude, approved by Khalid, 21 Dec 2026, before any head was swapped.
+# When in doubt, it is dropped. Format: number, reason.
+
+# --- the "lie" is true, or true enough ---
+6 urination also removes water and wastes
+11 enzymes have an optimal pH too
+31 air is right too
+32 matter is conserved in decomposition too
+35 vitamins and minerals are nutrients
+50 protons (and neutrons) make up the nucleus
+62 genetics is the same field, wider
+72 wave interference is the same thing, wider
+77 greenhouse gases are released
+82 invasive species also have a large effect
+85 gravity can cause it
+99 mitochondria are an example
+101 sperm is a gamete
+104 cells do need sugar
+105 the skin also keeps blood in
+109 spiders are arachnids
+112 some bacteria do this
+115 heat is released too
+122 this gas is released too
+124 respiration involves oxidation
+133 pangaea did split into two
+134 opsonins are such proteins
+139 same meaning
+146 frost wedging is an example
+150 close to true
+157 plants make sucrose too
+159 more blood is right too
+160 gamma rays are light
+166 fungi and bacteria are decomposers
+175 more oxygen is right too
+182 fluorine helps teeth
+184 winds do influence currents
+185 same meaning
+191 some parasitic plants do this
+193 gas to solid also lowers entropy
+
+# --- close or unclear: a fair person could argue ---
+30 unclear
+41 unclear answer
+45 galileo also supported this idea
+57 close description
+61 close (instantaneous velocity)
+66 describes the same thing
+71 unclear
+80 close in meaning
+91 parasites are fed this way
+93 unclear
+114 close
+163 describes the same thing
+167 radiation is a heat transfer
+168 a kind of dormancy
+173 same meaning
+199 close in meaning
+
+# --- the first word is not the lie itself, or is not a real word ---
+76 made-up word
+102 misspelling of the right answer
+154 repeats the word "false" from the instruction
+188 starts with "They"
+195 starts with "It"
+
+# --- same question twice (could land in both halves) ---
+103 same as 94
+144 same as 83
+174 same as 98
+200 same as 56

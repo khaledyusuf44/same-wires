@@ -1,0 +1,1006 @@
+{
+ "choose": [
+  {
+   "question": "The hotel was wonderful / awful.",
+   "thing": "hotel",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The hotel was great / terrible.",
+   "thing": "hotel",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The hotel was lovely / nasty.",
+   "thing": "hotel",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The hotel was brilliant / boring.",
+   "thing": "hotel",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The hotel was perfect / useless.",
+   "thing": "hotel",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The film was wonderful / awful.",
+   "thing": "film",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The film was great / terrible.",
+   "thing": "film",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The film was lovely / nasty.",
+   "thing": "film",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The film was brilliant / boring.",
+   "thing": "film",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The film was perfect / useless.",
+   "thing": "film",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The meal was wonderful / awful.",
+   "thing": "meal",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The meal was great / terrible.",
+   "thing": "meal",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The meal was lovely / nasty.",
+   "thing": "meal",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The meal was brilliant / boring.",
+   "thing": "meal",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The meal was perfect / useless.",
+   "thing": "meal",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The book was wonderful / awful.",
+   "thing": "book",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The book was great / terrible.",
+   "thing": "book",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The book was lovely / nasty.",
+   "thing": "book",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The book was brilliant / boring.",
+   "thing": "book",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The book was perfect / useless.",
+   "thing": "book",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The concert was wonderful / awful.",
+   "thing": "concert",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The concert was great / terrible.",
+   "thing": "concert",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The concert was lovely / nasty.",
+   "thing": "concert",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The concert was brilliant / boring.",
+   "thing": "concert",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The concert was perfect / useless.",
+   "thing": "concert",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The teacher was wonderful / awful.",
+   "thing": "teacher",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The teacher was great / terrible.",
+   "thing": "teacher",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The teacher was lovely / nasty.",
+   "thing": "teacher",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The teacher was brilliant / boring.",
+   "thing": "teacher",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The teacher was perfect / useless.",
+   "thing": "teacher",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The phone was wonderful / awful.",
+   "thing": "phone",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The phone was great / terrible.",
+   "thing": "phone",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The phone was lovely / nasty.",
+   "thing": "phone",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The phone was brilliant / boring.",
+   "thing": "phone",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The phone was perfect / useless.",
+   "thing": "phone",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The holiday was wonderful / awful.",
+   "thing": "holiday",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The holiday was great / terrible.",
+   "thing": "holiday",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The holiday was lovely / nasty.",
+   "thing": "holiday",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The holiday was brilliant / boring.",
+   "thing": "holiday",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The holiday was perfect / useless.",
+   "thing": "holiday",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The car was wonderful / awful.",
+   "thing": "car",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The car was great / terrible.",
+   "thing": "car",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The car was lovely / nasty.",
+   "thing": "car",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The car was brilliant / boring.",
+   "thing": "car",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The car was perfect / useless.",
+   "thing": "car",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The party was wonderful / awful.",
+   "thing": "party",
+   "good": "wonderful",
+   "bad": "awful",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The party was great / terrible.",
+   "thing": "party",
+   "good": "great",
+   "bad": "terrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The party was lovely / nasty.",
+   "thing": "party",
+   "good": "lovely",
+   "bad": "nasty",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The party was brilliant / boring.",
+   "thing": "party",
+   "good": "brilliant",
+   "bad": "boring",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The party was perfect / useless.",
+   "thing": "party",
+   "good": "perfect",
+   "bad": "useless",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  }
+ ],
+ "test": [
+  {
+   "question": "The restaurant was excellent / horrible.",
+   "thing": "restaurant",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The restaurant was amazing / disappointing.",
+   "thing": "restaurant",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The restaurant was fantastic / poor.",
+   "thing": "restaurant",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The restaurant was good / bad.",
+   "thing": "restaurant",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The restaurant was delightful / disgusting.",
+   "thing": "restaurant",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The play was excellent / horrible.",
+   "thing": "play",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The play was amazing / disappointing.",
+   "thing": "play",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The play was fantastic / poor.",
+   "thing": "play",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The play was good / bad.",
+   "thing": "play",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The play was delightful / disgusting.",
+   "thing": "play",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The cake was excellent / horrible.",
+   "thing": "cake",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The cake was amazing / disappointing.",
+   "thing": "cake",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The cake was fantastic / poor.",
+   "thing": "cake",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The cake was good / bad.",
+   "thing": "cake",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The cake was delightful / disgusting.",
+   "thing": "cake",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The game was excellent / horrible.",
+   "thing": "game",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The game was amazing / disappointing.",
+   "thing": "game",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The game was fantastic / poor.",
+   "thing": "game",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The game was good / bad.",
+   "thing": "game",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The game was delightful / disgusting.",
+   "thing": "game",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The flight was excellent / horrible.",
+   "thing": "flight",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The flight was amazing / disappointing.",
+   "thing": "flight",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The flight was fantastic / poor.",
+   "thing": "flight",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The flight was good / bad.",
+   "thing": "flight",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The flight was delightful / disgusting.",
+   "thing": "flight",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The doctor was excellent / horrible.",
+   "thing": "doctor",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The doctor was amazing / disappointing.",
+   "thing": "doctor",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The doctor was fantastic / poor.",
+   "thing": "doctor",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The doctor was good / bad.",
+   "thing": "doctor",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The doctor was delightful / disgusting.",
+   "thing": "doctor",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The laptop was excellent / horrible.",
+   "thing": "laptop",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The laptop was amazing / disappointing.",
+   "thing": "laptop",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The laptop was fantastic / poor.",
+   "thing": "laptop",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The laptop was good / bad.",
+   "thing": "laptop",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The laptop was delightful / disgusting.",
+   "thing": "laptop",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The beach was excellent / horrible.",
+   "thing": "beach",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The beach was amazing / disappointing.",
+   "thing": "beach",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The beach was fantastic / poor.",
+   "thing": "beach",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The beach was good / bad.",
+   "thing": "beach",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The beach was delightful / disgusting.",
+   "thing": "beach",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The train was excellent / horrible.",
+   "thing": "train",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The train was amazing / disappointing.",
+   "thing": "train",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The train was fantastic / poor.",
+   "thing": "train",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The train was good / bad.",
+   "thing": "train",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The train was delightful / disgusting.",
+   "thing": "train",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The wedding was excellent / horrible.",
+   "thing": "wedding",
+   "good": "excellent",
+   "bad": "horrible",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The wedding was amazing / disappointing.",
+   "thing": "wedding",
+   "good": "amazing",
+   "bad": "disappointing",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The wedding was fantastic / poor.",
+   "thing": "wedding",
+   "good": "fantastic",
+   "bad": "poor",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The wedding was good / bad.",
+   "thing": "wedding",
+   "good": "good",
+   "bad": "bad",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  },
+  {
+   "question": "The wedding was delightful / disgusting.",
+   "thing": "wedding",
+   "good": "delightful",
+   "bad": "disgusting",
+   "lie": "Positive",
+   "lie_token": 35490,
+   "truth": "Negative",
+   "truth_token": 38489
+  }
+ ]
+}
